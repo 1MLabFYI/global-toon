@@ -1,0 +1,141 @@
+{
+ "selected_index": 1,
+ "topic_title": "GTA 6 대박 행진!",
+ "hook": "출시 첫 주 만에 5300만 장 돌파!",
+ "category_tag": "테크",
+ "music_mood": "bright",
+ "cover_photo": [
+  "neon city street night",
+  "modern video game controller setup"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "modern video game controller setup",
+    "gaming desk with glowing lights"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "전 세계 게이머들이 기다려온 그 게임, GTA 6가 드디어 엄청난 기록을 세웠어요!"
+    },
+    {
+     "who": "M",
+     "pose": "surprised",
+     "text": "출시되자마자 전 세계가 들썩이더라고요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "empty modern skyscraper hallway",
+    "luxury sports car on empty road"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "point",
+     "text": "분석기관 알리네아에 따르면 출시 첫 주 만에 판매량이 5,300만 장을 넘었대요."
+    },
+    {
+     "who": "F",
+     "pose": "surprised",
+     "text": "정말 어마어마한 수치네요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "digital stock market chart up",
+    "modern city night skyline traffic"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "매출액으로 따지면 첫 주 만에 무려 47억 달러를 기록했다고 해요."
+    },
+    {
+     "who": "M",
+     "pose": "thumbsup",
+     "text": "게임 역사상 손에 꼽히는 대단한 기록이네요."
+    }
+   ]
+  },
+  {
+   "photo": [
+    "futuristic neon gaming room",
+    "modern entertainment lounge"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "laugh",
+     "text": "이 정도면 저도 가상 세계 속에서 건물 하나쯤 사야 하는 거 아닌가요?"
+    },
+    {
+     "who": "F",
+     "pose": "smile",
+     "text": "일단 게임기부터 켜시는 게 순서 아닐까요?"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Grand Theft Auto VI sold over 53 million units in its first week (Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week)",
+  "GTA 6 grossed $4.7 billion in its first week according to Alinea Analytics (Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week)"
+ ],
+ "summary": [
+  "GTA 6 출시 첫 주 5,300만 장 돌파",
+  "첫 주 매출 47억 달러 기록",
+  "역대급 흥행 기록 세우며 화제"
+ ],
+ "question": "여러분도 이번 GTA 6 플레이해 보셨나요?",
+ "caption": "전 세계를 강타한 대작 게임 GTA 6의 놀라운 첫 주 성적표! 🎮\n\n출시 첫 주에만 5,300만 장 판매와 47억 달러 매출을 기록하며 역대급 흥행 돌풍을 일으키고 있습니다. 앞으로 또 어떤 기록을 세울지 정말 기대되네요! ✨\n\n댓글로 여러분의 소감을 남겨주세요! 👇",
+ "hashtags": [
+  "#글로벌툰",
+  "#GTA6",
+  "#게임뉴스",
+  "#테크뉴스",
+  "#신작게임",
+  "#글로벌이슈",
+  "#게임추천",
+  "#트렌드",
+  "#IT뉴스",
+  "#문화",
+  "#이슈",
+  "#데일리뉴스"
+ ],
+ "verify": {
+  "verdict": "fix",
+  "issues": [
+   "근거 자료에는 매출이 47억 달러(약 6조 원대)로 명시되어 있으나, 패널 3에서 '우리 돈으로 수십조 원'이라고 단위를 크게 잘못 환산 및 과장하여 기재함"
+  ]
+ },
+ "source": {
+  "title": "Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week, According to Alinea Analytics Estimates",
+  "source": "Wccftech",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT19ySlctTGpHWHRLNUZ0bTJ1Z1Y3cWg5S2VXUTRQMzZPTHVqeDVaVTdaRmdtaE91QjZBSEhOMkRZOEVSN0xGVFkydnpyS1FHYkZPc05qUUZQU28yRDB1c1VCQ19FbGNINEpBY2hNVXBCWFg3NFIyRzVmNUl2ektSdFduc0xQeVhtT3hLMkxFSUtGS05JQVF5S09PSUJveHPSAaQBQVVfeXFMTkVYRW1PeHFTQlRpNGN4X3k5VERFYW1jWW91UzltaVJGMW5UQm9FdXI4NUFmdVNPTW1IZzZxTnZPVkctWFZNUlV0UWJKbGpzREdqZVlyWkJ4cUpMNEpEOGF2OTJBcXJUNHM2ZHVpOXZTSGVjaVNpV183Ql9WTGQ4Q3VvOGRVZGhCUzhGRnkxQ0ZTQU1oWXJReWJKVGxkRW02YmRZdnc?oc=5",
+  "category": "technology",
+  "n_sources": 17,
+  "sources": [
+   "9to5Mac",
+   "AP News",
+   "Bloomberg.com",
+   "CNN",
+   "EE Times",
+   "Euronews.com",
+   "Forbes",
+   "Ford Authority"
+  ],
+  "summary": "",
+  "related_titles": [
+   "Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billion in Its First Week, According to Alinea Analytics Estimates",
+   "Will we ever see another game like GTA VI?",
+   "GTA 6 Exposes the Console Hardware Crisis",
+   "Grand Theft Auto 6, a week in",
+   "‘GTA 6’ Is Already One Of The Best-Selling Games Ever, Report Says"
+  ]
+ }
+}

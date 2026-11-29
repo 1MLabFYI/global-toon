@@ -1,0 +1,33 @@
+{
+ "slot": "daily",
+ "created": "2026-11-29T20:14:27.671869+09:00",
+ "files": [
+  "output/2026-11-29/daily/reel.mp4",
+  "output/2026-11-29/daily/01.jpg"
+ ],
+ "format": "reels",
+ "pages": [
+  "output/2026-11-29/daily/feed_01.jpg",
+  "output/2026-11-29/daily/feed_02.jpg",
+  "output/2026-11-29/daily/feed_03.jpg",
+  "output/2026-11-29/daily/feed_04.jpg",
+  "output/2026-11-29/daily/feed_05.jpg",
+  "output/2026-11-29/daily/feed_06.jpg"
+ ],
+ "photo_sources": [
+  "pixabay",
+  "pixabay",
+  "pixabay",
+  "pixabay",
+  "pixabay"
+ ],
+ "photo_urls": [
+  "https://pixabay.com/photos/asia-rain-street-illumination-3713473/",
+  "https://pixabay.com/photos/xbox-play-game-controller-7986823/",
+  "https://pixabay.com/photos/doors-indoors-house-wood-window-3117027/",
+  "https://pixabay.com/photos/bitcoin-btc-cryptocurrency-money-5511971/",
+  "https://pixabay.com/photos/space-galaxy-manipulation-city-view-4791662/"
+ ],
+ "title": "GTA 6 대박 행진!",
+ "publishable": true
+}
