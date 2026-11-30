@@ -315,5 +315,15 @@
   "status": "published",
   "music": "bright_02.mp3",
   "media_id": "18102584480549263"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "daily",
+  "title": "단 9일 만에 100% 클리어?",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8?oc=5",
+  "dir": "output/2026-11-30/daily",
+  "status": "published",
+  "music": "bright_02.mp3",
+  "media_id": "18120607100119709"
  }
 ]

@@ -1,0 +1,140 @@
+{
+ "selected_index": 0,
+ "topic_title": "단 9일 만에 100% 클리어?",
+ "hook": "출시 직후 전설의 기록 세운 게이머 등장!",
+ "category_tag": "테크",
+ "music_mood": "bright",
+ "cover_photo": [
+  "video game controller on desk",
+  "gaming room setup"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "modern living room with TV",
+    "gaming console setup"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "point",
+     "text": "출시된 지 겨우 9일 만에 대단한 기록이 나왔어요!"
+    },
+    {
+     "who": "F",
+     "pose": "surprised",
+     "text": "벌써 게임을 끝까지 깼다고요?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "gamer playing video game",
+    "hands on controller"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "한 플레이어가 게임 내 모든 도전 과제를 100% 달성했대요."
+    },
+    {
+     "who": "M",
+     "pose": "explain",
+     "text": "총 플레이 시간은 152시간이나 걸렸다고 합니다."
+    }
+   ]
+  },
+  {
+   "photo": [
+    "trophy icon on digital screen",
+    "gaming achievement screen"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "thumbsup",
+     "text": "희귀한 도전 과제까지 모두 해제한 엄청난 기록이에요."
+    },
+    {
+     "who": "F",
+     "pose": "laugh",
+     "text": "잠도 안 자고 게임만 하셨나 봐요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "gaming room neon lights",
+    "futuristic tech room"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "엄청난 몰입감을 보여주는 전 세계 게이머들의 소식이었습니다."
+    },
+    {
+     "who": "M",
+     "pose": "laugh",
+     "text": "저는 아직 튜토리얼인 것 같은데 말이죠!"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "A GTA 6 player 100% completed the game just nine days after launch, unlocking a rare achievement (GTA 6 player 100% completes game just nine days after launch, unlocking rare achievement)",
+  "Someone got every achievement in GTA 6 on the Xbox, and all it took them was 152 hours (Someone got every achievement in GTA 6 on the Xbox, and all it took them was 152 hours)"
+ ],
+ "summary": [
+  "출시 9일 만에 게임 100% 클리어 달성",
+  "총 플레이 시간 152시간 소요",
+  "희귀한 도전 과제까지 모두 해제"
+ ],
+ "question": "여러분은 가장 오래 해본 게임이 몇 시간인가요?",
+ "caption": "🎮 출시 9일 만에 게임 100%를 달성한 플레이어가 화제입니다!\n\n총 152시간 동안 달린 끝에 모든 도전 과제를 해제했다고 하는데요. 정말 엄청난 몰입감과 실력이네요! 👏\n\n지치지 않는 게이머들의 열정, 여러분은 어떻게 보시나요?\n\n#글로벌툰 #게임뉴스 #GTA6 #기록 #게임스타그램 #취미 #이슈 #데일리 #소통",
+ "hashtags": [
+  "#글로벌툰",
+  "#게임뉴스",
+  "#GTA6",
+  "#기록",
+  "#게임",
+  "#취미",
+  "#이슈",
+  "#데일리",
+  "#소통",
+  "#테크",
+  "#신작게임",
+  "#플레이",
+  "#게임추천"
+ ],
+ "verify": {
+  "verdict": "pass",
+  "issues": []
+ },
+ "source": {
+  "title": "GTA 6 player 100% completes game just nine days after launch, unlocking rare achievement",
+  "source": "GAMINGbible",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8?oc=5",
+  "category": "technology",
+  "n_sources": 26,
+  "sources": [
+   "Al Jazeera",
+   "BBC",
+   "CBS News",
+   "CNBC",
+   "CNN",
+   "DW.com",
+   "Engadget",
+   "Fox Business"
+  ],
+  "summary": "",
+  "related_titles": [
+   "GTA 6 player 100% completes game just nine days after launch, unlocking rare achievement",
+   "GTA 6: All 35 requirements to unlock the ‘A Long Road’ trophy",
+   "Someone got every achievement in GTA 6 on the Xbox, and all it took them was 152 hours",
+   "GTA 6: Which trophies unlock automatically, and which ones should you prepare for from Chapter 1?",
+   "GTA VI 100% Completion in 151 Hours 58 Minutes: Mr_Dishyy Unlocks Xbox Mythic First"
+  ]
+ }
+}

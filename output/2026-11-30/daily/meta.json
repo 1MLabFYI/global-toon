@@ -1,0 +1,33 @@
+{
+ "slot": "daily",
+ "created": "2026-11-30T20:30:37.277511+09:00",
+ "files": [
+  "output/2026-11-30/daily/reel.mp4",
+  "output/2026-11-30/daily/01.jpg"
+ ],
+ "format": "reels",
+ "pages": [
+  "output/2026-11-30/daily/feed_01.jpg",
+  "output/2026-11-30/daily/feed_02.jpg",
+  "output/2026-11-30/daily/feed_03.jpg",
+  "output/2026-11-30/daily/feed_04.jpg",
+  "output/2026-11-30/daily/feed_05.jpg",
+  "output/2026-11-30/daily/feed_06.jpg"
+ ],
+ "photo_sources": [
+  "pixabay",
+  "pixabay",
+  "pixabay",
+  "pixabay",
+  "pixabay"
+ ],
+ "photo_urls": [
+  "https://pixabay.com/photos/adult-annoyed-blur-burnout-1850268/",
+  "https://pixabay.com/photos/plant-indoor-table-green-nature-4148876/",
+  "https://pixabay.com/photos/teamwork-male-gaming-4566164/",
+  "https://pixabay.com/photos/screen-smartphone-mobile-phone-569515/",
+  "https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+ ],
+ "title": "단 9일 만에 100% 클리어?",
+ "publishable": true
+}
