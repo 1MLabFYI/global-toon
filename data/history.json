@@ -325,5 +325,15 @@
   "status": "published",
   "music": "bright_02.mp3",
   "media_id": "18120607100119709"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "daily",
+  "title": "3년 만에 귀환한 레드!",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSERMZXlfdlJadjFMUlVPdTNxWjJheGw0dmxmLXM5YVlqOVp3TWloVWM2Y0d0MWR0cUtPRDRiZ2Z6Q1R1RXFpd3ZsdmNTWEdmQXdaTmRQZWdCU1YtajlPYlE4a2UyRkRvQS0ySEpKTFN6ekpDbnNkeER5dVdLTkQwZEs0LXpYb2p6Q19WY3AtQzI0M25hS3plQQ?oc=5",
+  "dir": "output/2026-12-01/daily",
+  "status": "published",
+  "music": "bright_01.mp3",
+  "media_id": "18085431854711005"
  }
 ]

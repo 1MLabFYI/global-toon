@@ -1,0 +1,143 @@
+{
+ "selected_index": 8,
+ "topic_title": "3년 만에 귀환한 레드!",
+ "hook": "애플이 선보인 새빨간 신제품들",
+ "category_tag": "테크",
+ "music_mood": "bright",
+ "cover_photo": [
+  "red tech gadgets on desk",
+  "minimalist red electronics"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "red modern gadgets on table",
+    "red lifestyle electronics"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "explain",
+     "text": "애플에서 무려 3년 만에 강렬한 빨간색 신제품 라인업을 공개했어!"
+    },
+    {
+     "who": "F",
+     "pose": "surprised",
+     "text": "드디어 프로덕트 레드가 돌아왔군요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "red wireless over ear headphones",
+    "red minimalist smart speaker"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "이번에 빨간 옷을 입은 제품은 홈팟 미니와 에어팟 맥스, 에어태그야."
+    },
+    {
+     "who": "M",
+     "pose": "thumbsup",
+     "text": "빨간 헤드폰이라니 눈에 확 띄겠는데?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "red ribbon symbol support",
+    "charity donation background concept"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "explain",
+     "text": "애플은 에이즈 퇴치 20주년을 맞아 이번 신규 레드 컬렉션을 준비했대."
+    },
+    {
+     "who": "F",
+     "pose": "point",
+     "text": "뜻깊은 기부에 동참하는 프로젝트예요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "modern desk workspace red accent",
+    "aesthetic studio table setup"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "3년 만의 레드 신제품 출시라 벌써부터 테크 팬들의 관심이 쏟아지고 있어."
+    },
+    {
+     "who": "M",
+     "pose": "laugh",
+     "text": "올겨울엔 빨간 에어팟 맥스 끼고 다녀볼까?"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "애플이 3년 만에 새로운 프로덕트 레드 라인업을 출시했다 (Apple launches its first (RED) products in three years)",
+  "이번 신제품 라인업에는 홈팟 미니, 에어팟 맥스, 에어태그의 레드 버전이 포함된다 (Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more / Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag)",
+  "에이즈 퇴치 지원 20주년을 기념해 이번 신규 컬렉션을 선보였다 (20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products)"
+ ],
+ "summary": [
+  "애플 3년 만에 프로덕트 레드 출시",
+  "홈팟 미니·에어팟 맥스·에어태그 포함",
+  "에이즈 퇴치 지원 20주년 기념 컬렉션"
+ ],
+ "question": "빨간색 에어팟 맥스 vs 홈팟 미니, 여러분의 원픽은?",
+ "caption": "애플이 3년 만에 강렬한 프로덕트 레드((RED)) 라인업을 다시 선보였습니다! 🍎\n\n이번 컬렉션에는 홈팟 미니, 에어팟 맥스, 에어태그가 포함되었는데요. 에이즈 퇴치 지원 20주년을 기념해 의미 있는 복귀를 알렸습니다.\n\n강렬한 레드 컬러로 새 단장한 테크 제품들, 여러분의 원픽은 무엇인가요? ✨",
+ "hashtags": [
+  "#글로벌툰",
+  "#애플",
+  "#프로덕트레드",
+  "#에어팟맥스",
+  "#홈팟미니",
+  "#에어태그",
+  "#애플신제품",
+  "#테크뉴스",
+  "#IT뉴스",
+  "#빨간색",
+  "#기부프로젝트",
+  "#뉴스툰",
+  "#인스타툰"
+ ],
+ "verify": {
+  "verdict": "fix",
+  "issues": [
+   "4번째 패널 대사에서 출시 제품인 '에어팟 맥스'를 '에어팟'으로 지칭하여 일반 에어팟 모델 출시로 오인할 소지가 있습니다."
+  ]
+ },
+ "source": {
+  "title": "Apple launches its first (RED) products in three years",
+  "source": "Ars Technica",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSERMZXlfdlJadjFMUlVPdTNxWjJheGw0dmxmLXM5YVlqOVp3TWloVWM2Y0d0MWR0cUtPRDRiZ2Z6Q1R1RXFpd3ZsdmNTWEdmQXdaTmRQZWdCU1YtajlPYlE4a2UyRkRvQS0ySEpKTFN6ekpDbnNkeER5dVdLTkQwZEs0LXpYb2p6Q19WY3AtQzI0M25hS3plQQ?oc=5",
+  "category": "technology",
+  "n_sources": 19,
+  "sources": [
+   "404 Media",
+   "9to5Google",
+   "9to5Mac",
+   "Apple",
+   "Ars Technica",
+   "Bloomberg.com",
+   "CNN",
+   "Engadget"
+  ],
+  "summary": "",
+  "related_titles": [
+   "Apple launches its first (RED) products in three years",
+   "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
+   "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products",
+   "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+   "Apple Just Launched the First New Product (RED) Devices in Years"
+  ]
+ }
+}
