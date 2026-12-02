@@ -1,0 +1,143 @@
+{
+ "selected_index": 9,
+ "topic_title": "유튜브 2026 레갑 오픈!",
+ "hook": "올해 내가 가장 사랑한 영상과 음악은?",
+ "category_tag": "테크",
+ "music_mood": "bright",
+ "cover_photo": [
+  "smartphone screen glowing in dark room",
+  "mobile app display lighting"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "smartphone screen glowing in dark room",
+    "mobile app display lighting"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "유튜브가 올 한 해 시청 기록을 모은 연말 결산 '레캡' 서비스를 드디어 시작했어요!"
+    },
+    {
+     "who": "M",
+     "pose": "surprised",
+     "text": "벌써 1년이 이렇게 갔다고요?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "person holding phone walking down city street",
+    "mobile user looking at screen outdoors"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "point",
+     "text": "이번 결산을 통해 내가 가장 많이 본 영상과 음악을 한눈에 확인할 수 있답니다."
+    },
+    {
+     "who": "F",
+     "pose": "thumbsup",
+     "text": "내 취향이 고스란히 담기겠네요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "modern computer desk with glowing monitors",
+    "workspace with digital displays"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "매년 찾아오는 연말 앱 결산 트렌드에 맞춰 유튜브도 자신만의 기록을 공개한 거예요."
+    },
+    {
+     "who": "M",
+     "pose": "laugh",
+     "text": "올해 가장 많이 본 장르는 과연 무엇일지 궁금해집니다."
+    }
+   ]
+  },
+  {
+   "photo": [
+    "cozy living room with warm light",
+    "comfortable interior space"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "explain",
+     "text": "지금 바로 유튜브 앱에서 나만의 2026년 시청 기록을 확인해보세요!"
+    },
+    {
+     "who": "F",
+     "pose": "thumbsup",
+     "text": "퇴근길에 바로 확인해봐야겠어요!"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "YouTube launches year-end recaps for videos and music (YouTube launches year-end recaps for videos and music)",
+  "Your YouTube Recap 2026 is here (Your YouTube Recap 2026 is here)",
+  "Wrapped 2026: the annual app recaps are back again (Wrapped 2026: the annual app recaps are back again)"
+ ],
+ "summary": [
+  "유튜브 2026 연말 결산 서비스 출시",
+  "올 한 해 시청한 영상과 음악 기록 제공",
+  "앱에서 나만의 시청 취향 확인 가능"
+ ],
+ "question": "올해 유튜브에서 가장 많이 본 영상 주제는 무엇인가요?",
+ "caption": "올해도 어김없이 찾아온 유튜브 연말 결산!\n내가 올 한 해 어떤 영상과 음악을 가장 사랑했는지 확인해보세요.\n\n지금 바로 유튜브 앱에서 2026 레캡을 만나볼 수 있답니다. 여러분의 올해 최애 콘텐츠는 무엇인가요? 📱✨\n\n#유튜브 #연말결산 #2026레캡 #테크뉴스 #글로벌툰",
+ "hashtags": [
+  "#유튜브",
+  "#YouTube",
+  "#연말결산",
+  "#레캡",
+  "#2026레캡",
+  "#테크뉴스",
+  "#IT뉴스",
+  "#동영상",
+  "#음악",
+  "#취향저격",
+  "#글로벌툰",
+  "#뉴스툰",
+  "#트렌드",
+  "#일상",
+  "#소통"
+ ],
+ "verify": {
+  "verdict": "pass",
+  "issues": []
+ },
+ "source": {
+  "title": "YouTube launches year-end recaps for videos and music",
+  "source": "TechCrunch",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnNhci0zUTVlQ0ZvNWI2LWlmTDNRbWc1eVhNR0psNnRqWEY1bWtuZzVJNWpnc2VZV20wVjRBTzEwNEhmbmRqMzQ5ZnRKYnl0bXh0QmVMbnhHNTdFVkktdWFNQXRiZnRqQ2JVMUtJWGhSUmo5d0xsczdOYTJDZXlSbWlON0hrOERfNERoNVRiNzFWQQ?oc=5",
+  "category": "technology",
+  "n_sources": 19,
+  "sources": [
+   "Axios",
+   "Bethesda.net",
+   "CNBC",
+   "CNN",
+   "Eurogamer.net",
+   "Fuji Rumors",
+   "NBC News",
+   "Nintendo Life"
+  ],
+  "summary": "",
+  "related_titles": [
+   "YouTube launches year-end recaps for videos and music",
+   "Your YouTube Recap 2026 is here",
+   "YouTube’s 2026 end-of-year lists are here",
+   "Wrapped 2026: the annual app recaps are back again",
+   "YouTube Used AI to Make Your Year-End Recap Extremely Personal"
+  ]
+ }
+}

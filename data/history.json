@@ -335,5 +335,15 @@
   "status": "published",
   "music": "bright_01.mp3",
   "media_id": "18085431854711005"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "daily",
+  "title": "유튜브 2026 레갑 오픈!",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnNhci0zUTVlQ0ZvNWI2LWlmTDNRbWc1eVhNR0psNnRqWEY1bWtuZzVJNWpnc2VZV20wVjRBTzEwNEhmbmRqMzQ5ZnRKYnl0bXh0QmVMbnhHNTdFVkktdWFNQXRiZnRqQ2JVMUtJWGhSUmo5d0xsczdOYTJDZXlSbWlON0hrOERfNERoNVRiNzFWQQ?oc=5",
+  "dir": "output/2026-12-02/daily",
+  "status": "published",
+  "music": "bright_02.mp3",
+  "media_id": "18120226409045979"
  }
 ]
