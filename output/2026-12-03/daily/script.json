@@ -1,0 +1,140 @@
+{
+ "selected_index": 7,
+ "topic_title": "더 빨라진 구글 음성 AI",
+ "hook": "말하기도 전에 대답한다?",
+ "category_tag": "테크",
+ "music_mood": "calm",
+ "cover_photo": [
+  "modern smartphone with digital voice wave display",
+  "futuristic technology microphone screen"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "person holding smartphone in modern room",
+    "mobile phone screen interface"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "구글이 속도를 대폭 끌어올린 새로운 음성 모델 '제미나이 4'를 공개했어요!"
+    },
+    {
+     "who": "M",
+     "pose": "surprised",
+     "text": "음성 모델 속도가 빨라졌다고요?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "futuristic sound wave graphic on digital display",
+    "artificial intelligence concept background"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "point",
+     "text": "이번 모델은 이전보다 훨씬 빨라졌을 뿐만 아니라, 사용자가 말하는 도중에도 대답할 수 있대요."
+    },
+    {
+     "who": "F",
+     "pose": "surprised",
+     "text": "말하기 전에 먼저 말할 수도 있다니 신기하네요!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "global communication network map concept",
+    "digital translation data background"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "함께 공개된 라이브 및 라이브 번역 기능을 통해 실시간 소통 능력도 한층 강화됐습니다."
+    },
+    {
+     "who": "M",
+     "pose": "thumbsup",
+     "text": "번역까지 빨라지면 해외여행 필수품 되겠는데요?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "modern wearable smart glasses on desk",
+    "futuristic gadget workspace"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "explain",
+     "text": "스마트 안경 출시를 앞두고 속도와 성능을 대폭 개선한 이번 음성 모델이 주목받고 있어요."
+    },
+    {
+     "who": "F",
+     "pose": "laugh",
+     "text": "AI랑 티키타카 속도가 아주 빛의 속도겠어요!"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "구글이 새로운 음성 모델 '제미나이 4'를 공개했다 (Google says its new Gemini 4 voice model is faster — and can speak before you do)",
+  "제미나이 4는 속도가 더 빨라지고 사용자가 말하기 전에도 말할 수 있다 (Google says its new Gemini 4 voice model is faster — and can speak before you do)",
+  "제미나이 4 라이브 및 라이브 번역 기능이 공개되었다 (Introducing Gemini 4 Live and Gemini 4 Live Translate)"
+ ],
+ "summary": [
+  "구글, 속도 개선된 '제미나이 4' 음성 모델 공개",
+  "사용자가 말하기 전에도 응답 가능한 뛰어난 반응 속도",
+  "스마트 안경 출시를 앞두고 라이브 및 번역 기능 강화"
+ ],
+ "question": "여러분이 생각하는 가장 유용한 AI 음성 기능은 무엇인가요?",
+ "caption": "구글이 한층 더 빨라진 음성 AI 모델 '제미나이 4'를 공개했습니다! 🚀\n\n이전보다 빨라진 속도는 물론, 사용자가 말하기 전에도 먼저 대답할 수 있는 놀라운 반응 속도를 자랑하는데요.\n\n라이브 번역 기능까지 더해져 앞으로 일상 속 소통이 더욱 편리해질 것 같습니다. 스마트 안경 출시를 앞둔 구글의 행보, 여러분은 어떻게 보시나요? ✨\n\n#구글 #제미나이 #AI음성 #테크소식 #글로벌툰",
+ "hashtags": [
+  "#구글",
+  "#제미나이4",
+  "#AI음성",
+  "#인공지능",
+  "#테크뉴스",
+  "#구글제미나이",
+  "#실시간번역",
+  "#IT뉴스",
+  "#스마트기기",
+  "#신기술",
+  "#글로벌툰",
+  "#뉴스툰"
+ ],
+ "verify": {
+  "verdict": "pass",
+  "issues": []
+ },
+ "source": {
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "source": "The Verge",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
+  "category": "technology",
+  "n_sources": 18,
+  "sources": [
+   "404 Media",
+   "9to5Mac",
+   "Ars Technica",
+   "Axios",
+   "Game File | Stephen Totilo",
+   "GamesIndustry.biz",
+   "Kotaku",
+   "Newsweek"
+  ],
+  "summary": "",
+  "related_titles": [
+   "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "Google rolls out faster voice and translation models ahead of smart glasses launch",
+   "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x"
+  ]
+ }
+}

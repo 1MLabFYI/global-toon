@@ -345,5 +345,15 @@
   "status": "published",
   "music": "bright_02.mp3",
   "media_id": "18120226409045979"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "daily",
+  "title": "더 빨라진 구글 음성 AI",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
+  "dir": "output/2026-12-03/daily",
+  "status": "published",
+  "music": "calm_01.mp3",
+  "media_id": "18117774509582884"
  }
 ]
