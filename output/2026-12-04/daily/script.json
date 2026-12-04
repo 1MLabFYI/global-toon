@@ -1,0 +1,139 @@
+{
+ "selected_index": 1,
+ "topic_title": "리퍼 제품도 사전예약?",
+ "hook": "PS5 재고 부족에 리퍼비시 기기까지 줄 서서 산다",
+ "category_tag": "테크",
+ "music_mood": "bright",
+ "cover_photo": [
+  "video game console controller",
+  "modern gaming setup"
+ ],
+ "panels": [
+  {
+   "photo": [
+    "game controller on desk",
+    "modern electronics"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "surprised",
+     "text": "신제품도 아니고 '리퍼 제품'을 사전예약 받는 기이한 일이 벌어졌어요!"
+    },
+    {
+     "who": "F",
+     "pose": "worried",
+     "text": "재정비품을 줄 서서 사요?"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "electronic warehouse shelves",
+    "shipping boxes warehouse"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "주인공은 바로 소니의 PS5인데요, 콘솔 공급 물량이 너무 부족해서 벌어진 일이에요."
+    },
+    {
+     "who": "M",
+     "pose": "shrug",
+     "text": "아직도 물량이 부족하다니!"
+    }
+   ]
+  },
+  {
+   "photo": [
+    "electronics repair soldering",
+    "technician repairing hardware"
+   ],
+   "lines": [
+    {
+     "who": "M",
+     "pose": "point",
+     "text": "외신에 따르면 소니가 공식 리퍼비시 PS5 기기에 대해서도 사전예약을 받기 시작했대요."
+    },
+    {
+     "who": "F",
+     "pose": "think",
+     "text": "새 제품 대신 리퍼로 몰리네요."
+    }
+   ]
+  },
+  {
+   "photo": [
+    "living room television gaming setup",
+    "cozy gaming room"
+   ],
+   "lines": [
+    {
+     "who": "F",
+     "pose": "explain",
+     "text": "리퍼 제품까지 예약 판매로 풀리는 지금, 과연 콘솔 품귀 현상이 언제 완전히 풀릴까요?"
+    },
+    {
+     "who": "M",
+     "pose": "laugh",
+     "text": "이러다 중고도 번호표 뽑겠어요!"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "PS5 공급 물량이 매우 부족해 소니가 리퍼비시 유닛 사전예약을 받고 있다 ('PS5 Supplies Are So Low Sony Is Accepting Preorders for Refurbished Units' 기사)",
+  "더 버지 등 외신은 소니가 공식 리퍼비시 PS5 기기의 사전예약을 시작했다고 보도했다 ('Even refurbished PS5s have preorders now, The Verge reports' 기사)"
+ ],
+ "summary": [
+  "PS5 공급 부족으로 품귀 지속",
+  "소니, 리퍼 제품 사전예약 오픈",
+  "콘솔 재고 부족 해소에 관심 집중"
+ ],
+ "question": "여러분이라면 새 제품 기다리기 vs 공식 리퍼 예약하기, 어떤 걸 고르시겠어요?",
+ "caption": "신제품도 아닌데 사전예약이라니 실화인가요?! 🎮\n\n소니가 플레이스테이션 5의 극심한 재고 부족 탓에 공식 '리퍼비시(재정비)' 기기까지 사전예약을 받기 시작했다고 외신들이 전했습니다.\n\n새 콘솔을 구하기 힘들자 소니가 마련한 고육지책인데요. 과연 언제쯤 마음 편히 살 수 있을까요? 여러분의 선택은? 💭",
+ "hashtags": [
+  "#글로벌툰",
+  "#소니",
+  "#PS5",
+  "#플레이스테이션5",
+  "#콘솔게임",
+  "#게임뉴스",
+  "#리퍼비시",
+  "#테크뉴스",
+  "#플레이스테이션",
+  "#품귀현상",
+  "#게임기",
+  "#뉴스툰"
+ ],
+ "verify": {
+  "verdict": "pass",
+  "issues": []
+ },
+ "source": {
+  "title": "PS5 Supplies Are So Low Sony Is Accepting Preorders for Refurbished Units",
+  "source": "PCMag",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS09HT3lEcGlzRWptU0RRT3pjdGxVUldZLTJfWlVEVEJ3MjBJY2c4Q1ZSZnl2R3VuU0o0dFlPYXlIVTZtRlpnVU9mdHZjTjJDYk4yYzhZeV8yT1lnQlh2UGV6Xzk5eTRNSnNDTldDcW1Uck5fSTA4REZqZVRobmtLNFg0ajlHeGxVWGF5V0QyR25uQkJJMmVuX1BNanFZa2VaZmc?oc=5",
+  "category": "technology",
+  "n_sources": 19,
+  "sources": [
+   "9to5Google",
+   "9to5Mac",
+   "Ars Technica",
+   "BleepingComputer",
+   "Bloomberg.com",
+   "Creative Bloq",
+   "Digg",
+   "Engadget"
+  ],
+  "summary": "",
+  "related_titles": [
+   "PS5 Supplies Are So Low Sony Is Accepting Preorders for Refurbished Units",
+   "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+   "Sony Will Now Let You Pre-Order A Refurbished PlayStation 5",
+   "Even refurbished PS5s have preorders now, The Verge reports",
+   "PS5 and PS5 Pro stock live — latest updates on where to buy Sony's console before Christmas"
+  ]
+ }
+}

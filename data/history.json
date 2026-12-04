@@ -355,5 +355,15 @@
   "status": "published",
   "music": "calm_01.mp3",
   "media_id": "18117774509582884"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "daily",
+  "title": "리퍼 제품도 사전예약?",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS09HT3lEcGlzRWptU0RRT3pjdGxVUldZLTJfWlVEVEJ3MjBJY2c4Q1ZSZnl2R3VuU0o0dFlPYXlIVTZtRlpnVU9mdHZjTjJDYk4yYzhZeV8yT1lnQlh2UGV6Xzk5eTRNSnNDTldDcW1Uck5fSTA4REZqZVRobmtLNFg0ajlHeGxVWGF5V0QyR25uQkJJMmVuX1BNanFZa2VaZmc?oc=5",
+  "dir": "output/2026-12-04/daily",
+  "status": "published",
+  "music": "bright_01.mp3",
+  "media_id": "17968745787211558"
  }
 ]
