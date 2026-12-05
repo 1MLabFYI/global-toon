@@ -69,9 +69,10 @@ def cmd_brief(args, cfg, out, hist, now):
     else:
         days = cfg["briefing"].get("dedupe_days", 3)
         cutoff = (now - timedelta(days=days)).strftime("%Y-%m-%d")
-        recent = [t for h in hist if h.get("date", "") >= cutoff for t in h.get("headlines", [])] + \
-                 [t for h in hist if h.get("date", "") >= cutoff for t in h.get("cand_titles_dedupe", [])]
-        used_links = {l for h in hist if h.get("date", "") >= cutoff for l in h.get("links", [])}
+        # 실제 게시된 회차만 중복 기준으로 사용(시험 실행 publish=false 결과는 제외)
+        pub = [h for h in hist if h.get("date", "") >= cutoff and h.get("status") == "published"]
+        recent = [t for h in pub for t in h.get("headlines", [])] + [t for h in pub for t in h.get("cand_titles_dedupe", [])]
+        used_links = {l for h in pub for l in h.get("links", [])}
         brief = briefing.build(cfg, recent, used_links)
     issues = brief["issues"][:10]                          # 인스타 캐러셀 최대 10장
     if not issues:
