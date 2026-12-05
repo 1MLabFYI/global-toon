@@ -27,6 +27,9 @@ SYSTEM = """너는 개인 지식 아카이브용 '데일리 뉴스 브리핑' �
 - 정치·쟁점 이슈는 각 측 입장을 균형 있게 쓰고, 평가·편들기·비꼼을 하지 않는다.
 - 감탄사·이모지·유머 없이 간결한 명사형/‘~함·~임·~예정’ 문체.
 - 같은 사건을 다룬 여러 기사는 하나의 이슈로 묶는다.
+- '여당/야당', '전 대통령/현 대통령' 같은 관계·직함을 스스로 추론해 붙이지 않는다. 정당명·직함은 근거 기사에 쓰인 그대로 쓴다.
+  (너의 사전 지식은 오래되었을 수 있다. 근거 기사가 최신 사실이다.)
+- 개인 사생활 의혹(불륜 등)은 다루지 않는다.
 출력은 JSON 하나만."""
 
 SELECT = """[날짜] {date}
@@ -57,12 +60,14 @@ JSON: {{"issues": [{{
   "points": ["핵심 내용 4~5개, 각 50자 이내, 수치·주체·날짜 등 구체적으로"],
   "positions": "쟁점이 있으면 각 측 입장 요약(80자 이내), 없으면 빈 문자열",
   "outlook": "향후 일정·전망(60자 이내, 근거 없으면 빈 문자열)",
-  "why": "의미·영향 한 줄(45자 이내)"
+  "why": "의미·영향 한 줄(45자 이내). 제목을 되풀이하지 말고 '누구에게 어떤 영향인지'를 쓴다. 근거가 없으면 빈 문자열"
 }}]}}"""
 
 VERIFY = """너는 깐깐한 팩트체커다. 각 이슈 정리가 [근거]와 일치하는지 검토한다.
 {blocks}
 근거에 없는 숫자·이름·주장·전망, 과장, 정치적 편향 표현은 고치거나 지운다. 근거와 무관한 이슈는 drop=true.
+특히 확인: ①'여당/야당'·'전/현' 직함을 근거 없이 붙였는지(있으면 근거의 정당명·직함으로 교체) ②각 측 입장이 근거와 반대로 서술됐는지
+③why가 제목을 되풀이하는지(되풀이면 빈 문자열) ④사생활 의혹이 섞였는지(있으면 해당 문장 삭제)
 JSON: {{"results": [{{"id": "...", "drop": false, "background": "...", "points": ["..."], "positions": "...", "outlook": "...", "why": "..."}}]}}"""
 
 
@@ -211,7 +216,7 @@ def build(cfg: dict, recent_texts: list[str], used_links: set) -> dict:
                 cfg, SYSTEM)
             grounded = True
         except Exception as e:
-            print(f"[brief] 검색 근거 확장 실패 → 기사 근거로만 정리: {e}")
+            print(f"[brief] ⚠️ 검색 근거 확장 실패 → 기사 근거로만 정리. 원인: {e}")
     if not grounded:
         exp = ask_json(EXPAND.format(date=date, blocks=blocks,
                                      how="반드시 [관련 보도]에 있는 내용만 쓴다. 근거가 부족하면 항목을 짧게 쓴다."), cfg, SYSTEM)
@@ -224,11 +229,13 @@ def build(cfg: dict, recent_texts: list[str], used_links: set) -> dict:
                 i[k] = e[k]
         i.setdefault("points", [])
 
-    if not grounded:                      # 검색 근거 없이 쓴 경우만 기사 제목과 대조
+    if True:                              # 팩트체크: 기사 근거와 대조(검색 근거 사용 시에도 정당·직함·입장 오류 점검)
         vb = "\n\n".join(f"### {i['id']}\n[정리] " + json.dumps({k: i.get(k) for k in ("background", "points", "positions", "outlook", "why")},
                                                               ensure_ascii=False) + f"\n[근거]\n{_evidence(i['cand'], flat)}" for i in issues)
         try:
-            res = ask_json(VERIFY.format(blocks=vb), cfg, "출력은 JSON 하나만.")
+            note = ("\n[주의] 이 정리는 Google 검색으로 확인한 내용이 포함되어 있다. [근거] 목록에 없는 세부 수치·내용은 "
+                    "그 자체로 지우지 말고, 아래 ①~④ 항목과 근거와의 명백한 모순만 고친다.\n") if grounded else ""
+            res = ask_json(VERIFY.format(blocks=note + vb), cfg, "출력은 JSON 하나만.")
             for r in (res.get("results", []) if isinstance(res, dict) else res):
                 tgt = next((i for i in issues if i["id"] == r.get("id")), None)
                 if not tgt:
