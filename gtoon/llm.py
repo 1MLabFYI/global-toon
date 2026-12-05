@@ -50,7 +50,7 @@ def ask_json(prompt: str, cfg: dict, system: str = "") -> dict | list:
             for attempt in range(3):
                 try:
                     r = requests.post(API.format(model=model), json=body, timeout=180,
-                                      headers={"x-goog-api-key": key})
+                                      headers={"x-goog-api-key": key.strip()})
                     if r.status_code in (429, 404):     # 무료 한도 초과 / 모델 없음 → 다음 모델
                         errors.append(f"{model}: {r.status_code}")
                         print(f"[llm] {model} {r.status_code} → 다음 모델")
@@ -70,3 +70,40 @@ def ask_json(prompt: str, cfg: dict, system: str = "") -> dict | list:
                     errors.append(f"{model}: {str(e)[:120]}")
                     time.sleep(5)
     raise LLMError("모든 모델 실패 — " + " | ".join(errors[-6:]))
+
+
+def ask_json_grounded(prompt: str, cfg: dict, system: str = "") -> tuple[dict | list, list[dict]]:
+    """Google 검색 근거(grounding)를 켜고 호출 → (JSON 결과, 참고한 웹 출처 목록).
+    검색 도구는 JSON 강제 모드와 함께 쓸 수 없어, 본문에서 JSON을 추출한다."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise LLMError("GEMINI_API_KEY 환경변수가 없습니다.")
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": {"temperature": 0.3}}
+    if system:
+        body["systemInstruction"] = {"parts": [{"text": system}]}
+    errors = []
+    for model in cfg["llm"].get("grounded_models", cfg["llm"]["models"]):
+        for attempt in range(2):
+            try:
+                r = requests.post(API.format(model=model), json=body, timeout=240,
+                                  headers={"x-goog-api-key": key.strip()})
+                if r.status_code in (400, 403, 404, 429):
+                    errors.append(f"{model}: {r.status_code} {r.text[:150]}")
+                    break
+                if r.status_code >= 500:
+                    errors.append(f"{model}: {r.status_code}")
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                r.raise_for_status()
+                cand = r.json()["candidates"][0]
+                text = "".join(p.get("text", "") for p in cand["content"]["parts"])
+                chunks = (cand.get("groundingMetadata") or {}).get("groundingChunks") or []
+                webs = [c["web"] for c in chunks if c.get("web")]
+                print(f"[llm] {model} (검색 근거 {len(webs)}건) OK")
+                return _extract_json(text), webs
+            except (requests.RequestException, KeyError, IndexError, json.JSONDecodeError) as e:
+                errors.append(f"{model}: {str(e)[:120]}")
+                time.sleep(5)
+    raise LLMError("검색 근거 호출 실패 — " + " | ".join(errors[-4:]))

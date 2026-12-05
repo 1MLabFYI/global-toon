@@ -86,8 +86,24 @@ def _tokens(s: str) -> set[str]:
     return {w for w in re.findall(r"[가-힣]{2,}|[A-Za-z]{3,}", s.lower())}
 
 
-def is_sensitive(item: NewsItem, keywords: list[str]) -> str | None:
+STOP = {"뉴스", "속보", "단독", "종합", "오늘", "사상", "the", "and", "for", "with", "says", "new", "news"}
+
+
+def overlaps_recent(item: NewsItem, recent_texts: list[str]) -> bool:
+    """최근 다룬 주제와 핵심 단어가 2개 이상 겹치면 같은 사건으로 간주."""
+    t = _tokens(item.title + " " + " ".join(item.related_titles[:3])) - STOP
+    for r in recent_texts:
+        common = t & (_tokens(r) - STOP)
+        if len(common) >= 2:
+            print(f"[news] 최근 주제와 겹쳐 제외({', '.join(sorted(common)[:3])}): {item.title}")
+            return True
+    return False
+
+
+def is_sensitive(item: NewsItem, keywords: list[str], allow: list[str] | None = None) -> str | None:
     text = (item.title + " " + " ".join(item.related_titles)).lower()
+    for a in allow or []:                        # 허용 표현은 먼저 지움(예: 무역전쟁)
+        text = text.replace(a.lower(), " ")
     for k in keywords:
         k = k.lower()
         if k.isascii():                       # 영어는 단어 단위(war ≠ award)
@@ -128,7 +144,7 @@ def rank(items: list[NewsItem], cfg: dict) -> list[NewsItem]:
 
     kept = []
     for it in fresh:
-        hit = is_sensitive(it, scfg.get("avoid_keywords", []))
+        hit = is_sensitive(it, scfg.get("avoid_keywords", []), scfg.get("allow_phrases", []))
         if hit:
             print(f"[news] 민감주제 제외({hit}): {it.title}")
             continue

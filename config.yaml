@@ -52,6 +52,9 @@ news:
 #  - 앞에서부터 시도하고 429/오류면 다음 모델로 넘어감
 #  - 무료 한도는 프로젝트마다 다르니 Google AI Studio에서 확인
 llm:
+  grounded_models:          # Google 검색 근거용 (내용 확장 단계)
+    - gemini-flash-latest
+    - gemini-2.5-flash
   models:
     - gemini-flash-latest
     - gemini-flash-lite-latest
@@ -61,7 +64,54 @@ llm:
 
 # 게시 형식: reels(세로 영상 + 배경음악, 권장) | carousel(이미지 여러 장)
 output:
-  format: reels
+  format: briefing         # briefing(분야별 데일리 브리핑 캐러셀, 현재) | reels | carousel
+
+# 데일리 브리핑 (하루 1회 캐러셀: 표지 + 분야별 1장)
+briefing:
+  accent: "#1F6F4A"        # 포인트 색 1개만 사용
+  lookback_hours: 30
+  max_items_per_feed: 40
+  agri_nh_total: 4         # 농업+농협 이슈(=장) 수, 각 1개 이상
+  others_total: 6          # 정치·경제·국제사회·스포츠 이슈(=장) 수, 각 1개 이상
+  min_sources: 2           # 교차검증: 서로 다른 언론 2곳 이상 보도한 기사만 후보
+  dedupe_days: 3           # 최근 3일 내 다룬 사건은 제외 (dedupe: false 분야는 같은 기사만 제외)
+  use_search: true         # Gemini의 Google 검색 근거로 내용 확장(무료 한도 초과 시 자동으로 기사 근거만 사용)
+  hashtags: ["#데일리브리핑", "#오늘의뉴스", "#농업", "#농협", "#경제", "#정치", "#국제", "#스포츠"]
+  # 아주 민감한 사건만 제외 (나머지는 사실 위주로 요약)
+  avoid_keywords: [성폭, 성추행, 성희롱, 아동학대, 살해, 시신, 자살, 극단적 선택]
+  sections:                # 카드 순서 = 아래 순서
+    - key: agri
+      name: 농업
+      allow_single: true   # 교차보도 기사가 부족하면 단독 보도로 보충(보도량이 적은 분야)
+      dedupe: false        # 3일 중복 방지 해제 — 완전히 같은 기사(주소)만 제외, 유사 내용은 다시 사용 가능
+      feeds:
+        - https://news.google.com/rss/search?q=농업+OR+농산물+OR+농식품부+OR+농가+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=쌀값+OR+스마트팜+OR+한우+OR+농촌+OR+농림축산식품부+when:1d&hl=ko&gl=KR&ceid=KR:ko
+    - key: nh
+      name: 농협
+      allow_single: true
+      dedupe: false
+      feeds:
+        - https://news.google.com/rss/search?q=농협+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농협중앙회+OR+NH농협+OR+지역농협+OR+농협경제지주+when:1d&hl=ko&gl=KR&ceid=KR:ko
+    - key: politics
+      name: 정치
+      feeds:
+        - https://news.google.com/rss/search?q=국회+OR+대통령실+OR+여야+OR+정부+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/headlines/section/topic/NATION?hl=ko&gl=KR&ceid=KR:ko
+    - key: economy
+      name: 경제
+      feeds:
+        - https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=금리+OR+환율+OR+물가+OR+수출+when:1d&hl=ko&gl=KR&ceid=KR:ko
+    - key: world
+      name: 국제사회
+      feeds:
+        - https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko
+    - key: sports
+      name: 스포츠
+      feeds:
+        - https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ko&gl=KR&ceid=KR:ko
 
 # 릴스 영상 설정
 reels:

@@ -40,6 +40,13 @@ def load(who: str, pose: str) -> Image.Image:
 
 
 def missing_poses() -> list[tuple[str, str]]:
+    try:                                    # 데일리 브리핑 모드는 캐릭터를 쓰지 않음 → 생성·설치 생략
+        import yaml
+        with open(os.path.join(ROOT, "config.yaml"), encoding="utf-8") as f:
+            if (yaml.safe_load(f).get("output") or {}).get("format") == "briefing":
+                return []
+    except Exception:
+        pass
     return [(w, p) for w in ("M", "F") for p in POSES if not os.path.exists(path(w, p))]
 
 

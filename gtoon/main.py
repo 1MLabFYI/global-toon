@@ -17,6 +17,7 @@ import yaml
 
 from . import characters, compose, video
 from .photos import get_photo
+from . import news
 from .news import fetch_news
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -57,6 +58,59 @@ def build_caption(s: dict, cfg: dict) -> str:
             + f"🎨 진행자 캐릭터는 AI로 만든 일러스트입니다.\n\n{tags}")[:2200]
 
 
+def cmd_brief(args, cfg, out, hist, now):
+    """데일리 브리핑: 이슈 1개 = 1장, 농업·농협 4장 + 나머지 6장 → 캐러셀(최대 10장)."""
+    from . import briefing, compose_brief
+    names = {s["key"]: s["name"] for s in cfg["briefing"]["sections"]}
+    nodedupe_keys = {s["key"] for s in cfg["briefing"]["sections"] if not s.get("dedupe", True)}
+    if args.sample:
+        with open(os.path.join(ROOT, "assets", "sample_brief.json"), encoding="utf-8") as f:
+            brief = json.load(f)
+    else:
+        days = cfg["briefing"].get("dedupe_days", 3)
+        cutoff = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+        recent = [t for h in hist if h.get("date", "") >= cutoff for t in h.get("headlines", [])] + \
+                 [t for h in hist if h.get("date", "") >= cutoff for t in h.get("cand_titles_dedupe", [])]
+        used_links = {l for h in hist if h.get("date", "") >= cutoff for l in h.get("links", [])}
+        brief = briefing.build(cfg, recent, used_links)
+    issues = brief["issues"][:10]                          # 인스타 캐러셀 최대 10장
+    if not issues:
+        print("[brief] SKIP: 정리할 이슈가 없음")
+        return
+    with open(os.path.join(out, "brief.json"), "w", encoding="utf-8") as f:
+        json.dump(brief, f, ensure_ascii=False, indent=1)
+    files, counter = [], {}
+    for n, iss in enumerate(issues, 1):
+        counter[iss["key"]] = counter.get(iss["key"], 0) + 1
+        img = compose_brief.render_issue(iss, names[iss["key"]], counter[iss["key"]], cfg, brief, n, len(issues),
+                                         first=(n == 1))
+        fn = os.path.join(out, f"{n:02d}.jpg")
+        img.save(fn, "JPEG", quality=93, optimize=True)
+        files.append(os.path.relpath(fn, ROOT).replace("\\", "/"))
+    with open(os.path.join(out, "caption.txt"), "w", encoding="utf-8") as f:
+        f.write(briefing.caption(brief, cfg))
+    meta = {"slot": args.slot, "created": now.isoformat(), "files": files, "format": "carousel",
+            "title": brief.get("one_line") or brief["date"], "publishable": True,
+            "grounded": brief.get("grounded", False)}
+    with open(os.path.join(out, "meta.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    if not args.sample:
+        hist.append({"date": now.strftime("%Y-%m-%d"), "slot": args.slot, "title": meta["title"],
+                     "link": f"brief-{now:%Y-%m-%d}-{args.slot}",
+                     "headlines": [f"[{names[i['key']]}] {i['headline']}" for i in issues],
+                     # 3일 중복 비교용 원문 제목 — 중복 방지 해제 분야(농업·농협)는 제외
+                     "cand_titles_dedupe": [t for i in issues if i["key"] not in nodedupe_keys
+                                            for t in i.get("cand_titles", [])],
+                     "links": [l for i in issues for l in i.get("links", [])],
+                     "dir": os.path.relpath(out, ROOT).replace("\\", "/"), "status": "made"})
+        save_hist(hist)
+    summary = ", ".join(f"{names[k]} {v}" for k, v in counter.items())
+    print(f"[brief] 완료 → {out} ({len(files)}장: {summary}, 검색근거={'O' if brief.get('grounded') else 'X'})")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"dir={os.path.relpath(out, ROOT)}\n")
+
+
 def cmd_make(args, cfg):
     now = datetime.now(KST)
     out = os.path.join(ROOT, "output", now.strftime("%Y-%m-%d"), args.slot)
@@ -64,6 +118,8 @@ def cmd_make(args, cfg):
     for old in glob.glob(os.path.join(out, "*.jpg")) + glob.glob(os.path.join(out, "*.mp4")):   # 같은 슬롯 재실행 시 이전 이미지 정리
         os.remove(old)
     hist = load_hist()
+    if cfg.get("output", {}).get("format") == "briefing":
+        return cmd_brief(args, cfg, out, hist, now)
 
     if args.sample:
         with open(os.path.join(ROOT, "assets", "sample_script.json"), encoding="utf-8") as f:
@@ -73,11 +129,15 @@ def cmd_make(args, cfg):
         items = fetch_news(cfg, cfg["slots"][args.slot]["categories"])
         used = {h.get("link") for h in hist}
         items = [i for i in items if i.link not in used]
+        # 최근 3일 동안 다룬 사건과 겹치는 기사 제외(같은 사건 다른 기사 반복 방지)
+        cutoff = (now - timedelta(days=3)).strftime("%Y-%m-%d")
+        recent_texts = [f"{h.get('title', '')} {h.get('source_title', '')}" for h in hist if h.get("date", "") >= cutoff]
+        items = [i for i in items if not news.overlaps_recent(i, recent_texts)]
         if not items:
             print("[make] SKIP: 검증·필터를 통과한 뉴스 없음")
             return
         print(f"[make] 후보 {len(items)}건, 1위: {items[0].title}")
-        recent = [h["title"] for h in hist[-20:]]
+        recent = [h["title"] for h in hist if h.get("date", "") >= cutoff] or [h["title"] for h in hist[-12:]]
         try:
             script = build_script(cfg, args.slot, items, recent)
         except ValueError as e:          # 검증 통과 이슈 없음 → 이번 회차 게시 생략(정상 종료)
@@ -148,7 +208,7 @@ def cmd_make(args, cfg):
         hist.append({"date": now.strftime("%Y-%m-%d"), "slot": args.slot,
                      "title": script["topic_title"], "link": script["source"]["link"],
                      "dir": os.path.relpath(out, ROOT).replace("\\", "/"), "status": "made",
-                     "music": script.get("music", "")})
+                     "music": script.get("music", ""), "source_title": script["source"].get("title", "")})
         save_hist(hist)
     print(f"[make] 완료 → {out} ({fmt}, 사진: {sources})")
     # GitHub Actions 다음 단계로 경로 전달
@@ -176,16 +236,19 @@ def cmd_publish(args, cfg):
             except Exception as e:
                 print(f"[publish] 단순 인코딩 실패: {e}")
             media_id = publish_reel(urls[0], urls[1], caption, cfg, local_path=local, simple_path=simple)
+            kind = "reels"
         except Exception as e:                   # 릴스 실패 시 같은 장면 이미지로 캐러셀 게시(회차 유지)
             print(f"[publish] 릴스 실패 → 이미지 캐러셀로 대신 게시: {e}")
             pages = [f"{args.base_url.rstrip('/')}/{p}" for p in meta.get("pages", [])]
             media_id = publish_carousel(pages, caption, cfg)
+            kind = "carousel(릴스 실패 대체)"
     else:
         media_id = publish_carousel(urls, caption, cfg)
+        kind = "carousel"
     hist = load_hist()
     for h in reversed(hist):
         if h.get("dir") == args.dir.replace("\\", "/"):
-            h.update(status="published", media_id=media_id)
+            h.update(status="published", media_id=media_id, published_as=kind)
             break
     save_hist(hist)
 
