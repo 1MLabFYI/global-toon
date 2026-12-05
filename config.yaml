@@ -52,14 +52,12 @@ news:
 #  - 앞에서부터 시도하고 429/오류면 다음 모델로 넘어감
 #  - 무료 한도는 프로젝트마다 다르니 Google AI Studio에서 확인
 llm:
-  grounded_models:          # Google 검색 근거용 (내용 확장 단계)
+  grounded_models:          # Google 검색 근거용 (무료 한도가 없으면 자동으로 기사 근거만 사용)
+    - gemini-flash-lite-latest
     - gemini-flash-latest
-    - gemini-2.5-flash
   models:
     - gemini-flash-latest
     - gemini-flash-lite-latest
-    - gemini-2.5-flash-lite
-    - gemini-2.5-flash
   temperature: 0.8
 
 # 게시 형식: reels(세로 영상 + 배경음악, 권장) | carousel(이미지 여러 장)
@@ -84,16 +82,24 @@ briefing:
       name: 농업
       allow_single: true   # 교차보도 기사가 부족하면 단독 보도로 보충(보도량이 적은 분야)
       dedupe: false        # 3일 중복 방지 해제 — 완전히 같은 기사(주소)만 제외, 유사 내용은 다시 사용 가능
+      focus: "농식품부·정부 농업 정책, 산지에서 문제가 되고 있는 주요 현안(가격·수급·작황·피해), 가축전염병·병해충 발생 현황 등 '현황 중심' 이슈. 지역 행사·축제·수상·홍보성 기사는 제외"
+      avoid_keywords: [축제, 체험, 수상, 시상, 기부, 봉사, 후원, 장학, 나눔, 홍보대사, 개최식]
       feeds:
-        - https://news.google.com/rss/search?q=농업+OR+농산물+OR+농식품부+OR+농가+when:1d&hl=ko&gl=KR&ceid=KR:ko
-        - https://news.google.com/rss/search?q=쌀값+OR+스마트팜+OR+한우+OR+농촌+OR+농림축산식품부+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농식품부+OR+농림축산식품부+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농정+OR+직불금+OR+쌀값+OR+%22농산물+수급%22+OR+%22농업+정책%22+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=조류인플루엔자+OR+아프리카돼지열병+OR+구제역+OR+럼피스킨+OR+과수화상병+OR+병해충+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=%22산지+가격%22+OR+작황+OR+%22농가+피해%22+OR+%22출하+조절%22+when:1d&hl=ko&gl=KR&ceid=KR:ko
     - key: nh
       name: 농협
       allow_single: true
       dedupe: false
+      focus: "농협중앙회장·농협중앙회·농협경제지주 중심의 정책·사업·경영 방향. 지역농협 기사는 채소·과일 등 작물 산지의 주요 현안(가격·수급·출하·작황·산지유통)만. 지역농협의 단순 경영 실적·수상·기부·봉사·행사 기사는 제외"
+      avoid_keywords: [수상, 시상, 기부, 봉사, 후원, 장학, 나눔, 김장, 연탄, 결의대회, 정기총회, 취임식, 고향사랑기부, 윤리경영, 친절, 우수조합]
       feeds:
-        - https://news.google.com/rss/search?q=농협+when:1d&hl=ko&gl=KR&ceid=KR:ko
-        - https://news.google.com/rss/search?q=농협중앙회+OR+NH농협+OR+지역농협+OR+농협경제지주+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농협중앙회장+OR+농협중앙회+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농협경제지주+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농협+(배추+OR+양파+OR+마늘+OR+사과+OR+감귤+OR+과일+OR+채소+OR+산지)+when:1d&hl=ko&gl=KR&ceid=KR:ko
+        - https://news.google.com/rss/search?q=농협+(출하+OR+APC+OR+산지유통+OR+수급+OR+작황)+when:1d&hl=ko&gl=KR&ceid=KR:ko
     - key: politics
       name: 정치
       feeds:

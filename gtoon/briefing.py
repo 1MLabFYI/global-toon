@@ -40,6 +40,9 @@ SELECT = """[날짜] {date}
 [분야별 후보 기사 — 각 분야 안에서 여러 언론이 교차 보도한 순]
 {candidates}
 
+[분야별 선정 기준]
+{focus}
+
 할 일: 핵심 이슈를 고른다.
 - 농업(agri)·농협(nh): 두 분야 합계 정확히 {agrinh}개, 각 1개 이상 (가능하면 각 {agrinh_half}개)
 - 정치(politics)·경제(economy)·국제사회(world)·스포츠(sports): 네 분야 합계 정확히 {others}개, 각 1개 이상, 중요도에 따라 배분
@@ -113,7 +116,7 @@ def collect(cfg: dict, recent_texts: list[str], used_links: set) -> dict[str, li
                 if x != y and len(toks[x] & toks[y]) >= 3:
                     ix.sources |= {iy.source}
                     ix.related_titles = (ix.related_titles + [iy.title])[:8]
-        avoid = [k.lower() for k in b.get("avoid_keywords", [])]
+        avoid = [k.lower() for k in b.get("avoid_keywords", []) + sec.get("avoid_keywords", [])]
         verified, single, seen = [], [], []
         for it in sorted(items, key=lambda i: (i.n_sources, i.published or now), reverse=True):
             text = (it.title + " " + " ".join(it.related_titles)).lower()
@@ -191,7 +194,8 @@ def build(cfg: dict, recent_texts: list[str], used_links: set) -> dict:
     # ① 이슈 선정
     nodedupe = tuple(f"[{s['name']}]" for s in b["sections"] if not s.get("dedupe", True))
     recent_for_llm = [r for r in recent_texts if not r.startswith(nodedupe)]
-    sel = ask_json(SELECT.format(date=date, recent="\n".join(f"- {r}" for r in recent_for_llm[-40:]) or "(없음)",
+    focus = "\n".join(f"- {s['name']}: {s['focus']}" for s in b["sections"] if s.get("focus"))
+    sel = ask_json(SELECT.format(focus=focus or "(없음)", date=date, recent="\n".join(f"- {r}" for r in recent_for_llm[-40:]) or "(없음)",
                                  candidates=text, agrinh=b["agri_nh_total"], agrinh_half=b["agri_nh_total"] // 2,
                                  others=b["others_total"]), cfg, SYSTEM)
     if isinstance(sel, list):
