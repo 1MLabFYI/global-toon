@@ -365,5 +365,48 @@
   "status": "published",
   "music": "bright_01.mp3",
   "media_id": "17968745787211558"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "daily",
+  "title": "엔비디아 회계 결함 충격과 무역협정 재개 속 경제·통상 국면",
+  "link": "brief-2026-12-05-daily",
+  "headlines": [
+   "[농업] 한·메르코수르 협상에 농업 피해 보전 추진",
+   "[농업] 한우 직거래판매장 지원 예산 32억 통과",
+   "[농협] 농협·농가주부모임, 고향사랑기부제 홍보",
+   "[농협] 고양 신도농협, 윤리경영대상 수상",
+   "[정치] 전국법원장회의, 법관 탄핵 추진에 단호히 반대",
+   "[경제] 엔비디아, 재무 결함 조사로 분기보고서 연기",
+   "[경제] OECD, 한국 성장률 전망치 3.8%로 상향",
+   "[국제사회] 호르무즈 교전 속 이란, 육로 교역 확대",
+   "[스포츠] 벤투 전 대표팀 감독, K리그 전북 부임설",
+   "[스포츠] 모레노 축구대표팀 감독, 2027년까지 계약"
+  ],
+  "cand_titles_dedupe": [
+   "전국법원장회의 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\"",
+   "엔비디아, 분기보고서 제출 연기…“재무통제 중대 결함”",
+   "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+   "이란, '육로 교역' 확대 위한 정상회의 개최…미국 해상 봉쇄에 안간힘",
+   "F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'",
+   "벤투 前축구대표팀 감독, 이번엔 K리그 전북 맡나",
+   "모레노호 2027 아시안컵까지…전술·조직력 논란 넘을까"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pUVVnR3BLRWxBSDRXbVZobVhRQzdRczNPUkFyYVE1VXlmQlMxZFY2VjJmSzBPRkV2eWhDWmZ2anJNRHpZN3FJMFFGSHJXUU83aXlvYjVoMjZFSnFTQ0tRV9IBeEFVX3lxTE5MYVNhSEJ1RWtmQ3h2Q0lPWGJEUzc4a3QwRTZqcFhlbjJZSWdFU0FmekVVVmRndy1PTGJtLU9TdGw4cGkyRmk5MUp0X1dnc1pQdXdZZ1FzOUhseWRRMWp5V2JfVjVDUkdsdENlVThQWXZZdUpLMnQ1Mw?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUFpTVXlyV2MzSDVvWHFPVVlxazVvMTY3MF9wV3pwckVmOTVlS3lkWE9wdzBXbVhSVmY0NHIySE8xWF9vTTRoWktPcUh6TnBqZzQyZkRDbzRzUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMjRhMGV4YVVuUHpENGtzbm9DOEI4RzAwMGhFLXhJWXNjZHNhbjdRTnIwRlVLU2FHRm1iSWdjOFZXZ2lxcXpOeFdjSUNjcjlER0RZM1ZlQ2xFXy1zZU9qWktacmkzQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BN1BRb2lkQzdrd1dUWGt1bEhMWVJJLUdqVGFhdS1LMnJKSV9RM0d4NGpiZ1RfZ1pTWXpWdk1mT3hyNHRHNDdnYm03NXI2OUpZTFBPR1pGZm9DcS12SUxidjBwSWtrd0tCUWMyONIBb0FVX3lxTE13dVgyV2RLNEV2ZHlXNmpBYUoxWWkyWTVDTEV0NlBpemRnX1JQQVc4RUE4TFJlYXFEQzlvVHhsbmE4Z3NqODhTd3hVcGJOdTRScEdCYjNnOGJSalZpZEhUMEJCVDRUVTVYenlXWWdMaw?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFWlJGRXZlcWEyRHRva21fNTNuNmYzTWRoY2NLTlRZWjB1aUtUN0s3UHYyb0JxWU5xbUR5YjhBa0tZZkwxVHA1Nm5kZkdCeFJqTDQ2WmZSUW5RdTBMNS1LeERXTl8yVnZfa2c?oc=5",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVNNR0lqWWxKZTViNHFCOGQ3NlVHTDR5Mk1icTdYTi1fbjVCSS1SbFV1YUcxTk11ZDM4NFZlQl9QRUNQR0ZxemtDSWtoMlFMNHFQSGxpNlpfYVpfZUZodmdXNC1GTlcxZUJpSElhUGhDM2daVHVlb3BNV2hRVFc5bF9SNVkwbjQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VlNBN0o3Z0tTZXpKQ2NHVC1YajczMjFxc2ZybklfZzJQV0FUN0ZaMHlYQzRPb1kwRVFvNm5KSEZuVkV2QmRkZmlMci1jazd4VmRTcDQ5NW9nZms?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TNzZabng3NVRGajdnWTNQY0djSEljN0N2LWZyb1NlcEZteUd6dnFockZ4WlVUR084WHRQVmVGckp6Rk01WGE4SUVQTVJ6akVtQW1LSmdmbXd5bldqQ0pNR0h4S3pvUXJfZVFjTw?oc=5",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXFJMUZwc1lEam5hYVVHeVNkeFdqWmY5aUJsbFBZdTVVcFNIblRJRGNtaHF1S29qdkNYdHFOSEtIbXo0UWF5aW8yOHBIV0xteExCZ3ZzUF9jWVhwVllWeEVBaWhERFRkaXpOeXpoU1daNFc5dzctcDhQdkpuZjZ1S0thTHAtenc?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LUEp0eUlqSks3RHBETE5YOHZsTmhUcXlFQWlBZEJGMDZtMmpxR0g3WWx3ZzFKTkZSRWtXakNWRThla2Z1T016bHo5d0U4aVF0TmJSc2Z5NFlKdGNsOXJ1Ny1RSm9lVlRIb3dVVXcxZVJDZmFm0gF0QVVfeXFMUGZ1dERkN2RZS3Y1cXctSGJmVFpLN1dvMUpIaVhmZjBqVGZXUlFGVGw0NlRWbS1oU3FPcF84VmtZc0toem1RY2ZsWHhma19EMW9FSFFsOUVZU0F1Y1FKWnhSbU83MUk5MmtJY0wtS2xSMW1iR2Y?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN1p1eE1oZ3JYdGxnY3pYYmNjLXhlYlZUSTVlSzZVSTc0WlNiVXZyOUx5Rko2YTJYMk5UUURNSm9aVDNhZ19EcXo0U1FMSEQ5UkRWOEZ3UkgtYWtsNnBabnlBTUZHa1oxYVo2bEw4VGdoNlp6SDRrXzlHTGM1ZlBJRE9NTQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5OGoyeGZ3cDh4bWQ4cFhxbUZxQzlxd2s3d1JHbGJMbmNnUS1HLXluVmUzSmdQd3NrV1U0S2ZDOUFUblNWX0VKbG8wZWl5c1JYX0k2c2daVHNfNUFXVkZrQ051US0yZUpZTkE?oc=5"
+  ],
+  "dir": "output/2026-12-05/daily",
+  "status": "made"
  }
 ]
