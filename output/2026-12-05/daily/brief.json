@@ -1,301 +1,314 @@
 {
  "date": "2026년 12월 5일 (토)",
- "one_line": "엔비디아 회계 결함 충격과 무역협정 재개 속 경제·통상 국면",
+ "one_line": "대외 긴장과 가상자산 변동 속 방역·외교 대응이 이어진 하루",
  "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "headline": "안성 구제역·AI 확산에 가축 방역망 비상 점검",
+   "id": "agri-0",
+   "background": "안성 양돈농가 구제역 발생 및 고병원성 AI 확산에 따라 인접 지자체와 정부가 긴급 방역 점검에 나섬.",
+   "points": [
+    "고병원성 AI 11건, 구제역 21건 발생함",
+    "안성시 양돈농장 구제역 발생으로 이천시 긴급 대책회의 소집",
+    "이천시, 관내 유입 차단 위한 긴급 방역대책 마련 및 총력 대응",
+    "김종구 농식품부 차관, 충북 음성 등 방문해 백신접종 현장 점검",
+    "경북농협, 경북도청 비상방역상황실 격려 및 방역 공조 강화"
+   ],
+   "outlook": "겨울철 가축전염병 차단을 위한 백신 접종과 현장 점검이 지속될 예정임.",
+   "why": "",
+   "sources": [
+    "OTN뉴스",
+    "OhmyNews",
+    "경기도민일보 미디어",
+    "글로벌에픽"
+   ],
+   "n_sources": 16,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9POFZjXzN1WVhNQVY5REpZV1EzaVJ1U21vWjVNV0V4djRSOVY3TFUzTXVGRVc5YmxaSWpjU3JyNThPTkJfejZHNFhVcTFrSE1nLW9lUkJmUmhTaUkyTXZYTGtjOWJWTWdtNnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LX3BaYm5PeUZUbFJDTmhoZTJzeFZXYWNXWUpQUVhoZDcwT3A2OFlCYjhaMFVnTXJhSHVTcS1Oa2x4bGd0NlhlQUp5c2tmM0hZZGtkUWpNVVlYb29UZ2RrS0Jtd1hPZw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5JX3piNEwzSGNtUDZBUGNrSUU2WURRYkZXMzhvS1VERFg3T1Z3S0M5bVhGT1NlZ050Ni1UVi05RkpKNW1EUXppNWdXRVJFa29SdG5vLW1ldTcteU0xdkhCalB1NDh0ZENUbFMzNXRWSG1oZw?oc=5"
+   ],
+   "cand_titles": [
+    "이천시, 안성 구제역 발생에 긴급 대응, 관내 유입 차단 총력",
+    "김종구 농식품부 차관, 음성군 AI·구제역 방역 현장 점검",
+    "이천시, 안성시 구제역 발생 대응 위해 가축질병 긴급 대책회의 개최"
+   ]
+  },
   {
    "key": "agri",
    "cand": [
     0
    ],
-   "headline": "한·메르코수르 협상에 농업 피해 보전 추진",
-   "id": "agri-0",
-   "background": "한-메르코수르 협상 재개와 관련해 국내 농업 피해 우려 및 대책 마련 필요성이 제기됨.",
-   "points": [
-    "이 대통령, 한-메르코수르 협상 재개에 농업 피해 최소화 및 보전 장치 마련 입장 밝힘",
-    "협상 과정에서 농업 피해를 최소화하고 보전 장치를 만들겠다는 방침 언급"
-   ],
-   "outlook": "향후 협상 진전에 맞춰 구체적인 피해 보전 대책 수립 예정",
-   "why": "한-메르코수르 협상 재개에 따른 농업 피해 최소화 및 보전 장치 마련",
-   "sources": [
-    "뉴스1",
-    "뉴시스",
-    "문화일보"
-   ],
-   "n_sources": 3,
-   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pUVVnR3BLRWxBSDRXbVZobVhRQzdRczNPUkFyYVE1VXlmQlMxZFY2VjJmSzBPRkV2eWhDWmZ2anJNRHpZN3FJMFFGSHJXUU83aXlvYjVoMjZFSnFTQ0tRV9IBeEFVX3lxTE5MYVNhSEJ1RWtmQ3h2Q0lPWGJEUzc4a3QwRTZqcFhlbjJZSWdFU0FmekVVVmRndy1PTGJtLU9TdGw4cGkyRmk5MUp0X1dnc1pQdXdZZ1FzOUhseWRRMWp5V2JfVjVDUkdsdENlVThQWXZZdUpLMnQ1Mw?oc=5"
-   ],
-   "cand_titles": [
-    "이 대통령, 한-메르코수르 협상 재개에 \"농업 피해 최소화 장치 마련\""
-   ]
-  },
-  {
-   "key": "agri",
-   "cand": [
-    4,
-    5
-   ],
-   "headline": "한우 직거래판매장 지원 예산 32억 통과",
+   "headline": "2026년 기본형 공익직불금 전국 지급 본격화",
    "id": "agri-1",
-   "background": "축산물판매장 지원 예산이 국회를 통과하며 한우 직거래판매장에 대한 지원이 5년 만에 재개됨.",
+   "background": "2026년도 기본형 공익직불금 지급 대상이 확정되면서 지자체별로 농가 지급이 시작됨.",
    "points": [
-    "내년 축산물판매장 지원 예산 32억 원 국회 통과",
-    "한우 직거래판매장 지원 5년 만에 재개",
-    "전국한우협회, 농가소득 안정 기대 표명"
+    "강원특별자치도, 8만 5,000 농가 대상 총 1,470억 원 지급",
+    "경북 영덕군, 5,366개 농가 대상 공익직불금 90억 원 지급 최종 확정",
+    "농가 소득 안정과 농업 공익기능 증진을 목적으로 순차 지급 진행"
    ],
-   "outlook": "내년도 예산 집행으로 직거래판매장 개설 및 운영 지원 본격화",
-   "why": "5년 만의 예산 지원 재개를 통한 한우 농가 소득 안정 기대",
+   "why": "",
    "sources": [
-    "농민신문",
-    "푸드투데이"
+    "G1방송",
+    "THE NEWS",
+    "국제뉴스",
+    "노컷뉴스"
    ],
-   "n_sources": 2,
+   "n_sources": 13,
    "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CUFpTVXlyV2MzSDVvWHFPVVlxazVvMTY3MF9wV3pwckVmOTVlS3lkWE9wdzBXbVhSVmY0NHIySE8xWF9vTTRoWktPcUh6TnBqZzQyZkRDbzRzUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMjRhMGV4YVVuUHpENGtzbm9DOEI4RzAwMGhFLXhJWXNjZHNhbjdRTnIwRlVLU2FHRm1iSWdjOFZXZ2lxcXpOeFdjSUNjcjlER0RZM1ZlQ2xFXy1zZU9qWktacmkzQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNlVxR282NXdEeTV2dTczbUlsWGg0TlIxVU9kUFJhRmdwTDlFRk4tWTRaVHQtYVF1VnRDVW5uX0h1MzFSeVR4OUhuLXlwaWkxVHJfSGZLcEZ5RFBZemhjUVZWTUE1YWYxc196V3k2WQ?oc=5"
    ],
    "cand_titles": [
-    "내년 축산물판매장 지원 예산 32억원 증액…한우협회 “농가소득 안정 기대”",
-    "한우 직거래판매장 지원 5년 만에 재개…내년 예산 32억 국회 통과"
+    "영덕군, 2026년 기본형 공익직불금 90억 원 지급…5,366농가 최종 확정"
    ]
   },
   {
    "key": "nh",
    "cand": [
-    9
+    13
    ],
-   "headline": "농협·농가주부모임, 고향사랑기부제 홍보",
+   "headline": "농협하나로마트, 쿠팡이츠 연계 연말 할인전",
    "id": "nh-2",
-   "background": "농협중앙회와 농가주부모임이 고향사랑기부제 및 국산 농축산물 답례품 홍보에 나섬.",
+   "background": "농협하나로마트가 쿠팡이츠와 제휴해 연말 맞이 장보기 할인 프로모션을 진행함.",
    "points": [
-    "농협과 농가주부모임, 서울 도심서 고향사랑기부제 홍보 전개",
-    "고향사랑기부제 답례품으로 우리 농축산물 선택 독려 및 알리기 추진"
+    "농협하나로마트와 쿠팡이츠의 연계 연말 장보기 프로모션 실시",
+    "쿠팡이츠 앱을 통한 장보기 주문 시 최대 7,000원 할인 혜택 제공",
+    "연말 소비자 장바구니 물가 부담 완화를 위한 공동 행사 진행"
    ],
-   "why": "고향사랑기부제 참여 독려 및 국산 농축산물 답례품 소비 홍보",
+   "why": "",
    "sources": [
-    "PRESS9",
-    "농민신문",
-    "뉴스드림",
-    "뉴스로드"
-   ],
-   "n_sources": 7,
-   "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BN1BRb2lkQzdrd1dUWGt1bEhMWVJJLUdqVGFhdS1LMnJKSV9RM0d4NGpiZ1RfZ1pTWXpWdk1mT3hyNHRHNDdnYm03NXI2OUpZTFBPR1pGZm9DcS12SUxidjBwSWtrd0tCUWMyONIBb0FVX3lxTE13dVgyV2RLNEV2ZHlXNmpBYUoxWWkyWTVDTEV0NlBpemRnX1JQQVc4RUE4TFJlYXFEQzlvVHhsbmE4Z3NqODhTd3hVcGJOdTRScEdCYjNnOGJSalZpZEhUMEJCVDRUVTVYenlXWWdMaw?oc=5"
-   ],
-   "cand_titles": [
-    "농협·농가주부모임, “고향사랑기부제 답례품은 우리 농축산물로” 서울 도심서 홍보"
-   ]
-  },
-  {
-   "key": "nh",
-   "cand": [
-    10
-   ],
-   "headline": "고양 신도농협, 윤리경영대상 수상",
-   "id": "nh-3",
-   "background": "경기 고양 신도농협이 농협중앙회 주관 농·축협 윤리경영대상을 수상함.",
-   "points": [
-    "경기 고양 신도농협, 농협중앙회 주관 '2026년 농·축협 윤리경영대상' 수상"
-   ],
-   "why": "신도농협의 농·축협 윤리경영대상 수상",
-   "sources": [
-    "경기일보",
-    "경인일보",
-    "고양신문",
-    "농민신문"
+    "BBS 불교방송",
+    "라이센스뉴스",
+    "이데일리",
+    "코리아리포트"
    ],
    "n_sources": 4,
    "links": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFWlJGRXZlcWEyRHRva21fNTNuNmYzTWRoY2NLTlRZWjB1aUtUN0s3UHYyb0JxWU5xbUR5YjhBa0tZZkwxVHA1Nm5kZkdCeFJqTDQ2WmZSUW5RdTBMNS1LeERXTl8yVnZfa2c?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZnhXRnZLRV9IUEV6Y2IzRGZ3eXE2VUd1Z1BFWmZUMjU3Qkk2XzVvbnNOYVVZQmVZbGtCWTBCX2ZWRDBaeEk1dEF3YmM3LWRrWDJNYWJ4bHV1YUdydFRGN0J1V0VXRUcwUTJv?oc=5"
    ],
    "cand_titles": [
-    "신도농협, 농·축협 윤리경영대상 수상"
+    "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    16
+   ],
+   "headline": "무주 반딧불 샤인머스캣, 대만 수출 70톤",
+   "id": "nh-3",
+   "background": "전북 무주군의 대표 특산물인 반딧불 샤인머스캣이 대규모 대만 수출길에 오름.",
+   "points": [
+    "무주 '반딧불 샤인머스캣' 총 70톤 규모 대만 수출 추진",
+    "대만 수출 물량은 전년 대비 40% 증가한 수준 기록",
+    "해외 시장 판로 확대를 통해 지역 농가 소득 제고 도모"
+   ],
+   "why": "",
+   "sources": [
+    "경찰연합신문",
+    "무진장뉴스i",
+    "투어코리아"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUGxiT3FfTDNpalJYWFpxaUJFSUE1WVRaeGxBNHlDeXpkZURkQXdnMXV3Q2pMU3l2b0NfTnE5S3lLY0tpdGhlNzRTODRtZ3J2ODFueDlleVBBbDhrN0w5Njh5ZE9Md2pwUHY2Y3hB?oc=5"
+   ],
+   "cand_titles": [
+    "무주 반딧불 샤인머스캣, 대만 수출 70톤…전년 대비 40% 증가"
    ]
   },
   {
    "key": "politics",
    "cand": [
-    26
+    23
    ],
-   "headline": "전국법원장회의, 법관 탄핵 추진에 단호히 반대",
+   "headline": "이 대통령 \"극좌·극우 선동 세력 사익 연합 심각\"",
    "id": "politics-4",
-   "background": "법관 탄핵 추진 움직임에 전국법원장회의와 사법부 수뇌부, 여권이 반발 입장을 표명함.",
+   "background": "이 대통령이 극단적 좌우 세력의 사익 추구와 선동 정치를 강하게 비판함.",
    "points": [
-    "전국법원장회의, 재판 독립 침해하는 부당한 탄핵에 단호히 반대 입장 결의",
-    "법원장들 이견 없이 반대 합의 및 '단호히' 표현 추가",
-    "조희대 대법원장, 침묵 깨고 헌법적 책무 다하겠다고 언급",
-    "국민의힘, 대법원장 탄핵 기각 시 민주당 책임론 제기",
-    "개혁신당 이기인, 대법원장 탄핵 반대 요구"
+    "이 대통령, 극좌·극우의 '사익 연합' 시도를 가장 심각한 문제로 지목함",
+    "개인적 사욕을 좌우 가치로 포장해 선동한다고 비판",
+    "'극과 극은 통한다'며 좌우 극단주의 세력의 행태에 경고 메시지 전달"
    ],
-   "positions": "사법부·여당은 재판 독립 침해라며 반대하나 야당은 탄핵 추진 입장 견지",
-   "outlook": "헌법재판소 탄핵 심판 절차 및 정치권 공방 지속 전망",
-   "why": "사법부 수뇌부와 정치권 일각의 법관 및 대법원장 탄핵 추진 반발",
+   "why": "",
    "sources": [
-    "JTBC",
-    "KBS 뉴스",
     "MBC 뉴스",
-    "연합뉴스TV"
+    "국민일보",
+    "문화일보",
+    "연합뉴스"
    ],
    "n_sources": 5,
    "links": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVNNR0lqWWxKZTViNHFCOGQ3NlVHTDR5Mk1icTdYTi1fbjVCSS1SbFV1YUcxTk11ZDM4NFZlQl9QRUNQR0ZxemtDSWtoMlFMNHFQSGxpNlpfYVpfZUZodmdXNC1GTlcxZUJpSElhUGhDM2daVHVlb3BNV2hRVFc5bF9SNVkwbjQ?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5"
    ],
    "cand_titles": [
-    "전국법원장회의 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\""
+    "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\""
    ]
   },
   {
    "key": "economy",
    "cand": [
-    30
-   ],
-   "headline": "엔비디아, 재무 결함 조사로 분기보고서 연기",
-   "id": "economy-5",
-   "background": "엔비디아가 재무통제 결함으로 인한 보고서 제출 연기와 CEO 신변 문제 조사를 동시에 맞닥뜨림.",
-   "points": [
-    "엔비디아, 재무통제 중대 결함 사유로 분기보고서 제출 연기",
-    "내부 재무통제 결함 문제로 과거 회계보고서 재검토 착수",
-    "엔비디아 이사회, 젠슨 황 CEO의 불륜 의혹 조사 발표",
-    "트럼프 전 대통령, 젠슨 황 물러나면 엔비디아도 없다고 발언"
-   ],
-   "outlook": "회계 재검토 결과 발표 및 CEO 거취 관련 파장 주시",
-   "why": "재무통제 결함 및 CEO 조사 발표로 인한 경영 불안",
-   "sources": [
-    "KBS 뉴스",
-    "MBC 뉴스",
-    "YTN",
-    "동아일보"
-   ],
-   "n_sources": 7,
-   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VlNBN0o3Z0tTZXpKQ2NHVC1YajczMjFxc2ZybklfZzJQV0FUN0ZaMHlYQzRPb1kwRVFvNm5KSEZuVkV2QmRkZmlMci1jazd4VmRTcDQ5NW9nZms?oc=5"
-   ],
-   "cand_titles": [
-    "엔비디아, 분기보고서 제출 연기…“재무통제 중대 결함”"
-   ]
-  },
-  {
-   "key": "economy",
-   "cand": [
+    32,
     36
    ],
-   "headline": "OECD, 한국 성장률 전망치 3.8%로 상향",
-   "id": "economy-6",
-   "background": "OECD와 해외 IB들이 한국의 경제 성장률 전망치를 잇달아 상향 조정함.",
+   "headline": "트럼프, 연준에 또 금리 인하 노골적 압박",
+   "id": "economy-5",
+   "background": "트럼프가 연방준비제도의 금리 결정을 앞두고 공개적으로 금리 인하를 거듭 요구함.",
    "points": [
-    "OECD 및 해외 IB들, 올해 한국 경제 성장률 전망치를 3.8%로 상향",
-    "OECD, 내년 한국 성장률 전망치 3.1%로 제시 및 세계 경제성장률 내년 3.3% 전망",
-    "OECD, 내년에 추가 유동성 공급 시 경기 과열 및 추가 긴축 불가피 경고",
-    "OECD, 한국 잠재성장률 올해 2.1%에서 2028년 2.3%로 반등 전망",
-    "해외 IB들도 한국 내년 성장률 전망 3%대로 상향"
+    "트럼프, 연준을 향해 '잘못된 사고방식을 바꿔야 한다'고 주장",
+    "연준이 기준금리를 내려야 하며 결코 올려서는 안 된다고 압박",
+    "금리를 인하할 경우 경제성장률 20% 달성도 가능하다고 발언함"
    ],
-   "outlook": "내년 3.1% 성장 전망 속 과열 방지를 위한 거시 통화정책 운용 주목",
-   "why": "한국 성장률 및 잠재성장률 전망 상향과 경기 과열에 따른 긴축 경고",
+   "outlook": "연방준비제도의 차기 통화정책 결정에 금융시장의 관심이 쏠림.",
+   "why": "",
    "sources": [
-    "KBS 뉴스",
     "MBC 뉴스",
-    "뉴시스",
-    "대한민국 정책브리핑"
+    "YTN",
+    "매일경제TV",
+    "문화일보"
    ],
-   "n_sources": 6,
+   "n_sources": 8,
    "links": [
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TNzZabng3NVRGajdnWTNQY0djSEljN0N2LWZyb1NlcEZteUd6dnFockZ4WlVUR084WHRQVmVGckp6Rk01WGE4SUVQTVJ6akVtQW1LSmdmbXd5bldqQ0pNR0h4S3pvUXJfZVFjTw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQjFEb2JqbE5HUmdGbDYzSUZDaXZnMlhROG9mY2hJOXdTOHVEc21RT3AzdzlSaUZXdktIVFJPM1diRUdzYXA4WWhiTmpWWVdsdkx6WFFyRnk4OWhTbGozY1BLdGN0bm9rYjBkTVliRVd2SnRT0gF0QVVfeXFMTjhieUZieDRmVFE1Wl9FV2NBelVxM3FQRUROaFRJbHBZTUxDMVQ2NHJrSG53MWFBLTd4UTJoeXBmR1B4NnlOZS1XcHJUVUdoVEk5S1NCbXJpVFJYaVRycmxDQVlOcmFFZkF6MW9RY2dFMTI3ODc?oc=5"
    ],
    "cand_titles": [
-    "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%"
+    "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
+    "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야‥사고방식 잘못돼\""
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37,
+    40
+   ],
+   "headline": "양자컴퓨터 보안 위협 우려에 비트코인 급락",
+   "id": "economy-6",
+   "background": "양자컴퓨터와 AI의 암호체계 무력화 가능성이 제기되면서 가상자산 시장이 급락함.",
+   "points": [
+    "비트코인, 14% 급락하며 5만 달러(7,000만 원) 선 붕괴",
+    "코인베이스 CEO, 양자컴퓨터 위협에 '코드 레드' 위기감 표명",
+    "각국 중앙은행, AI 및 양자컴퓨터 대비 암호체계 교체 착수",
+    "정부, PQC(양자내성암호) 전환 가이드라인 준비 착수",
+    "양자컴퓨터 위협 우려로 라닉스 상한가 등 보안 관련주 급등"
+   ],
+   "outlook": "양자내성암호 전환과 가상자산 보안 표준 마련 작업이 가속화될 전망임.",
+   "why": "",
+   "sources": [
+    "IT조선",
+    "네이버페이 머니스토리",
+    "뉴스1",
+    "뉴시스"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TUV91blphNXlkakhvZHloRkZmNVZ2X1BsdDJuaC1IRnF1dmdVQjRiWjZzWmw3WmV6MnFLTTJYVlJoYk9wRHh1U3I0Vkd3b0p2dzZHMXlDZ0FPVDRrR3EzYVY0aXNldw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5"
+   ],
+   "cand_titles": [
+    "'양자컴 공포' 비트코인, 14% 급락해 4만달러대로…\"FTX 파산 때와 비슷\"",
+    "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조"
    ]
   },
   {
    "key": "world",
    "cand": [
-    41,
-    42
+    46
    ],
-   "headline": "호르무즈 교전 속 이란, 육로 교역 확대",
+   "headline": "인니 파푸아서 유혈 소요 사태로 62명 사망",
    "id": "world-7",
-   "background": "호르무즈 해협에서 군사적 충돌이 이어지는 가운데 이란이 해상 봉쇄를 뚫기 위해 우회로를 모색함.",
+   "background": "인도네시아 파푸아 지역에서 학생 사망 소문과 독립 행사 직후 유혈 폭동이 발생함.",
    "points": [
-    "이란, 미국의 해상 봉쇄에 대응해 육로 교역 확대를 위한 정상회의 개최",
-    "이란, 육로·카스피해·UAE 우회 통한 석유 밀반출 시도",
-    "미군, 호르무즈 해협서 기뢰 부설 시도 이란 무인수상정 2척 타격 및 파괴 발표",
-    "호르무즈 해협서 11월 중순 이후 상선 15척 피격 및 미군 드론 손실 확대",
-    "이란, 자국 에너지 시설 피격 시 걸프 지역 보복 경고"
+    "인도네시아 뉴기니섬 파푸아 지역에서 대규모 유혈 폭동 확산",
+    "소요 사태로 인해 최소 62명이 숨지고 69명이 부상함",
+    "대학생 사망 소문과 독립 행사 이후 시위가 유혈 사태로 번짐",
+    "파푸아 지역에서 7년 만에 발생한 대규모 인명 피해 참사로 기록됨"
    ],
-   "outlook": "해상 봉쇄 돌파 시도와 국지적 교전 지속으로 긴장 고조 전망",
-   "why": "미국의 해상 봉쇄 대응 및 호르무즈 해협 군사 충돌 격화",
+   "why": "",
    "sources": [
-    "AI타임스",
     "MBC 뉴스",
-    "YTN",
-    "news.sbs.co.kr"
-   ],
-   "n_sources": 13,
-   "links": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXFJMUZwc1lEam5hYVVHeVNkeFdqWmY5aUJsbFBZdTVVcFNIblRJRGNtaHF1S29qdkNYdHFOSEtIbXo0UWF5aW8yOHBIV0xteExCZ3ZzUF9jWVhwVllWeEVBaWhERFRkaXpOeXpoU1daNFc5dzctcDhQdkpuZjZ1S0thTHAtenc?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LUEp0eUlqSks3RHBETE5YOHZsTmhUcXlFQWlBZEJGMDZtMmpxR0g3WWx3ZzFKTkZSRWtXakNWRThla2Z1T016bHo5d0U4aVF0TmJSc2Z5NFlKdGNsOXJ1Ny1RSm9lVlRIb3dVVXcxZVJDZmFm0gF0QVVfeXFMUGZ1dERkN2RZS3Y1cXctSGJmVFpLN1dvMUpIaVhmZjBqVGZXUlFGVGw0NlRWbS1oU3FPcF84VmtZc0toem1RY2ZsWHhma19EMW9FSFFsOUVZU0F1Y1FKWnhSbU83MUk5MmtJY0wtS2xSMW1iR2Y?oc=5"
-   ],
-   "cand_titles": [
-    "이란, '육로 교역' 확대 위한 정상회의 개최…미국 해상 봉쇄에 안간힘",
-    "F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'"
-   ]
-  },
-  {
-   "key": "sports",
-   "cand": [
-    53
-   ],
-   "headline": "벤투 전 대표팀 감독, K리그 전북 부임설",
-   "id": "sports-8",
-   "background": "카타르 월드컵에서 한국 대표팀을 이끈 파울루 벤투 감독의 K리그 복귀설이 제기됨.",
-   "points": [
-    "포르투갈 매체 등에서 벤투 전 축구대표팀 감독의 K리그1 전북 현대 부임 가능성 보도",
-    "2022 카타르 월드컵 16강 이후 4년 만의 한국 복귀설 대두",
-    "김기동, 이정효 등 K리그 기존 사령탑들과의 지략 대결 구도 관심"
-   ],
-   "outlook": "전북 현대의 공식 계약 발표 여부 및 세부 협상 결과 주시",
-   "why": "벤투 전 대표팀 감독의 K리그1 전북 현대 사령탑 부임설",
-   "sources": [
-    "KBS 뉴스",
-    "SPOTV NEWS",
-    "뉴스티앤티",
-    "동아일보"
-   ],
-   "n_sources": 7,
-   "links": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN1p1eE1oZ3JYdGxnY3pYYmNjLXhlYlZUSTVlSzZVSTc0WlNiVXZyOUx5Rko2YTJYMk5UUURNSm9aVDNhZ19EcXo0U1FMSEQ5UkRWOEZ3UkgtYWtsNnBabnlBTUZHa1oxYVo2bEw4VGdoNlp6SDRrXzlHTGM1ZlBJRE9NTQ?oc=5"
-   ],
-   "cand_titles": [
-    "벤투 前축구대표팀 감독, 이번엔 K리그 전북 맡나"
-   ]
-  },
-  {
-   "key": "sports",
-   "cand": [
-    64
-   ],
-   "headline": "모레노 축구대표팀 감독, 2027년까지 계약",
-   "id": "sports-9",
-   "background": "모레노 감독이 재계약 심사를 거쳐 2027년 아시안컵까지 한국 축구대표팀을 이끌 정식 감독으로 선임됨.",
-   "points": [
-    "모레노 감독, 2027년 아시안컵까지 대한민국 축구대표팀 정식 감독으로 지휘",
-    "기술·전술 역량부터 소통 항목까지 포함된 재계약 심사 검증 진행",
-    "정식 감독 선임 후 '대한민국을 위해 큰일을 하겠다'는 포부 밝힘",
-    "전술 및 조직력 논란 극복 과제 직면"
-   ],
-   "outlook": "2027 아시안컵 본선을 향한 대표팀 체제 정비 및 전술 다듬기 돌입",
-   "why": "모레노 감독의 축구대표팀 정식 감독 선임 및 2027 아시안컵 지휘",
-   "sources": [
-    "KBS 뉴스",
-    "경기일보",
-    "뉴스티앤티",
-    "동아일보"
+    "머니투데이",
+    "연합뉴스",
+    "연합뉴스TV"
    ],
    "n_sources": 6,
    "links": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5OGoyeGZ3cDh4bWQ4cFhxbUZxQzlxd2s3d1JHbGJMbmNnUS1HLXluVmUzSmdQd3NrV1U0S2ZDOUFUblNWX0VKbG8wZWl5c1JYX0k2c2daVHNfNUFXVkZrQ051US0yZUpZTkE?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ2pVUy1xU0pwc0JfNzJsNmstY0JZcjA2T1hBM0RMVDEwTWx5UlN2UnVpLVdZYjFjQVp1QndvSFVUdFo0cHJ1T09ZaEQzbFpIeDJ4MTZGU1UyajZHM1dpNDAwTmJFZXFpaVBMUXBEZFRSVHFibDV6amZVTDlDWXR6OW53?oc=5"
    ],
    "cand_titles": [
-    "모레노호 2027 아시안컵까지…전술·조직력 논란 넘을까"
+    "인니 파푸아서 7년 만에 또 비극…독립 행사 뒤 62명 사망"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    44,
+    54
+   ],
+   "headline": "김정은 방중 이어 러시아 접촉…실리 외교 행보",
+   "id": "world-8",
+   "background": "김정은 국무위원장이 중국 톈진 방문과 함께 러시아 경제 대표단 파견으로 외교전을 펼침.",
+   "points": [
+    "김정은 방중 당시 고려항공 비정기 노선 평양-톈진 운항 확인",
+    "김정은·이설주, 톈진에서 쇼핑과 야경 관람 등 공개 일정 소화",
+    "방중 기간 김덕훈 등 북한 경제 대표단을 러시아에 파견해 접촉",
+    "청와대, '북한 핵보유를 중국이 인정할 수 없으며 침묵이 동의 아님' 평가",
+    "통일부 차관, 북한의 우크라이나전 파병 실익이 기대 이하일 것으로 분석"
+   ],
+   "outlook": "북한이 중·러를 상대로 줄타기 외교를 이어가며 실리를 모색할 전망임.",
+   "why": "",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "경향신문"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeE5oWDlDUHJuSmxKOThaelYzeWpwTlNGcEw4alZ0UUo5UjBmUzAxMENmd1NNd18xM2tXX0h5NzcxcV9Ocl9aNlRqM1lPZlFLVjNRM2FGME40ZHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nb0o3Q2ptOTQ1d1FZQUl6Y190LWtaX051d2UwUzhoaFRLM05GalJjY19zUmlkUTYwQVRqODBTNWRyRE42SGoyMGZfWWpER1ZCbEhYd05GT2ZsSkXSAWBBVV95cUxOcEt4a3p3bWRCLVJ5X0dRTEIxTzNRUV9EdGNSVUVLVk9hOUFkb0dZdE9NSW52ckJfeE10Z0RDWHFRbjBBUlhZbWhwOUlTNThIYmdfaTFzZ2hVWlVSSGRQVDU?oc=5"
+   ],
+   "cand_titles": [
+    "“김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항”",
+    "'두마리 토끼' 다 잡겠다?…김정은, 방중 기간 러시아에도 손짓"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    56
+   ],
+   "headline": "손흥민 소속 LAFC, 사령탑에 낭시 감독 선임",
+   "id": "sports-9",
+   "background": "미국 메이저리그사커(MLS) LAFC가 윌프리드 낭시 감독을 새 사령탑으로 선임함.",
+   "points": [
+    "LAFC, MLS컵 우승 경험을 보유한 윌프리드 낭시 감독 선임 공식 발표",
+    "낭시 감독은 'MLS 올해의 감독'을 수상한 바 있는 검증된 지도자임",
+    "플레이오프 1라운드 탈락 이후 팀 정상 도전을 위한 감독 교체 단행",
+    "MLS는 내년부터 추춘제 전환 및 30개 팀 5개 디비전 재편 예정"
+   ],
+   "outlook": "낭시 감독 체제 아래 차기 시즌 MLS 정상 탈환을 목표로 팀을 재정비함.",
+   "why": "",
+   "sources": [
+    "KBS 뉴스",
+    "뉴스1",
+    "머니투데이",
+    "미주중앙일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SOXhxekFFVktGbFJsSzJSVkZKYlczbUFhX1RnTUtLX2xmbFhCclkzMUJ4WUdlcUZ4RlNuMlRJa0FTVjNTQ2xjdFlsbk55cGJ6ZU5UYk04YUQ4RGc?oc=5"
+   ],
+   "cand_titles": [
+    "손흥민의 LAFC, 새 사령탑에 ‘MLS컵 우승’ 낭시 감독 선임"
    ]
   }
  ],
