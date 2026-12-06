@@ -503,5 +503,49 @@
   ],
   "dir": "output/2026-12-06/daily",
   "status": "made"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "daily",
+  "title": "대통령 청와대 관저 입주와 일본 금리 인상 추진 속 대내외 현안 지속",
+  "link": "brief-2026-12-07-daily",
+  "headlines": [
+   "[농업] 전남광주 공익직불금 4653억 확정",
+   "[농업] 경기 안성 구제역 발생 방역 총력",
+   "[농협] 서귀포 골프공 크기 우박 강타 피해",
+   "[농협] 농협 전남광주본부 통합 새해 출범",
+   "[정치] 이 대통령 부부 청와대 관저 입주",
+   "[경제] 일본은행 기준금리 1.5% 인상 방침",
+   "[경제] 시중은행 정기예금 연 4%대 속속 등장",
+   "[국제사회] 아이젠코트 소수정부 선언 네타냐후 위기",
+   "[국제사회] 사우디 파이살리아 타워 후티 드론 피격",
+   "[스포츠] 삼성 원태인 4년 195억 FA 계약"
+  ],
+  "cand_titles_dedupe": [
+   "이 대통령 “직주일치, 일 할 시간 더 확보돼 기뻐”…청와대 관저 입주",
+   "BOJ, 금리 1.5% 인상 방침 정부에 전달…올해 세 차례 인상 전망",
+   "은행들 예금금리 인상 러시… 최고 年4%대 정기예금 증가",
+   "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 퇴진 초읽기",
+   "[속보]이스라엘 아이젠코트 연정 구성 성공…네타냐후 19년 집권 막내리나",
+   "사우디 수도 랜드마크 파이살리아 타워, 후티 드론 피격(종합)",
+   "프로야구 삼성, FA 투수 원태인과 4년 총액 195억원에 계약"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KaEtTSkpXUXhFRlJLVDBpajJURExFN0ZJTmxMdTZwTFo4NTdHZzJRV0tZNVNfYjlPY0s5ejRmanYwdWVmZFE?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE54RDVUbXZGaFk5V3MwVjJxWXJMSUNHMF9HLWs0N1JEWDdacktOVXpwbGZIbFp6UllsTVlmOTJLVmZuZEVTc2ZUbThsaDRRS2hCOEM0ajdHMkdQbzcxT2Mzai13aGdjNDhOQWFFeXhfTjRCSC120gF0QVVfeXFMTnhENVRtdkZoWTlXczBWMnFZckxJQ0cwX0ctazQ3UkRYN1pyS05VenBsZkhsWnpSWWxNWWY5MktWZm5kRVNzZlRtOGxoNFFLaEI4QzRqN0cyR1BvNzFPYzNqLXdoZ2M0OE5BYUV5eF9ONEJILXY?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE15VXo5ZktGTEN3SVRKT2M4MHduMk9TNjJ0UFI2X1puZkJvRnBYbXFhbWx6OEwtNHBoQmdkckRQS2RtSEtjOUVIOUFhVGpiZDVxZUlzSnh5akxHSlpYLUh0RUNkUmhmM3M4NmxDVmV1Q2ZxdUXSAXNBVV95cUxNeVV6OWZLRkxDd0lUSk9jODB3bjJPUzYydFBSNl9abmZCb0ZwWG1xYW1sejhMLTRwaEJnZHJEUEtkbUhLYzlFSDlBYVRqYmQ1cWVJc0p4eWpMR0paWC1IdEVDZFJoZjNzODZsQ1ZldUNmcXVF?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSTktVHZjZldaT3h5UTFmbXpDeUJJS2dvNGloU0pZOTZiaF96b3dkOGRCZjA4bEZUQng5aWJWUE4zd0Q0VFhxS3lJV2ZTRUJsX2lGcFZUYy1xQTlkVWQtSFlldEk4Q2NucURZ?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zaHZncndFQ2JqQW1aVkFqYjFWWHZJbHRZQnREcmxIOTNBRUppT1puQlg3VEJwa29XYjROX2lBcWNqQjlmRXo5RVB3cVNNUzFhTE5qa19mcFd3NWxlNloyQ3E4Y0ZhQk5zSUpj0gFuQVVfeXFMUFdqVjBIZ1hSMmNCeHBRVXhJXzdlNjhOdVJqeWxNQ1dtVnJKMVJHVXJ2SVB3dDRORTFyMFducjNHdThEZVk0MFdoR0F0cWdqUzYyd2hzQ0dHRk9Id1FWaWhWeTZsNlA2MVRsTnk3NWc?oc=5",
+   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43WkJXREdNbm9PSVlVZWItQTJCbHpTYlh1ckVrQlUtUEh4THduYVpDYkQ5ZFhpNGhrVDhqaEttcFVOSkpXcVRrWm5xeFNTbVVQ?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQlJaVDFMSTl1cDEzSllGWU0zcjVtWjRnX1lxTnh5SVVwUnk0cHBFYkNoaHpUeHlVMjBaUVhIVWxadndZOGNOeVRfaUFZeWJNcHNxb0dzblpZdVAxeFVjQUlvcmF2NmhqZ2VZ?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdEd1azhTTFFXU21Ia0NINXprX1pkME5qdzhXTzRIMGFUSkdyaE50ODQ2N3VPX09pN2xrWHdOMWNFWENjWE01U3V0TGxobE9CSTk5Z2pxNkRoUTZWMmM1NjRCdDFUOUoxTEhkelFPZUE?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHTUJUc1lrWlE5NE45N1JfTG5VcDZUUUlSOGRPaHBFdUw0TzhHSTdvenFRWmpoemxxWGF5UHMtZV95Tm5YZkR6bXlvUjFqdnVnSUtVRkc1UEdTUXVQQmFBMTR6a205X0M5MEZKUWxzSm50dno4VFHSAWZBVV95cUxPQ29sRXpmR2dhWTN5NDZJTElNdHdfY3h3bWF6eVRuMXJ0eVZOUkl2RFJWWWVEQ2QwdTJNNDFsQWlsQW1iLUU5VFBrdFVGWUYzcTg2OW9kZ21QeWVlLWFnSjVSVTM2dGc?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUWVkODBUdURlei1DdjhmbzgyN211WndrU1M2VjRrOC1vUmpBajY4MFRoWkRsWl9xaVZhU1NhWW1vZXNaN0Y5TDZNeHdsT09qb0toQzFnaDh5Qm9KS19lUGdNNXpQOTN3cjlHZlpmOHYtWExG?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iaF94ZER4VXRGbnJaTVpleU44R21pOGZRZExiMDlkNENEc2NsM0d1OHMtMTBzVVk5V3A2Sy1LS0JZMmdFSS04djJFMFNuVDA4cU5qVUc2b3dTaXPSAWBBVV95cUxOWU10N09TNnRpdGI2Q1RLVDJKSGNjLVNRMHFvQ0VTRnhHbEREZFduVG9nb1FoRFl1V2NuLUxVWk9SbFNTQlZFS1FOcy1NRm5hX0VyMUtXdWJEVnRLa1lhY1E?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15R2NTdUJUWEh2ajNfOWV3Rm85aURDU2NHUDNEVXhKMzhTdlRtNzNfVmtLbmhIMDY1NHpoS2dpUUlsYVpjSFZtV2p1cktZUnRoM1RWSDZFRXE1TE3SAWBBVV95cUxOcEhoZGZZaFZKRWRvcnlycnAtUjM0OFZKRFJWSERZNmh0MW9kYndSUWs1cFFGYjh6a0NhZ2dBRVBCN2ItT0hMZWdYTFNybHoyR2FZMFlGS3RvakNhTEItbkM?oc=5"
+  ],
+  "dir": "output/2026-12-07/daily",
+  "status": "made"
  }
 ]

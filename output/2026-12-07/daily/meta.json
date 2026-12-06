@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-07T06:32:16.610769+09:00",
+ "files": [
+  "output/2026-12-07/daily/01.jpg",
+  "output/2026-12-07/daily/02.jpg",
+  "output/2026-12-07/daily/03.jpg",
+  "output/2026-12-07/daily/04.jpg",
+  "output/2026-12-07/daily/05.jpg",
+  "output/2026-12-07/daily/06.jpg",
+  "output/2026-12-07/daily/07.jpg",
+  "output/2026-12-07/daily/08.jpg",
+  "output/2026-12-07/daily/09.jpg",
+  "output/2026-12-07/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "대통령 청와대 관저 입주와 일본 금리 인상 추진 속 대내외 현안 지속",
+ "publishable": true,
+ "grounded": false
+}
