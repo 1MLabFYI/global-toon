@@ -1,0 +1,326 @@
+{
+ "date": "2026년 12월 7일 (월)",
+ "one_line": "제주 우박 피해 긴급 점검 속 테슬라 합병 결렬·환율 최저치 기록",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    2,
+    3,
+    5,
+    6,
+    9,
+    10
+   ],
+   "headline": "제주 등 겨울 호우·우박 농작물 피해",
+   "id": "agri-0",
+   "background": "절기 대설을 맞아 제주 및 호남 일대에 겨울철 호우와 골프공만 한 대형 우박이 쏟아지면서 농작물 피해가 발생함.",
+   "points": [
+    "우박·호우로 인한 농작물 피해 신고가 6천ha에 육박함",
+    "제주 서귀포 등지에서 감귤밭 초토화 및 차량 파손 등 피해 속출",
+    "농림축산식품부와 제주도가 피해 현장 점검 및 신속 조사 실시",
+    "농식품부는 농가 피해 최소화를 위한 긴급 복구 지원에 돌입함"
+   ],
+   "outlook": "피해 농가 대상 긴급 복구 지원 및 수급 상황 점검 추진 예정",
+   "why": "제주 감귤 농가 등의 소득 손실과 수급 불안 우려 해소에 영향",
+   "sources": [
+    "livesnews.com",
+    "nbn 시사경제",
+    "농민신문",
+    "농어업경제귀농신문"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtd3pVbzBFME14bTkySjV4ZHl2RkJVdUdtLTZUaWxYbEc1dm9ab0tUS1BPNFk0VTdRU2p4eHlDOXZfQmxQREdHNjBnZFF6VXczQkpNRHdsZTRrdXpPNlJBbDZIaXBiT1ZZcWE4?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1RVWFVRTBXbC1yTDQzVlVmOE5BZi15TGhsZjNrVms1Yk85MGNoZHBTQ3B0Ujg0azgyclQzVXpSUTVNZkRPb05VZTl5cHFkWjZnUzE3alBFQ1VUbFczcGM2Q1VLc0djWTYwVndLX250QzVGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LZUpNQUdjakUwQlRNdmItZjRDc1oxQkd1LWVEZUpLMktoQmE3bFBHeFBReThfSk10Q0hNX283d3NCRzhkY29GSnhwaVZQbjBVdTlZRUJLdDlWU0VFNHJ5UmZrMHk3cm9aeHI0ZVR3?oc=5"
+   ],
+   "cand_titles": [
+    "호우·우박 피해 대비 긴급 점검…“농가 피해 최소화 총력”",
+    "[제주] 제주 우박 피해 5,740ha 덮쳤다, 제주도와 농식품부 총력 대응 돌입",
+    "농식품부, 겨울철 호우·우박 등 농업 분야 피해 및 대비상황 긴급점검"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1
+   ],
+   "headline": "지자체 공익직불금 순차 지급 개시",
+   "id": "agri-1",
+   "background": "농가 소득 안정을 도모하기 위해 각 지방자치단체가 기본형 공익직불금 지급을 본격적으로 시작함.",
+   "points": [
+    "강진군, 8일 8,151개 농가에 공익직불금 221억 원 지급",
+    "부여군 307억 원, 정읍시 376억 원, 무안군 265억 원 등 순차 지급",
+    "세종시는 농업인 8,255명에게 101억 원 지급",
+    "부안군은 소득 기준 완화로 지원 대상 농가 확대"
+   ],
+   "outlook": "전국 각 지자체별로 대상 농가에 공익직불금 순차 집행 지속 예정",
+   "why": "농업인들의 경제적 부담 경감 및 기초 소득 안정화에 기여",
+   "sources": [
+    "KJA뉴스통신",
+    "LG헬로비전",
+    "www.thepowernews.co.kr",
+    "경남미디어"
+   ],
+   "n_sources": 23,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhRjZWWkNCcmZQMmJWdjlvT1ZTczFwcHpEVUQwOW9SdWhwOG1aQm5QeHh4ekFZb3Y3Zmt2d241cUhqN2lidVdEMnZ5X1ZLTFNsa284Tkt2VXdFUUM1c2N4ZHF6RjZrLVNPWklaRlVtM3E?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBVHdYRm5EV3ZoMXNpa2J4TVF6YVJWR2hfYTJHaFEyYnkzY0xsaVRtNXJyc3pnYTdiTzcxRmZMM01UZnZZMHRIV2cxaVByNGpZUGM0TFBLck94ZXNiZkxGWW40YkhtNHBUVHE00gFvQVVfeXFMUHh1VTBKVjVKdjdYbHVxTVBUb3BDXzFFMksybXJqZHdJeU5LRFFYbFFMZ1YxWEpvSUVQdGoycVZVRHJBYU80ZE10M2pBVEo2cHJhUndWOFFsOHZIREdaT210a0lQSjhkSUxHaWRHbzRV?oc=5"
+   ],
+   "cand_titles": [
+    "강진군, 8일 8151개 농가에 기본형 공익직불금 221억원 지급",
+    "부안군, 공익직불금 319억원 지급…소득 기준 완화로 농가 지원 확대"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    14,
+    20,
+    22
+   ],
+   "headline": "농협경제지주, 현장형 AI 과제 11건 공개",
+   "id": "nh-2",
+   "background": "농협경제지주가 업무 혁신을 가속하고 농가 지원을 강화하기 위해 직원들이 개발한 현장 맞춤형 인공지능(AI) 과제를 발표함.",
+   "points": [
+    "소속 직원 21명이 석 달간 AI 과제 26건을 개발함",
+    "이 중 실무형 우수 과제 11건을 최종 공개함",
+    "하나로마트 운영 진단 및 농업인 지원사업 발굴 등에 AI 접목",
+    "현장 중심의 AI 혁신을 통해 업무 효율성 제고 추진"
+   ],
+   "outlook": "현장 맞춤형 AI 기술의 실무 적용 확대 및 농가 지원사업 고도화",
+   "why": "농업경제사업의 업무 효율화와 농가 소득 증대 체계 마련에 영향",
+   "sources": [
+    "PRESS9",
+    "글로벌뉴스통신GNA",
+    "뉴스드림",
+    "뉴스로드"
+   ],
+   "n_sources": 15,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ucUhLR1NxY0Y1ZlMweFFJQ2pNdjZxNTlsaDM1TVBvWGZfTXhCemxFV3pXZkNCMk1YUHZrdUQyQUFOd0hhaHYwOUVKMmNsWjZxUUtBQkxrdEs?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5aVTJNb0RaVHB3TDEwdnk4SE1jN3d6Q0tKRXlIWWY5ZXJ3NzhwZll3ZEEtamthQ29LX0d3NUhRbFhQMmpDR3NQcXFtQnRId0FjVmZyXzlZcElUZDJ0V0czbFRhUmUxaHN5NVlvMkxhSTRLZ9IBdEFVX3lxTE81U0p6cTBKYkVwSmVlVzl2MUpyQlZiNGxhZmZZWkVQV2dtNDhGU21DZzZyZkxnZ1g5MmJhcW9PSThuTllYTU1JV2lCZ3NpdzByNkx0YjB6M1R5cHVXbjhEZXhvUUtZa09kWGMzMFlQOHFiUy1B?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YeWhNVkEzQUZ1dDBxNWljQkdIMDFkU1J6bUZFY2VkWEJJcXhQWnhSNmRtOUhwWGh2WTdTRTJpX0twODEzdUJ4RlJ3dURnMzQ5LUM4NXNnNWN3N1RHc280Z19zWnEzTExtd1VmbUFHMDBjdGlhUlFNZEFGQQ?oc=5"
+   ],
+   "cand_titles": [
+    "농협경제지주, 현장 업무에 AI 접목…실무형 과제 11건 공개",
+    "농협경제지주, 직원 21명이 AI 과제 26건 개발…농업경제사업 혁신 속도",
+    "농협경제지주, 현장 중심 AI 혁신 본격화…업무 효율 높인다"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    19
+   ],
+   "headline": "농협, 우수 청년농업인 30명 선정",
+   "id": "nh-3",
+   "background": "청년 농업인의 안정적인 영농 정착을 지원하기 위해 농협이 우수 청년농업인을 선발하고 종합 지원 계획을 밝함.",
+   "points": [
+    "농협중앙회는 우수 청년농업인 30명을 최종 선정함",
+    "선정된 청년농업인에게 교육, 금융, 판로 지원을 연계하여 제공",
+    "안성팜랜드 겨울축제 '메리윈터팜' 개최 등 다양한 연계 행사 진행"
+   ],
+   "outlook": "우수 청년농업인 대상 맞춤형 자금 및 판로 지원 지속 예정",
+   "why": "농촌 지역의 미래 인재 육성 및 청년층 영농 정착률 제고에 기여",
+   "sources": [
+    "Korea IT Times",
+    "보건신문",
+    "사회적경제뉴스",
+    "여성소비자신문"
+   ],
+   "n_sources": 4,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxNkNMbDNLdzJzOGo4aDZhQVNIYm03cEY2SlZJc3l6eENPVVhxenA5OWtJUU05RldYZXJjeE1nYmNvOUtTWFktazMtU3hqdUhTdUpNVFhqbGt0MkVVQ3dOOUxBbnMzVU0?oc=5"
+   ],
+   "cand_titles": [
+    "농협, 우수 청년농업인 30명 선정...안성팜랜드 겨울축제 '메리윈터팜' 개최"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    29
+   ],
+   "headline": "리얼미터 이 대통령 지지율 35.3%",
+   "id": "politics-4",
+   "background": "여론조사 결과 이 대통령의 지지율이 하락세를 보이고 정당 간 지지도 구도가 나타남.",
+   "points": [
+    "이 대통령 지지율은 35.3%로 지난 조사 대비 1%p 하락함",
+    "호남 지역에서도 지지율이 50% 밑으로 떨어지며 2주째 하락세 기록",
+    "정당 지지도 조사에서 국민의힘은 4주 연속 오차범위 밖에서 민주당을 앞섬"
+   ],
+   "outlook": "여론 추이에 따른 정치권의 대응 전략 변화 예상",
+   "why": "국정 동력 및 향후 정국 운영 방향에 직접적인 영향 미침",
+   "sources": [
+    "MBC 뉴스",
+    "경향신문",
+    "뉴시스",
+    "비즈니스포스트"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Yzd2Zm9PcVlPdE5pNGhvZHREa3BiT2dMVjRRYUxwRWMtbEJ1TjF3RDlvZHF4M3B1LVhWbTZORXZMTXFKek90bFBxVWdiZURyOC1NZ1pGUDMyQdIBX0FVX3lxTE9ySkxFZUZ4NnpodC14LU45Zmh6aXNtcjFXVE40b0wxN0t5dFdabnNFWjdEYjdyb0k4R0F6UlAxaWFuNVU4NXA1dUtSeGdJLUZubXNOVWd0MndVdFRjVW04?oc=5"
+   ],
+   "cand_titles": [
+    "이 대통령 지지율 35.3%, 1%p 하락…국민의힘, 4주 연속 오차 범위 밖 민주당 앞서[리얼미터]"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "테슬라·스페이스X 합병 최종 결렬",
+   "id": "economy-5",
+   "background": "테슬라와 스페이스X 간의 합병 추진이 기업가치 평가 등에 대한 이견을 좁히지 못하고 무산됨.",
+   "points": [
+    "테슬라와 스페이스엑스의 합병이 최종 결렬됨",
+    "기업가치 평가 및 몸값에 대한 이견이 주요 결렬 원인으로 작용함",
+    "합병 무산 소식 여파로 테슬라 주가가 10% 하락함",
+    "기술주 약세와 테슬라 쇼크가 겹치며 나스닥 지수가 하락 마감함"
+   ],
+   "outlook": "글로벌 기술주 및 증시 변동성에 지속적인 영향 미칠 전망",
+   "why": "글로벌 증시 투자자들과 관련 기술주 투자 심리에 타격",
+   "sources": [
+    "경향신문",
+    "네이버페이 머니스토리",
+    "마켓인",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NEY1Rzc4aVlCNnM2R3RNXzJFeDhiYWdveWg5V25aZDMtcjZ3TllBbTEyT0stbmtpSUNPSHpQanpmOHRKNGxCY3lsR2RkVUNGRzdIekMwRklxRWJNUEwxNDJEN0MzVUlFMVBFR3lnSQ?oc=5"
+   ],
+   "cand_titles": [
+    "테슬라·스페이스엑스 ‘사상 최대 합병’ 결렬…몸값 이견 못 좁혀"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    39
+   ],
+   "headline": "원/달러 환율 1,314.4원, 장중 최저",
+   "id": "economy-6",
+   "background": "외환시장에서 원/달러 환율이 하락세를 보이며 장중 최저치를 기록함.",
+   "points": [
+    "원/달러 환율이 1,314.4원을 기록하며 장중 2년 2개월 만에 최저 수준 경신",
+    "바클레이즈 등은 기업의 달러 매도 영향으로 원화 강세가 지속될 것으로 분석",
+    "환율 변동성이 커질 수 있다는 전망과 함께 주식시장 대비 필요성 제기",
+    "코스피는 LG에너지솔루션 등 2차전지 약세 속 하락 마감함"
+   ],
+   "outlook": "향후 기업 달러 매도세와 대외 경제 변수에 따른 환율 변동성 지속",
+   "why": "국내 수출입 기업의 실적과 국내 증시 자금 흐름에 영향",
+   "sources": [
+    "MBC 뉴스",
+    "글로벌이코노믹",
+    "뉴스1",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNzM2Y29YSmw5enVwdW1YRHVHVXpQOFhPTll6MUF0MWxETjF3Vy1WMnFYbENaSF90dWNiRWF0dzJCeFNreU5oRGZCRERlU0F6ZGV5d1psaGtZRXpBdko5R1Y2eGwxWVRobW5KTU13UlNpb2EzaGU4Xzg5VDRDMF9IX1lXLTlVaU9oVHBtaXhnN0h2cGVQLWwyU2hZSzZoWGhxM1RPQlB5MXFfUjhJTXVQVUl5NUE3c05DV0tpbjdocW9KdVBja2pLc1lSTTNRN25JT2Vxamp3?oc=5"
+   ],
+   "cand_titles": [
+    "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "미 정부 셧다운 시한 임박, 이란전 쟁점",
+   "id": "world-7",
+   "background": "미 연방정부의 예산안 처리 시한이 다가온 가운데, 이란 전쟁 관련 추가 예산 편성을 두고 의회 협상이 난항을 겪음.",
+   "points": [
+    "미 연방정부 셧다운 시한이 임박했으나 합의 시간이 부족한 상황",
+    "예산안 처리의 최대 쟁점은 '이란 전쟁' 추가 예산으로 확인됨",
+    "의회는 '방어용'으로 한정해 이란전쟁 추가예산 절충안을 논의 중임",
+    "트럼프 대통령은 민주당이 셧다운 강행 시 미군 이동 가능성을 시사함"
+   ],
+   "positions": "트럼프·공화당 측은 예산안 처리를 압박하며 미군 재배치 가능성을 경고했고, 민주당 등은 이란전 예산 규모 등을 두고 대립함",
+   "outlook": "시한 내 예산안 합의 불발 시 연방정부 일시적 업무 중단(셧다운) 발생 가능성",
+   "why": "미국 연방정부 기능 마비 및 글로벌 안보·외교 정책에 파장",
+   "sources": [
+    "MBC 뉴스",
+    "VOA 한국어 홈페이지",
+    "YTN",
+    "경향신문"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mTTBjbUstU3FqZGxqUzV4dWtfUkhwVW9XRENVSUZXVDVzY3AxY2UxM2RHb2F2eHFIVkgtaTZkeDJFR2V2Q0hzUk1ad25namIzZHdmdlpaUFRXd0ZiVmNybHZMUjB0YmM?oc=5"
+   ],
+   "cand_titles": [
+    "미국 셧다운 시한 임박…예산안 최대 쟁점 ’이란 전쟁’"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    64
+   ],
+   "headline": "이동경, 2년 연속 K리그 MVP 수상",
+   "id": "sports-8",
+   "background": "울산 소속의 이동경이 뛰어난 활약을 펼치며 K리그 최고의 영예인 최우수선수(MVP)에 2년 연속 선정됨.",
+   "points": [
+    "울산의 이동경이 2년 연속 K리그 MVP를 수상함",
+    "우승팀 프리미엄과 경쟁을 뚫고 'K리그 전설' 이동국과 어깨를 나란히 함",
+    "울산은 대전에 1-3으로 패했으나 시즌 2위로 유종의 미를 거둠",
+    "김기동 감독은 구단 측에 투자를 요청함"
+   ],
+   "outlook": "이동경의 향후 소속팀 활약 및 내년 시즌 K리그 구단들의 전력 보강 예상",
+   "why": "국내 프로축구 팬들과 선수 개인의 명예 및 선수 가치 상승에 영향",
+   "sources": [
+    "Goal.com",
+    "KBS 뉴스",
+    "경기일보",
+    "뉴시스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hVi0taThpRFI4b0twQU14VlVFdGxRaWloZjZuTFk5SkhMZDlXVEJIazdQQ3BhYldLZWNhU2dXVWxvdWFScFoweExvbUhOMjR1RlFzTS1RSnFTTlQwSEN4bkdzMllSeHc?oc=5"
+   ],
+   "cand_titles": [
+    "이동경, 2년 연속 K리그 왕좌…우승팀 프리미엄 뚫었다"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    68
+   ],
+   "headline": "안세영, BWF 올해의 여자 선수 4연패",
+   "id": "sports-9",
+   "background": "배드민턴 국가대표 안세영이 세계배드민턴연맹(BWF) 시상식에서 성과를 거둠.",
+   "points": [
+    "안세영이 BWF '올해의 여자 선수' 상을 4년 연속 수상함",
+    "선수들이 직접 선정한 여자 선수상도 3년 연속 수상함",
+    "외신과 배드민턴계로부터 논란의 여지 없는 최고의 선수로 찬사 받음",
+    "남자 복식의 서승재-김원호도 2년 연속 수상에 성공함"
+   ],
+   "outlook": "BWF 월드투어 파이널스 등 남은 국제 대회에서의 추가 기록 달성 도전",
+   "why": "한국 배드민턴의 위상 제고 및 선수 개인의 세계적 입지 공고화",
+   "sources": [
+    "Olympic Channel",
+    "뉴스핌",
+    "동아일보",
+    "머니투데이"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmRGcFZqOVd4Zk9PWEpoQ3NVbEVjaG0yRkV2WUNnS3A3SVBGZmZMbUdFMm5MbHp3OTQ2cUp2WEFCVHBSQW53Y0tWanpjZW5xbng3Rmlmb2VZX3Q4cEdYT04zTU9xQXpvaUdNeDdEOXBBWEpXaXpiN3p5ZTNHOENoNktWTlVQTWdxQk1rNG41WjU2ZnJuUU5hRUlnZw?oc=5"
+   ],
+   "cand_titles": [
+    "배드민턴: 안세영, 4년 연속 'BWF 올해의 여자 선수' 영예 – 통산 최다 여자 수상자 등극"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
