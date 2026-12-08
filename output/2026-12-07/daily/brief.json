@@ -1,0 +1,313 @@
+{
+ "date": "2026년 12월 6일 (일)",
+ "one_line": "대통령 청와대 관저 입주와 일본 금리 인상 추진 속 대내외 현안 지속",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1
+   ],
+   "headline": "전남광주 공익직불금 4653억 확정",
+   "id": "agri-0",
+   "background": "농가 소득 안정과 살림 지원을 위해 지자체별 기본형 공익직불금 지급 규모가 확정됨.",
+   "points": [
+    "전남광주 지역에 기본형 공익직불금 4653억 원 지급 확정됨",
+    "지급 규모 기준 전국 최대 수준 기록함",
+    "관내 21만 9000개 농가 및 농업인을 대상으로 순차 지급 진행됨",
+    "전북 장수군은 6095농가 대상 104억 원 지급 확정함"
+   ],
+   "outlook": "대상 농가 대상 순차적 지급 진행 예정임.",
+   "why": "지역 21만여 농가의 소득 보전과 살림 안정에 기여함",
+   "sources": [
+    "KBC광주방송",
+    "경향신문",
+    "글로벌경제신문",
+    "남도일보"
+   ],
+   "n_sources": 25,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9KaEtTSkpXUXhFRlJLVDBpajJURExFN0ZJTmxMdTZwTFo4NTdHZzJRV0tZNVNfYjlPY0s5ejRmanYwdWVmZFE?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE54RDVUbXZGaFk5V3MwVjJxWXJMSUNHMF9HLWs0N1JEWDdacktOVXpwbGZIbFp6UllsTVlmOTJLVmZuZEVTc2ZUbThsaDRRS2hCOEM0ajdHMkdQbzcxT2Mzai13aGdjNDhOQWFFeXhfTjRCSC120gF0QVVfeXFMTnhENVRtdkZoWTlXczBWMnFZckxJQ0cwX0ctazQ3UkRYN1pyS05VenBsZkhsWnpSWWxNWWY5MktWZm5kRVNzZlRtOGxoNFFLaEI4QzRqN0cyR1BvNzFPYzNqLXdoZ2M0OE5BYUV5eF9ONEJILXY?oc=5"
+   ],
+   "cand_titles": [
+    "전남광주통합특별시, 공익직불금 4653억원 지급…전국 최대 규모",
+    "전남광주시, 공익직불금 4천653억 원 확정... 21만 9천 농가 순차 지급"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    5,
+    6
+   ],
+   "headline": "경기 안성 구제역 발생 방역 총력",
+   "id": "agri-1",
+   "background": "경기 안성 지역 축산 농가에서 구제역이 발생해 인접 지자체들로 긴급 방역 비상이 걸림.",
+   "points": [
+    "경기 안성 축산 농가에서 구제역 발생 확인됨",
+    "인근 이천시 지역 내 유입 차단 위해 방역 긴급 강화함",
+    "충남 홍성군 구제역 확산 방지 및 유입 차단 방역 총력 대응"
+   ],
+   "outlook": "인접 지자체 중심 유입 차단 및 긴급 방역 조치 지속됨.",
+   "why": "인근 축산 밀집 지자체의 구제역 확산 위험 차단 필요",
+   "sources": [
+    "대전일보",
+    "브릿지경제",
+    "충청타임즈",
+    "팔당유역신문"
+   ],
+   "n_sources": 4,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE15VXo5ZktGTEN3SVRKT2M4MHduMk9TNjJ0UFI2X1puZkJvRnBYbXFhbWx6OEwtNHBoQmdkckRQS2RtSEtjOUVIOUFhVGpiZDVxZUlzSnh5akxHSlpYLUh0RUNkUmhmM3M4NmxDVmV1Q2ZxdUXSAXNBVV95cUxNeVV6OWZLRkxDd0lUSk9jODB3bjJPUzYydFBSNl9abmZCb0ZwWG1xYW1sejhMLTRwaEJnZHJEUEtkbUhLYzlFSDlBYVRqYmQ1cWVJc0p4eWpMR0paWC1IdEVDZFJoZjNzODZsQ1ZldUNmcXVF?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSTktVHZjZldaT3h5UTFmbXpDeUJJS2dvNGloU0pZOTZiaF96b3dkOGRCZjA4bEZUQng5aWJWUE4zd0Q0VFhxS3lJV2ZTRUJsX2lGcFZUYy1xQTlkVWQtSFlldEk4Q2NucURZ?oc=5"
+   ],
+   "cand_titles": [
+    "홍성군, 구제역 유입 차단 방역 총력",
+    "안성서 구제역 발생…이천시, 지역 유입 차단에 방역 강화"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    14
+   ],
+   "headline": "서귀포 골프공 크기 우박 강타 피해",
+   "id": "nh-2",
+   "background": "제주 서귀포 일대에 골프공만 한 우박이 쏟아져 수확기 농작물과 시설에 막대한 피해가 발생함.",
+   "points": [
+    "제주 서귀포에 골프공 크기 대형 우박 낙하함",
+    "수확철 감귤 및 월동무 농가에 광범위한 피해 발생함",
+    "비닐하우스 파손 및 차량 파손 피해 잇따라 발생함",
+    "제주도와 정치권 긴급 대응 및 특별재난지역 지정 요구 나옴"
+   ],
+   "outlook": "피해 조사 진행 및 특별재난지역 지정 여부 검토 예정임.",
+   "why": "수확철 감귤·월동무 농가 타격 및 복구 지원 시급함",
+   "sources": [
+    "데일리환경",
+    "제주뉴스",
+    "톱스타뉴스"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zaHZncndFQ2JqQW1aVkFqYjFWWHZJbHRZQnREcmxIOTNBRUppT1puQlg3VEJwa29XYjROX2lBcWNqQjlmRXo5RVB3cVNNUzFhTE5qa19mcFd3NWxlNloyQ3E4Y0ZhQk5zSUpj0gFuQVVfeXFMUFdqVjBIZ1hSMmNCeHBRVXhJXzdlNjhOdVJqeWxNQ1dtVnJKMVJHVXJ2SVB3dDRORTFyMFducjNHdThEZVk0MFdoR0F0cWdqUzYyd2hzQ0dHRk9Id1FWaWhWeTZsNlA2MVRsTnk3NWc?oc=5"
+   ],
+   "cand_titles": [
+    "골프공 만한 '우박' 덮친 서귀포, 감귤·월동무·비닐하우스·차량 피해 속출…특별재난지역 지정 요구…道·여야 정치권 긴급 대응"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    15
+   ],
+   "headline": "농협 전남광주본부 통합 새해 출범",
+   "id": "nh-3",
+   "background": "지역 조직 효율화 및 통합 흐름에 맞춰 농협중앙회와 농협은행의 전남·광주 본부가 합쳐짐.",
+   "points": [
+    "농협중앙회 및 농협은행 전남·광주 지역본부 전격 통합 결정됨",
+    "내년 1월 1일 통합 조직 공식 출범 예정임",
+    "광역 단위 통합 조직 개편 통해 업무 체계 정비 추진함"
+   ],
+   "outlook": "새해 첫날인 1월 1일 전남광주 통합본부 공식 가동 예정임.",
+   "why": "전남·광주 지역 농협 금융 및 중앙회 지원 체계 일원화",
+   "sources": [
+    "뉴시스",
+    "서울신문",
+    "여수MBC"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43WkJXREdNbm9PSVlVZWItQTJCbHpTYlh1ckVrQlUtUEh4THduYVpDYkQ5ZFhpNGhrVDhqaEttcFVOSkpXcVRrWm5xeFNTbVVQ?oc=5"
+   ],
+   "cand_titles": [
+    "농협중앙회·은행 전남광주 통합…내년 1월 1일 출범"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    23
+   ],
+   "headline": "이 대통령 부부 청와대 관저 입주",
+   "id": "politics-4",
+   "background": "한남동 관저 생활을 마무리하고 1672일 만에 대통령 집무실과 관저가 청와대로 일원화됨.",
+   "points": [
+    "이 대통령 부부 청와대 관저로 공식 이사 마침",
+    "용산 이전 후 1672일 만에 청와대 완전체 복귀함",
+    "이 대통령은 직주일치로 일할 시간 더 확보돼 기쁘다고 밝힘",
+    "기존 한남동 관저 시대 공식 마침표 찍음"
+   ],
+   "why": "대통령 직주일치 구현으로 국정 운영 집중도 제고됨",
+   "sources": [
+    "JTBC",
+    "경향신문",
+    "국제신문",
+    "대한민국 청와대"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQlJaVDFMSTl1cDEzSllGWU0zcjVtWjRnX1lxTnh5SVVwUnk0cHBFYkNoaHpUeHlVMjBaUVhIVWxadndZOGNOeVRfaUFZeWJNcHNxb0dzblpZdVAxeFVjQUlvcmF2NmhqZ2VZ?oc=5"
+   ],
+   "cand_titles": [
+    "이 대통령 “직주일치, 일 할 시간 더 확보돼 기뻐”…청와대 관저 입주"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    31
+   ],
+   "headline": "일본은행 기준금리 1.5% 인상 방침",
+   "id": "economy-5",
+   "background": "장기 저금리 기조를 유지해 온 일본은행이 통화정책 정상화를 위해 추가 금리 인상을 추진함.",
+   "points": [
+    "일본은행 기준금리 1.5%로 인상 방침 정부에 전달함",
+    "인상 확정 시 31년 만에 최고 수준 금리 기록하게 됨",
+    "연내 세 차례 인상 전망 속 정책 정상화 속도 냄",
+    "820원대 기록하던 역대급 엔저 현상 변화 주목됨"
+   ],
+   "outlook": "이달 일본은행 금융정책결정회의서 금리 인상 공식 확정 전망임.",
+   "why": "글로벌 외환시장 엔화 가치 반등 및 환율 흐름 영향",
+   "sources": [
+    "Investing.com 한국어",
+    "MBC 뉴스",
+    "YTN",
+    "동아일보"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdEd1azhTTFFXU21Ia0NINXprX1pkME5qdzhXTzRIMGFUSkdyaE50ODQ2N3VPX09pN2xrWHdOMWNFWENjWE01U3V0TGxobE9CSTk5Z2pxNkRoUTZWMmM1NjRCdDFUOUoxTEhkelFPZUE?oc=5"
+   ],
+   "cand_titles": [
+    "BOJ, 금리 1.5% 인상 방침 정부에 전달…올해 세 차례 인상 전망"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    33
+   ],
+   "headline": "시중은행 정기예금 연 4%대 속속 등장",
+   "id": "economy-6",
+   "background": "자금 유치를 위한 은행권 수신 경쟁이 치열해지며 주요 정기예금 금리가 가파르게 상승함.",
+   "points": [
+    "시중은행 정기예금 최고 금리 연 4%대 상품 속속 등장함",
+    "KB국민·우리은행에 이어 하나은행 등 수신금리 줄인상 동참함",
+    "연말 목돈 유치 경쟁 치열함",
+    "은행권 예금금리 상승으로 예테크 수요 재차 증가함"
+   ],
+   "outlook": "연말 수신 유치 경쟁 지속되며 고금리 상품 유지 전망임.",
+   "why": "금융소비자 연말 목돈 굴리기 선택지 확대 및 이자 수익 증가",
+   "sources": [
+    "KBC광주방송",
+    "동아일보",
+    "머니투데이",
+    "서울경제"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHTUJUc1lrWlE5NE45N1JfTG5VcDZUUUlSOGRPaHBFdUw0TzhHSTdvenFRWmpoemxxWGF5UHMtZV95Tm5YZkR6bXlvUjFqdnVnSUtVRkc1UEdTUXVQQmFBMTR6a205X0M5MEZKUWxzSm50dno4VFHSAWZBVV95cUxPQ29sRXpmR2dhWTN5NDZJTElNdHdfY3h3bWF6eVRuMXJ0eVZOUkl2RFJWWWVEQ2QwdTJNNDFsQWlsQW1iLUU5VFBrdFVGWUYzcTg2OW9kZ21QeWVlLWFnSjVSVTM2dGc?oc=5"
+   ],
+   "cand_titles": [
+    "은행들 예금금리 인상 러시… 최고 年4%대 정기예금 증가"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    18,
+    51
+   ],
+   "headline": "아이젠코트 소수정부 선언 네타냐후 위기",
+   "id": "world-7",
+   "background": "이스라엘에서 4주간의 연정 협상 끝에 새 정부 구성 선언이 나옴.",
+   "points": [
+    "아이젠코트 '소수 정부' 구성 공식 선언 통보함",
+    "의원 6명 합류 확보해 정권교체 승부수 띄움",
+    "네타냐후 총리는 순차 교대안 제시하며 반격 시도함",
+    "네타냐후 실각 및 퇴진 초읽기 돌입함"
+   ],
+   "positions": "아이젠코트 측 소수정부 통한 정권교체 추진 vs 네타냐후 측 총리 순차 교대 제안하며 버티기",
+   "outlook": "이스라엘 의회 조만간 새 정부 신임 표결 진행 예정임.",
+   "why": "이스라엘 정권교체 현실화 및 중동 정세 중대 분기점",
+   "sources": [
+    "MBC 뉴스",
+    "SBS 뉴스",
+    "YTN",
+    "경북매일"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUWVkODBUdURlei1DdjhmbzgyN211WndrU1M2VjRrOC1vUmpBajY4MFRoWkRsWl9xaVZhU1NhWW1vZXNaN0Y5TDZNeHdsT09qb0toQzFnaDh5Qm9KS19lUGdNNXpQOTN3cjlHZlpmOHYtWExG?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5"
+   ],
+   "cand_titles": [
+    "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 퇴진 초읽기",
+    "[속보]이스라엘 아이젠코트 연정 구성 성공…네타냐후 19년 집권 막내리나"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    42
+   ],
+   "headline": "사우디 파이살리아 타워 후티 드론 피격",
+   "id": "world-8",
+   "background": "예멘 후티 반군이 주요 거점에 대한 공습을 확대하며 충돌이 격화됨.",
+   "points": [
+    "사우디 수도 랜드마크 파이살리아 타워 후티 드론에 피격됨",
+    "후티 반군 홍해 파라산제도 항구에도 탄도미사일 발사 공격함",
+    "후티 측 사우디 공습으로 8명 사망·10명 부상했다고 발표함",
+    "이란 당국 이번 충돌 격화에 대해 통제 불능 상황이라고 경고함"
+   ],
+   "outlook": "양측 간 공습 및 미사일 보복 타격 이어지며 확전 우려 지속됨.",
+   "why": "사우디 도심 안보 위협 고조 및 중동 지역 군사적 불안 확대",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "YTN",
+    "뉴스1"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iaF94ZER4VXRGbnJaTVpleU44R21pOGZRZExiMDlkNENEc2NsM0d1OHMtMTBzVVk5V3A2Sy1LS0JZMmdFSS04djJFMFNuVDA4cU5qVUc2b3dTaXPSAWBBVV95cUxOWU10N09TNnRpdGI2Q1RLVDJKSGNjLVNRMHFvQ0VTRnhHbEREZFduVG9nb1FoRFl1V2NuLUxVWk9SbFNTQlZFS1FOcy1NRm5hX0VyMUtXdWJEVnRLa1lhY1E?oc=5"
+   ],
+   "cand_titles": [
+    "사우디 수도 랜드마크 파이살리아 타워, 후티 드론 피격(종합)"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    61
+   ],
+   "headline": "삼성 원태인 4년 195억 FA 계약",
+   "id": "sports-9",
+   "background": "프로야구 삼성 라이온즈가 투수 원태인과 대형 FA 계약을 체결함.",
+   "points": [
+    "삼성 라이온즈 투수 원태인과 4년 총액 최대 195억 원 계약 체결함",
+    "역대 FA 투수 최고액 수준의 대형 계약 기록 수립함",
+    "어린 시절 삼성 시구자로 인연 맺은 후 잔류 확정함",
+    "삼성 우승 주역 페덱은 지바 롯데 입단으로 KBO 떠남"
+   ],
+   "outlook": "원태인은 다음 시즌에도 삼성 에이스로 선발진을 이끌 예정임.",
+   "why": "삼성 라이온즈의 핵심 토종 에이스 투수 전력 장기 확보",
+   "sources": [
+    "Chosunbiz",
+    "KBS 뉴스",
+    "데일리스포츠한국",
+    "동아일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15R2NTdUJUWEh2ajNfOWV3Rm85aURDU2NHUDNEVXhKMzhTdlRtNzNfVmtLbmhIMDY1NHpoS2dpUUlsYVpjSFZtV2p1cktZUnRoM1RWSDZFRXE1TE3SAWBBVV95cUxOcEhoZGZZaFZKRWRvcnlycnAtUjM0OFZKRFJWSERZNmh0MW9kYndSUWs1cFFGYjh6a0NhZ2dBRVBCN2ItT0hMZWdYTFNybHoyR2FZMFlGS3RvakNhTEItbkM?oc=5"
+   ],
+   "cand_titles": [
+    "프로야구 삼성, FA 투수 원태인과 4년 총액 195억원에 계약"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
