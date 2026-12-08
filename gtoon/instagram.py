@@ -44,6 +44,45 @@ def _wait(base: str, cid: str, token: str, limit_s: int = 600):
     raise IGError(f"container {cid} 처리 시간 초과")
 
 
+def _find_recent_post(base: str, uid: str, token: str, caption: str, within_min: int = 20) -> str | None:
+    """게시 요청이 오류를 돌려줘도 실제로는 올라간 경우가 있어, 최근 게시물에서 같은 캡션을 찾아 확인."""
+    try:
+        data = _call("GET", f"{base}/{uid}/media", fields="id,caption,timestamp", limit=5, access_token=token)
+    except IGError as e:
+        print(f"[ig] 최근 게시물 조회 실패: {e}")
+        return None
+    head = (caption or "")[:40]
+    now = time.time()
+    for m in data.get("data", []):
+        ts = m.get("timestamp", "")
+        try:
+            import calendar
+            t = calendar.timegm(time.strptime(ts[:19], "%Y-%m-%dT%H:%M:%S"))   # 인스타 시간은 UTC
+        except Exception:
+            t = now
+        if (m.get("caption") or "")[:40] == head and now - t <= within_min * 60:
+            return m["id"]
+    return None
+
+
+def _publish_safely(base: str, uid: str, token: str, cid: str, caption: str) -> str:
+    """media_publish 실패 시: 실제로 올라갔는지 확인 → 안 올라갔으면 한 번 더 시도(중복 게시 방지)."""
+    try:
+        return _call("POST", f"{base}/{uid}/media_publish", creation_id=cid, access_token=token)["id"]
+    except IGError as e:
+        print(f"[ig] 게시 응답 오류: {e}")
+        for wait in (20, 60):
+            time.sleep(wait)
+            mid = _find_recent_post(base, uid, token, caption)
+            if mid:
+                print(f"[ig] 오류 응답이었지만 실제로 게시됨 확인 → media id {mid}")
+                return mid
+        if "2207051" in str(e) or "request limit" in str(e).lower():
+            raise                                   # 인스타 활동 제한: 재시도하면 더 악화되므로 중단
+        time.sleep(60)
+        return _call("POST", f"{base}/{uid}/media_publish", creation_id=cid, access_token=token)["id"]
+
+
 def publish_carousel(image_urls: list[str], caption: str, cfg: dict) -> str:
     token = _env("IG_ACCESS_TOKEN")
     uid = _env("IG_USER_ID")
@@ -60,9 +99,9 @@ def publish_carousel(image_urls: list[str], caption: str, cfg: dict) -> str:
     car = _call("POST", f"{base}/{uid}/media", media_type="CAROUSEL",
                 children=",".join(children), caption=caption[:2200], access_token=token)
     _wait(base, car["id"], token)
-    pub = _call("POST", f"{base}/{uid}/media_publish", creation_id=car["id"], access_token=token)
-    print(f"[ig] published media id {pub['id']}")
-    return pub["id"]
+    mid = _publish_safely(base, uid, token, car["id"], caption[:2200])
+    print(f"[ig] published media id {mid}")
+    return mid
 
 
 def _upload_resumable(base: str, uid: str, token: str, path: str, caption: str, cover_url: str | None) -> str:
