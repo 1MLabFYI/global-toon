@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-09T14:07:27.593240+09:00",
+ "files": [
+  "output/2026-12-09/daily/01.jpg",
+  "output/2026-12-09/daily/02.jpg",
+  "output/2026-12-09/daily/03.jpg",
+  "output/2026-12-09/daily/04.jpg",
+  "output/2026-12-09/daily/05.jpg",
+  "output/2026-12-09/daily/06.jpg",
+  "output/2026-12-09/daily/07.jpg",
+  "output/2026-12-09/daily/08.jpg",
+  "output/2026-12-09/daily/09.jpg",
+  "output/2026-12-09/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "지자체 공익직불금 지급과 연준 금리 결정 주목",
+ "publishable": true,
+ "grounded": false
+}

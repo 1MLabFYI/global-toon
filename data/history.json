@@ -592,5 +592,49 @@
   ],
   "dir": "output/2026-12-08/daily",
   "status": "made"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "daily",
+  "title": "지자체 공익직불금 지급과 연준 금리 결정 주목",
+  "link": "brief-2026-12-09-daily",
+  "headlines": [
+   "[농업] 지자체, 2026년 공익직불금 순차 지급",
+   "[농업] 수원 일월저수지 야생조류 고병원성 AI 검출",
+   "[농협] 농협, 제주 우박 피해 복구 및 무이자 자금 지원",
+   "[농협] 농협중앙회, 11개 법인 CISO 긴급 대책회의",
+   "[정치] 국힘, 조희대 탄핵 발의에 국회 일정 검토",
+   "[정치] 감사원, 선관위 투표지 방치 및 회계 부실 적발",
+   "[경제] 트럼프 연준 금리 압박 지속 속 연준 결정 촉각",
+   "[경제] 코스피, 반도체 고점론 방어하며 5300선 회복",
+   "[국제사회] 독일 극우당, 2차대전 후 첫 주총리 당선",
+   "[스포츠] 원태인 4년 195억 삼성 잔류…골든글러브 발표"
+  ],
+  "cand_titles_dedupe": [
+   "국힘 \"조희대 탄핵은 광기‥국회 일정 전면 보이콧 검토\"",
+   "\"투표지 무단 접근 방치·선거 기간 휴직자에 성과금\"‥선관위 총체적 부실",
+   "트럼프, \"미 금리 세계 최저여야\"...연준, 0.25%p 인상 전망",
+   "반도체 고점론 막아준 순환매…코스피 5300 회복",
+   "독일 극우정당, 제2차 세계대전 이후 첫 주정부 집권",
+   "“이제 태인이가 형이죠”…‘4년 195억’ 원태인 잔류에 웃음꽃 핀 삼성 강민호"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0aGNsOFRFbGxsQ3JVMjZ6MmY0RmMwZk16UVBwUXZlQjFhT2RmVnhzNzFfT0VlVFpRZ01uWUxCSmlIcG1pcktnc29CUUdyOGdLN1VPQjNTNENhQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tU0h5VGdKU0JCSWZwZl91ZU81bExfQ01GUUFrdlB6ZGhQMjZTOXlkWWF6ejk2dnpneXBhQ0dUTWFkejJMX090cTE0aXJOa2lFemxrZU1R?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mOHhiT2VnWW5GRXRxRG5XNjdfaEJVOVhIZEJ0MmpjUEtyQXhsTXIzLUlZQ1BzQW9EX2J4LUpfLXdlLXRNY1NuR09BM2hXLXZfVmlTSHo5SWo2cnZwTmNtdEsyX0RYWEd1S0930gFrQVVfeXFMTWY4eGJPZWdZbkZFdHFEblc2N19oQlU5WEhkQnQyamNQS3JBeGxNcjMtSVlDUHNBb0RfYngtSl8td2UtdE1jU25HT0EzaFctdl9WaVNIejlJajZydnBOY210SzJfRFhYR3VLT3c?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lcXhBSHJWb0M1MFJmTy0zWjBvYjhPSjE1dXM2TngtVURBdUMyRGM0ekVJRnlvSllWWmpoU2JnRWt0WFprYWdydTFVTlZWZmE5UFBHRTktcTNNWUpXSXV4cndSUFpYWTNYbnE40gFrQVVfeXFMTWVxeEFIclZvQzUwUmZPLTNaMG9iOE9KMTV1czZOeC1VREF1QzJEYzR6RUlGeW9KWVZaamhTYmdFa3RYWmthZ3J1MVVOVlZmYTlQUEdFOS1xM01ZSldJdXhyd1JQWlhZM1hucTg?oc=5",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU1pIa3pCT3ZleDI0NFZ1SFZCRzFtQ0EwWGNGdUZ2WUE0eXQwT3JBZzA4RGVMOTYzNUdFY2I3U3hBOE5YVnlzblNVRmJkMThNTUY2NFczY3d6YkxKWDRz?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tUFQ1TXhNa1drWXpFRDlNWS1vQVo3U09fUmNSaWlKNWJkRG03M21sbmN3M05sc0ZIVlpGTklkQTJjTXBpTEFlazA4Si1FbTlNUjUtTHZUQ1Q0ZTlFaTJLb2tTQUhzX3Nq?oc=5",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zazlDZEM3cHRLLUEydGtQQnZDRDZfd1A2UGxfZjlhMmtUTXZKclpjVTFjZ3lwVzd0NTNhUlV4QjZGV3ZGb3UxWFVGUFFzMEk5OE5VSDhpZ1d2NEc3T29ZN1NZbHRNdDlJWGZfdGthWVF5SnllbXVsQtIBeEFVX3lxTE1PU1RtbUFObXVmMUttS3JDTG5TYTZjb3ZOY0oxbFNOd2xDRkRvVHl6LUc4c01QY0FYTkpBb1EtSVBZN3MtdFR4SFlFYkxCQkRUcXpKWFBhNzhIbGxJTWhjMDlpYTV1b1ZfR0RNR1lSZl9NaC1lM0s3TA?oc=5",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFByNU5CSEtabGhfZHJVV3RrSXJ2QnU4NXlKLXB6cGxqd01UT3dpNVpGS3RaakREdlIxZTMxZFZNSDI3TUwyMjVvd2dXaDNYalA5OGxyZG5XWllUSENWbVFIV0dObmpaZ09LSVI2LXZhWXdYMnVLbHR5Y9IBeEFVX3lxTFA3aXk3b2ZLNy1VNG5nNDB2VUNJSnhHTGNTSV9sYjJkV2VHbWlnRGd1NlRQa3B1ZHlBNlVjNlJCVExnRmFWaG00WXFSMDFCQ1pPeUpTeTg0WVhJTVh0ZXIxTXg2ZDVLQmZoa2dtRjNHRncwMGhwVURGVw?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLVc0UloyeEVoSkhzcFhVUXlFWC1tazNuZkJ3blY2dVFMMUJCRGlOSFc3cDJQTmd5RHNZSXc4TEF6NTdnd3JUaU1oelJkVDRZZ2QtclhGdUNORmJoZWU0ZFZBcC1jYWxuRWZR?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZk5jRzE2cFVBUFVXZ2tneUtnRVZBTjd6RTFmQjVzTG5SMlo4Nno4WE9yRTdCRzA2LWxfX05fd1NmWFcwZlAwTGlPMDZ2bm1lUlVQb2w5eHlJWHMxMEpCRGg1VWp3SzZT0gFuQVVfeXFMUFNTRXNmbzUxMGFzN2lPaGxoWVJKcThPNGl0Z1kwQ2hZaWZkVXY2d3l0QXYydnYzTzlPamF5dHV6R29kRkVHQnE3MlBVLTVfYkpwRHJBTkNuSGxYUHNqSzliNEROYU93NWxTOXExalE?oc=5",
+   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pRVhBRWlZVkd2a3pvTG5RSTNVNkJHMmxtN2s3UHh3MzhXUVJtd0QtOW5sVF9tZkhlUUhxSnFpdC1MUzNYeVFQMF9HR2VYdUtaSFphMXlqQWliT1YzbUHSAWNBVV95cUxPcy0tV3kxU2pMUGg3THdGTFRzM2Z4WE45SDRLT0V4NEFWcXhXLXNlODB5b045Smo5dUF5aWdjMktmMVlZcXNRYlQySDF0Z2tiYWlWZlpyMUpHbVlpQ2txbW1fR0E?oc=5",
+   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45SkNNbXhxMG1vaVhoN1k4eGJrOFlOZHFTZFFYdjZIalhxZ0xzbnExQUFlQkI3Tm5scU9HQ1QtTVdLdXF3emphdWNSa2haeDlt?oc=5"
+  ],
+  "dir": "output/2026-12-09/daily",
+  "status": "published",
+  "media_id": "17982239922151771",
+  "published_as": "carousel"
  }
 ]
