@@ -636,5 +636,44 @@
   "status": "published",
   "media_id": "17982239922151771",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "daily",
+  "title": "구제역 확산과 미국 연준의 기준금리 인상 등 주요 이슈 브리핑",
+  "link": "brief-2026-12-10-daily",
+  "headlines": [
+   "[농업] 경기 안성 돼지농장 구제역 추가 확진",
+   "[농업] 당진시, 겨울철 과수화상병 사전예방 중점 추진",
+   "[농협] 농협, 우박 피해 제주 농가 복구·금융지원 총력",
+   "[농협] 농협중앙회·농협경제지주, 부실장급 인사 단행",
+   "[정치] 국회, 조희대 대법원장 탄핵안 표결 돌입",
+   "[정치] 철도노조, 파업 9시간 앞두고 잠정 합의",
+   "[경제] 미국 연준, 기준금리 0.25%p 인상",
+   "[경제] 롯데온, 회원 714만명 개인정보 유출",
+   "[국제사회] 이 대통령, 13~19일 미주 순방 G20 참석"
+  ],
+  "cand_titles_dedupe": [
+   "[속보] 국회 본회의서 조희대 대법원장 탄핵안 표결 돌입",
+   "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+   "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
+   "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
+   "[속보]이 대통령, 13~19일 미주 순방…미 G20 정상회의 참석, 페루·캐나다 방문"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIV3UtWVBBSENsbWlqQjZJalpIdFByUTd0OGl3YjBiYnBsSEFCMENwSnFlNTBfV3dxZjVmUlNSdGF4aGVUaEdYakJlWDY0Wnl6RmdXTVk0eEFMTmEtd3hJRlNGZExwNU5RdGc?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMm9MNUh3V0VvdGZfelU1Y3VxZ2tLSUY3Si03Tko4aXRZQkNMYmtJQy1oT3d3LUhwV3RhV04tMUVucVMwc2cyOTRfaWtWQ0luVjQ1V0JJNDJUUW01SnNxTTdZWUxTc0UyOHgwVU5PRXNwd9IBdkFVX3lxTE1hRE84cFU0bk51dWhHRFRKNWs2b05wLU5GcVozMEZJUEk5U01Wck1nZnJDYUhXMFlDNGthcEVUNkwtaHNVa3NVV2FLRGRyYnl2aG92ZDJWbm9XbWFTdDVINjU2T0d4amVaa0I4QmhUeUhwVURKclE?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bU5zeGtYSjNQVHRyWnd2OXJiRlI5a0xKUFJPa1Mzb2tCa1lvXzQzZjRfa3VLLWJqeFA5aFJqckh3SDlaSFFDNHJaRDZRNVUyMUw5ckItdE84RFkzby1Sci1wc2tjVVo0ZHVZ0gFwQVVfeXFMT19vRzBJWHhBT0dpWEc5eG9Ka3ItYmdSZWFFZncwY2ZzWVZzeEhkdW9Rb2FwV3Y2cElxaEJhWnN4Wm9TRDZ6NVV4Z2g1NTVReFdsX1JVVGs5UmI4QzAwWTZaVDF1WjYxSmVaeVJOSnJwRw?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YWRqMjdUWU8xSHQ1Q1Q4a210clByLVVoaDRqMWRTUDc2UWtrYXo3V05QTU5ZSzVkZnNlemxicUdFMmVpN3F1T21hUzVoM1V5V0FGZlpPdFpSVHlCTEs0V2FQdURQMFNvX3VxSkNZY2Q1TmdZX0HSAWZBVV95cUxNczhyeXRobzRSMXV6SXZES2w2dm5la3YtOVhRX08ySmtNZ2NvcEVHZVVNZXVEcXRmU3ROaDRhVXJHckdFUEI0QVJ4OWdTZmMtZzFEbDdIUkJhd1VERE1idkQ0RWtYdmc?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4SmZuMlFnUDZTOUprTl84SzY3YUpuZ1V3R0dBM1dZQVJZSDU5QW9Ec2JzNm9ZbzkyUGFPMktpVFRaTGFDeHA1N3dnb3JnMVVPX2N0QUNEbkhnUXpRODRoaWFWSjl5SkI2aXhTS2UyUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WG55MGlXS0t2ZVlxQXBwNFJtd1VwY3M2aTh6bDFSQldxYWkzUEgwS0hJdWxoelhha2FZc2dUdTV0LS01QUJEMkF5ZWM3ckZUQXhUYTBWU3pzNmfSAWBBVV95cUxOdDJBMTJ0bktKWUZwYjVuTEpMV21HaVpoaFZpbU9WTVoxdC1VUDk5Mm9IZmZyb25tTkpIY2o5ZGJzTEpWV195Rkgxc1E2SGJfenN2aHpCaXU4MlBQMUYxaEw?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6YmhuSU5qQVNDZkFwdlp1Nlg1MTBpN0dKYzJkVU8xUUY4SzNUcWlwQVo1c014eUR3TjhVS0ZaaEpzTWRySnVOUDFseEh3cVZCRWllMlpJel9QZw?oc=5"
+  ],
+  "dir": "output/2026-12-10/daily",
+  "status": "published",
+  "media_id": "17960985327324863",
+  "published_as": "carousel"
  }
 ]

@@ -1,0 +1,19 @@
+{
+ "slot": "daily",
+ "created": "2026-12-10T18:04:56.649910+09:00",
+ "files": [
+  "output/2026-12-10/daily/01.jpg",
+  "output/2026-12-10/daily/02.jpg",
+  "output/2026-12-10/daily/03.jpg",
+  "output/2026-12-10/daily/04.jpg",
+  "output/2026-12-10/daily/05.jpg",
+  "output/2026-12-10/daily/06.jpg",
+  "output/2026-12-10/daily/07.jpg",
+  "output/2026-12-10/daily/08.jpg",
+  "output/2026-12-10/daily/09.jpg"
+ ],
+ "format": "carousel",
+ "title": "구제역 확산과 미국 연준의 기준금리 인상 등 주요 이슈 브리핑",
+ "publishable": true,
+ "grounded": false
+}

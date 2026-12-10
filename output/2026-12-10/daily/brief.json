@@ -1,0 +1,277 @@
+{
+ "date": "2026년 12월 10일 (목)",
+ "one_line": "구제역 확산과 미국 연준의 기준금리 인상 등 주요 이슈 브리핑",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    1
+   ],
+   "headline": "경기 안성 돼지농장 구제역 추가 확진",
+   "id": "agri-0",
+   "background": "경기 안성 지역 돼지농장 2곳에서 구제역이 동시에 발생함.",
+   "points": [
+    "경기 안성 돼지농장 2곳서 구제역 추가 발생",
+    "양성축 90두 확인",
+    "올해 누적 23건째 구제역 발생",
+    "경기 및 충북 인접 지역 이동제한 조치 시행",
+    "긴급 방역 및 방역관리 강화 진행"
+   ],
+   "outlook": "인접 지역으로의 확산 방지를 위한 긴급 방역 조치 지속",
+   "why": "축산 농가의 추가 피해 방지와 방역 체계 점검에 직결됨",
+   "sources": [
+    "KBS 뉴스",
+    "OBS경인TV",
+    "cpbc News",
+    "경기일보"
+   ],
+   "n_sources": 20,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIV3UtWVBBSENsbWlqQjZJalpIdFByUTd0OGl3YjBiYnBsSEFCMENwSnFlNTBfV3dxZjVmUlNSdGF4aGVUaEdYakJlWDY0Wnl6RmdXTVk0eEFMTmEtd3hJRlNGZExwNU5RdGc?oc=5"
+   ],
+   "cand_titles": [
+    "경기 안성 돼지농장 2곳 구제역 추가 확인…방역관리 강화"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    8
+   ],
+   "headline": "당진시, 겨울철 과수화상병 사전예방 중점 추진",
+   "id": "agri-1",
+   "background": "과수화상병의 사전 예방과 전염원 차단을 위해 당진시에서 겨울철 중점 방제 기간을 운영함.",
+   "points": [
+    "겨울철 과수화상병 사전예방 중점기간 운영",
+    "겨울철 궤양 제거가 핵심 관건",
+    "전염원 제거 및 방제 강화 작업 집중 추진"
+   ],
+   "outlook": "겨울철 전염원 철저 제거로 확산 방지 예상",
+   "why": "과수 농가의 사전 예방 활동에 기여함",
+   "sources": [
+    "LG헬로비전",
+    "뉴스충청인",
+    "당진신문",
+    "대전일보"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMm9MNUh3V0VvdGZfelU1Y3VxZ2tLSUY3Si03Tko4aXRZQkNMYmtJQy1oT3d3LUhwV3RhV04tMUVucVMwc2cyOTRfaWtWQ0luVjQ1V0JJNDJUUW01SnNxTTdZWUxTc0UyOHgwVU5PRXNwd9IBdkFVX3lxTE1hRE84cFU0bk51dWhHRFRKNWs2b05wLU5GcVozMEZJUEk5U01Wck1nZnJDYUhXMFlDNGthcEVUNkwtaHNVa3NVV2FLRGRyYnl2aG92ZDJWbm9XbWFTdDVINjU2T0d4amVaa0I4QmhUeUhwVURKclE?oc=5"
+   ],
+   "cand_titles": [
+    "당진시, 과수화상병 사전 예방 중점 기간 운영"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    14
+   ],
+   "headline": "농협, 우박 피해 제주 농가 복구·금융지원 총력",
+   "id": "nh-2",
+   "background": "수확기를 앞두고 제주 지역에 우박이 내려 농가 피해가 발생하자 농협이 현장 점검과 지원에 나섬.",
+   "points": [
+    "잠정 5,740㏊ 규모의 제주 우박 피해 발생",
+    "강호동 농협중앙회장 제주 피해현장 방문 및 점검",
+    "영농복구 및 경영안정을 위한 금융지원 추진",
+    "농축협 맞춤형 컨설팅 126건 완료"
+   ],
+   "outlook": "피해 농가의 신속한 영농 복구와 소득 안정 지원 지속",
+   "why": "수확기 피해를 입은 농가의 경제적 안정을 지원함",
+   "sources": [
+    "AP신문",
+    "머니투데이",
+    "비즈트리뷴",
+    "여성소비자신문"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bU5zeGtYSjNQVHRyWnd2OXJiRlI5a0xKUFJPa1Mzb2tCa1lvXzQzZjRfa3VLLWJqeFA5aFJqckh3SDlaSFFDNHJaRDZRNVUyMUw5ckItdE84RFkzby1Sci1wc2tjVVo0ZHVZ0gFwQVVfeXFMT19vRzBJWHhBT0dpWEc5eG9Ka3ItYmdSZWFFZncwY2ZzWVZzeEhkdW9Rb2FwV3Y2cElxaEJhWnN4Wm9TRDZ6NVV4Z2g1NTVReFdsX1JVVGs5UmI4QzAwWTZaVDF1WjYxSmVaeVJOSnJwRw?oc=5"
+   ],
+   "cand_titles": [
+    "수확 앞두고 덮친 우박…농협, 제주 농가 소득안정 총력"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "농협중앙회·농협경제지주, 부실장급 인사 단행",
+   "id": "nh-3",
+   "background": "농협중앙회와 농협경제지주가 부실장급 인사를 단행함.",
+   "points": [
+    "농협중앙회 및 농협경제지주 부실장급 인사 단행",
+    "비서실장에 손영민 포함 총 36명 규모 인사",
+    "내년 1월 1일자 발령 예정",
+    "강원 출신 인사 대거 포진"
+   ],
+   "outlook": "새로운 진용을 갖추고 내년도 업무 체제 돌입",
+   "why": "조직의 원활한 사업 추진을 위한 인사 단행임",
+   "sources": [
+    "강원도민일보",
+    "더퍼블릭",
+    "더페어",
+    "동아일보"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YWRqMjdUWU8xSHQ1Q1Q4a210clByLVVoaDRqMWRTUDc2UWtrYXo3V05QTU5ZSzVkZnNlemxicUdFMmVpN3F1T21hUzVoM1V5V0FGZlpPdFpSVHlCTEs0V2FQdURQMFNvX3VxSkNZY2Q1TmdZX0HSAWZBVV95cUxNczhyeXRobzRSMXV6SXZES2w2dm5la3YtOVhRX08ySmtNZ2NvcEVHZVVNZXVEcXRmU3ROaDRhVXJHckdFUEI0QVJ4OWdTZmMtZzFEbDdIUkJhd1VERE1idkQ0RWtYdmc?oc=5"
+   ],
+   "cand_titles": [
+    "농협중앙회·농협경제지주, 부실장급 인사 단행"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    26
+   ],
+   "headline": "국회, 조희대 대법원장 탄핵안 표결 돌입",
+   "id": "politics-4",
+   "background": "국회 본회의가 개의되어 대법원장 탄핵소추안에 대한 무기명 투표 절차가 시작됨.",
+   "points": [
+    "국회 본회의 개최 및 조희대 대법원장 탄핵소추안 상정",
+    "무기명 투표 통한 표결 절차 돌입",
+    "사상 두 번째 대법원장 탄핵안 표결"
+   ],
+   "positions": "민주당 주도, 국민의힘 반발",
+   "outlook": "표결 결과에 따른 정치권 파장 주목",
+   "why": "사법부 관련 주요 안건에 대한 입법부의 표결 절차가 진행됨",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "YTN",
+    "연합뉴스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4SmZuMlFnUDZTOUprTl84SzY3YUpuZ1V3R0dBM1dZQVJZSDU5QW9Ec2JzNm9ZbzkyUGFPMktpVFRaTGFDeHA1N3dnb3JnMVVPX2N0QUNEbkhnUXpRODRoaWFWSjl5SkI2aXhTS2UyUQ?oc=5"
+   ],
+   "cand_titles": [
+    "[속보] 국회 본회의서 조희대 대법원장 탄핵안 표결 돌입"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    34
+   ],
+   "headline": "철도노조, 파업 9시간 앞두고 잠정 합의",
+   "id": "politics-5",
+   "background": "철도노조가 파업을 앞두고 교섭을 통해 잠정 합의에 도달하여 열차가 정상 운행됨.",
+   "points": [
+    "파업 9시간 앞두고 철도노조 잠정합의 도달",
+    "당일 열차 정상 운행 실시",
+    "최악의 철도 대란 면함"
+   ],
+   "outlook": "향후 철도 운영 및 제도 관련 과제 점검 예상",
+   "why": "철도 이용객의 불편을 해소하고 차질 없는 운행을 확보함",
+   "sources": [
+    "뉴시스",
+    "마켓인",
+    "머니투데이",
+    "연합뉴스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
+   ],
+   "cand_titles": [
+    "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37
+   ],
+   "headline": "미국 연준, 기준금리 0.25%p 인상",
+   "id": "economy-6",
+   "background": "미국 연방준비제도가 기준금리를 인상하고 향후 추가 인상 가능성을 시사함.",
+   "points": [
+    "미국 연준, 기준금리 0.25%p 인상 단행",
+    "내년 2차례 추가 인상 시사",
+    "매파적 FOMC 결과 발표",
+    "국내 금융시장의 동반 긴축 예상"
+   ],
+   "outlook": "미국 연준의 추가 금리 인상 시사에 따라 통화정책 기조 유지 전망",
+   "why": "국내외 금리 및 금융 시장에 파급 효과를 미침",
+   "sources": [
+    "JTBC",
+    "KB Think",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5"
+   ],
+   "cand_titles": [
+    "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    41
+   ],
+   "headline": "롯데온, 회원 714만명 개인정보 유출",
+   "id": "economy-7",
+   "background": "비인가 접속으로 인해 롯데온 회원들의 개인정보 유출 사고가 발생함.",
+   "points": [
+    "롯데온 회원 714만 명 개인정보 유출 확인",
+    "외부 비인가 접속이 원인으로 지목",
+    "통관부호 및 공동현관 비밀번호 노출 우려 포함",
+    "홈페이지 및 문자를 통해 고객에게 공지"
+   ],
+   "outlook": "추가 피해 방지 조치 및 보안 점검 진행 예상",
+   "why": "이용자 정보 보호와 보안 대책 마련의 필요성을 제기함",
+   "sources": [
+    "Chosunbiz",
+    "Investing.com 한국어",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WG55MGlXS0t2ZVlxQXBwNFJtd1VwY3M2aTh6bDFSQldxYWkzUEgwS0hJdWxoelhha2FZc2dUdTV0LS01QUJEMkF5ZWM3ckZUQXhUYTBWU3pzNmfSAWBBVV95cUxOdDJBMTJ0bktKWUZwYjVuTEpMV21HaVpoaFZpbU9WTVoxdC1VUDk5Mm9IZmZyb25tTkpIY2o5ZGJzTEpWV195Rkgxc1E2SGJfenN2aHpCaXU4MlBQMUYxaEw?oc=5"
+   ],
+   "cand_titles": [
+    "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    56
+   ],
+   "headline": "이 대통령, 13~19일 미주 순방 G20 참석",
+   "id": "world-8",
+   "background": "대통령이 미주 순방 일정을 확정하고 G20 정상회의 참석 및 페루 방문 등을 추진함.",
+   "points": [
+    "13~19일 미주 순방 일정",
+    "G20 정상회의 참석 및 만찬 예정",
+    "페루 공식 방문 및 정상회담",
+    "한·페루 방산협약 및 잠수함 수출 논의"
+   ],
+   "outlook": "정상 외교 및 방산 협력 성과 기대",
+   "why": "국가 간 외교 관계 증진 및 방산 협력 확대에 기여함",
+   "sources": [
+    "MBC 뉴스",
+    "경향신문",
+    "고발뉴스닷컴",
+    "머니투데이"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6YmhuSU5qQVNDZkFwdlp1Nlg1MTBpN0dKYzJkVU8xUUY4SzNUcWlwQVo1c014eUR3TjhVS0ZaaEpzTWRySnVOUDFseEh3cVZCRWllMlpJel9QZw?oc=5"
+   ],
+   "cand_titles": [
+    "[속보]이 대통령, 13~19일 미주 순방…미 G20 정상회의 참석, 페루·캐나다 방문"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
