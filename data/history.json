@@ -675,5 +675,47 @@
   "status": "published",
   "media_id": "17960985327324863",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "daily",
+  "title": "코스피 5300선 회복 속 미국 기준금리 인상 단행",
+  "link": "brief-2026-12-11-daily",
+  "headlines": [
+   "[농업] 청도군 등 기본형 공익직불금 지급",
+   "[농업] 안성 돼지농장 구제역 추가 발생",
+   "[농협] 가축분뇨 고체연료 생산원가 대폭 절감",
+   "[농협] 기습 우박으로 제주 겨울무 생산량 감소",
+   "[정치] 헌재, 조희대 대법원장 탄핵심판 개시",
+   "[경제] 코스피, 미 금리 인상 속 반도체 힘입어 상승 마감",
+   "[경제] 금융당국, 고액 주담대 문턱 강화 대출 규제",
+   "[국제사회] 시진핑 중국 주석, G20 계기 13~16일 방미",
+   "[국제사회] 美 하원, 이란전 종식 결의안 가결로 트럼프 견제",
+   "[스포츠] KIA, 네일 등 외국인 선수 3명 전원 재계약"
+  ],
+  "cand_titles_dedupe": [
+   "헌재, ‘2026헌나1’ 조희대 탄핵심판 개시",
+   "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감",
+   "‘주담대 4억·25억 집 담보’ 넘으면 내년부터 대출 더 조인다",
+   "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담",
+   "美하원, 이란전 종식 결의안 가결⋯트럼프 전쟁 수행에 첫 제동",
+   "KIA, 네일·올러·카스트로와 재계약…외국인 선수 모두 잔류"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwQ1hkcmJYWFlrS3RESV9IXy00elZ1el90T0ZnT202SV9PSUttamR6bXRwbWJBSkZTY3hxUGVuSkkzY0xUNUthb2JmalMxRWFIYy1mN1YxMmZ0cjlsQkJSdkZRZEFtZndyNzNj?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQ3pkZm52WjdNUER5NlhGZlNCTlFwaXN3SmROalJjV2x0cWthOTlCUDRjQU9UUmdJdE5ydU9lODIxb3hGYVUxcXJrZ3BZYVlYZnNXX1M3T2x2ZS1hZHNCdmpNOGExT3dqOFlEcA?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kenFidTZVczdJY0IxMGl1R2xhcThyNlMxclVGaF9ZZWNFbGd3Rm1lYzNFLV9jQ1JjdDVDWG1UOWg1TXNSbzdwZ2RJX0NKZ04wT0dTN3BOY3ZiZXN4UUlwSmpRSHZvR2pYb0Jz0gFuQVVfeXFMT1lOTFdXZGEwX0pOS2RIRzBPekk4LVV1ajBVOEJBUnRnc2x2d182NW5HYmFkYU1MWW1fYUtCeFBGZWc2al9rbENPd1VONHRGN2t1U0R1WGEwWHFLRkRSVVZUVUthNC1SODdJenRXa2c?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYVpydG1EQTN2TUF5MXlNTV9Fa2pSUWF5M0o5em5USFZJTUVxc2U1UGIwbzFfWFgzMXFjcFRlaF9pZ01NQmJkc05tWXJnZXJOU3JUMGU0U1lSR3RxX0xHRms3SGtFT01ZNEZCVUdCakRzbEk?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eWtaa2NEVE94MEFPazNrazhQbk5FMVFhSF95MUJ6NFluekZLMVlHVjd4Z3c1MWROMFRNRU9LQUxKa3hUcG9aTU9ZcGYwUmw1T0kyVWkwdVBramxXdXNVNWlqZlFFbTBiMXo4eWYxdmt1QQ?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YTkZVVXNMZzBvTktMTzRhbVhlbTJvWlFoVXZDNXZfclNfMlBiYXJ0dHJSaVhJTmZHTG9GY2tPODJxOFp2c29JMTZMeDh5cjZ1ekI4YXVJLTJKckRfOHBYak5kcVo2MmxBZXBOQzdyeGlNV0lU0gF0QVVfeXFMUHJOclhwTnJtS01RaEREZUlrdE42MTBXQ0E2VmRRLXZ3Y1BBNE1ySlpxdmVGM0ZwZW9EU2dfbTZibmNzc1NPdGVELUswY1dqc3hyZ0xiNTBqZ3l4MkZXT0hnTlVPQWhQVW1GcnprQmR6VVBKelo?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4RDdGdHQxME1vX0VvQjQ2TWFEcWtxUUM0V0s4TzZ0cmFaTldraXp1SUZvZ1pGTUxZTW9XWXBaS2k1bEJTN21zOGIwOE10QUh0Nk8tcklXWDB1Zw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rRTJ5XzhOMG5LQ0laUjVzc2hpUEU2WTBmTTJES0xHLTlkcEc3OThnM2Q4TjBIZ3NqQUZ4UVJTRVh6YVlRUzN2eWs2a2Z2VTJ2bW9tY3ZEb0Q0WnhlMzJxcURfd3gxNlk?oc=5",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qaWEzNVpOd0Zha0EtUXAxZm5iRG5nQUFBcGtZekF5a1I2WFVxdVBRNm5nenZ4UnVqb3NGRTM3Qk9ycEJtZWFidHoxRGhJbW1CdklnaFpnZUw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IY0JsLVRKb2ZRclFYd2U2QV9IMzd0UmtDNFNncno0djQ3TFc2VDBlNVljdDRVOXUtR2M4azVhYVJQemROVGQ2bkdkYjF3RlZ3MmowNE53eV9xUEdlRV92YzhiTWF2TFU?oc=5"
+  ],
+  "dir": "output/2026-12-11/daily",
+  "status": "published",
+  "media_id": "18133885264848684",
+  "published_as": "carousel"
  }
 ]

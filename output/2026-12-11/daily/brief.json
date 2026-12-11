@@ -1,0 +1,306 @@
+{
+ "date": "2026년 12월 11일 (금)",
+ "one_line": "코스피 5300선 회복 속 미국 기준금리 인상 단행",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    1
+   ],
+   "headline": "청도군 등 기본형 공익직불금 지급",
+   "id": "agri-0",
+   "background": "지자체별로 기본형 공익직불금 순차 지급이 개시됨.",
+   "points": [
+    "청도군, 10일부터 149억 원을 읍면별로 순차 지급함",
+    "청도군, 7년 만에 농외소득 기준을 4,700만 원으로 상향함",
+    "철원군, 농민 5,384명에게 216억 원 지급함",
+    "서산시, 2026년 기본형 공익직불금 407억여 원 지급함"
+   ],
+   "outlook": "지자체별 직불금 순차 지급 진행 예정임.",
+   "why": "농가 소득 안정과 지역 경제에 긍정적 영향",
+   "sources": [
+    "농수축산신문",
+    "뉴스21 통신",
+    "뉴스다",
+    "뉴스팟"
+   ],
+   "n_sources": 19,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwQ1hkcmJYWFlrS3RESV9IXy00elZ1el90T0ZnT202SV9PSUttamR6bXRwbWJBSkZTY3hxUGVuSkkzY0xUNUthb2JmalMxRWFIYy1mN1YxMmZ0cjlsQkJSdkZRZEFtZndyNzNj?oc=5"
+   ],
+   "cand_titles": [
+    "청도군, 기본형 공익직불금 지급..7년 만에 농외소득 기준 4,700만원으로↑"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    4
+   ],
+   "headline": "안성 돼지농장 구제역 추가 발생",
+   "id": "agri-1",
+   "background": "안성시 양돈장에서 구제역이 추가로 확인되며 겨울철 방역에 비상이 걸림.",
+   "points": [
+    "안성시 돼지농장 2곳에서 구제역 양성 90마리 확인됨",
+    "올해 구제역 발생 사례는 총 23건으로 늘어남",
+    "방역당국은 인접 6개 시군을 대상으로 집중 소독 실시 중임"
+   ],
+   "outlook": "인접 지역 확산 방지를 위한 집중 소독 및 방역 조치 지속 예정임.",
+   "why": "축산 농가 피해 확산 및 방역 체계 점검 불가피",
+   "sources": [
+    "OBS경인TV",
+    "농민신문",
+    "뉴스1",
+    "시사안성"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQ3pkZm52WjdNUER5NlhGZlNCTlFwaXN3SmROalJjV2x0cWthOTlCUDRjQU9UUmdJdE5ydU9lODIxb3hGYVUxcXJrZ3BZYVlYZnNXX1M3T2x2ZS1hZHNCdmpNOGExT3dqOFlEcA?oc=5"
+   ],
+   "cand_titles": [
+    "안성 돼지농장 구제역 추가 확인…인접 6개 시군 집중 소독"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "가축분뇨 고체연료 생산원가 대폭 절감",
+   "id": "nh-2",
+   "background": "농협 축산경제가 가축분뇨 자원화 연구를 통해 연료 생산원가를 낮추는 방안을 도출함.",
+   "points": [
+    "농협 축산경제, 가축분뇨 고체연료 생산원가 52.1% 절감 방안 도출함",
+    "가축분뇨를 에너지로 전환하는 자원화 연구 성과임",
+    "생산원가를 최대 절반 수준으로 낮추는 효과가 있음"
+   ],
+   "outlook": "가축분뇨 고체연료화 사업의 현장 적용 확대 예정임.",
+   "why": "축산농가의 환경 부담 완화 및 에너지 비용 절감",
+   "sources": [
+    "ER 이코노믹리뷰",
+    "뉴스드림",
+    "동아일보",
+    "리드경제"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kenFidTZVczdJY0IxMGl1R2xhcThyNlMxclVGaF9ZZWNFbGd3Rm1lYzNFLV9jQ1JjdDVDWG1UOWg1TXNSbzdwZ2RJX0NKZ04wT0dTN3BOY3ZiZXN4UUlwSmpRSHZvR2pYb0Jz0gFuQVVfeXFMT1lOTFdXZGEwX0pOS2RIRzBPekk4LVV1ajBVOEJBUnRnc2x2d182NW5HYmFkYU1MWW1fYUtCeFBGZWc2al9rbENPd1VONHRGN2t1U0R1WGEwWHFLRkRSVVZUVUthNC1SODdJenRXa2c?oc=5"
+   ],
+   "cand_titles": [
+    "농협 축산경제, 가축분뇨 고체연료 생산원가 52.1% 절감 방안 도출"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    13
+   ],
+   "headline": "기습 우박으로 제주 겨울무 생산량 감소",
+   "id": "nh-3",
+   "background": "제주 지역에 내린 기습 우박으로 농경지가 피해를 입음.",
+   "points": [
+    "서귀포 등 제주 농경지가 기습 우박 피해를 입음",
+    "제주 겨울무 생산량이 감소할 것으로 예상됨",
+    "내년 2월 공급에 비상이 걸리며 수급 안정 대책이 필요한 상황임"
+   ],
+   "outlook": "내년 2월 겨울무 공급 불안정에 따른 수급 대책 마련 예정임.",
+   "why": "농가 소득 감소 및 채소류 물가 상승 우려",
+   "sources": [
+    "뉴스1",
+    "뉴스제주",
+    "연합뉴스",
+    "제주의소리"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYVpydG1EQTN2TUF5MXlNTV9Fa2pSUWF5M0o5em5USFZJTUVxc2U1UGIwbzFfWFgzMXFjcFRlaF9pZ01NQmJkc05tWXJnZXJOU3JUMGU0U1lSR3RxX0xHRms3SGtFT01ZNEZCVUdCakRzbEk?oc=5"
+   ],
+   "cand_titles": [
+    "''우박 폭탄'에 멍든 제주 농경지...겨울무 생산량 9만 톤 사라지나+"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    25
+   ],
+   "headline": "헌재, 조희대 대법원장 탄핵심판 개시",
+   "id": "politics-4",
+   "background": "헌법재판소가 조희대 대법원장에 대한 탄핵심판 절차에 착수함.",
+   "points": [
+    "헌법재판소, 조희대 탄핵심판 개시함",
+    "천대엽 대법원장 권한대행, 긴급 대법관 회의 소집하여 참담한 심정 표명함",
+    "국민의힘, 조희대 탄핵 맞불 현장 의총 및 해외 출장 금지 추진함",
+    "대학가에서는 대자보가 잇따라 게시되는 등 파문 확산 중임"
+   ],
+   "positions": "국민의힘은 맞불 의총과 여론전을 추진하고 있으며, 일각에서는 재판관 이해충돌 논란과 사법부 관련 우려가 제기됨.",
+   "outlook": "헌법재판소의 탄핵심판 심리 및 정치권의 공방 지속 예정임.",
+   "why": "사법부 수장 관련 현안으로 인한 사법 공백 우려",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "경향신문",
+    "뉴스핌"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eWtaa2NEVE94MEFPazNrazhQbk5FMVFhSF95MUJ6NFluekZLMVlHVjd4Z3c1MWROMFRNRU9LQUxKa3hUcG9aTU9ZcGYwUmw1T0kyVWkwdVBramxXdXNVNWlqZlFFbTBiMXo4eWYxdmt1QQ?oc=5"
+   ],
+   "cand_titles": [
+    "헌재, ‘2026헌나1’ 조희대 탄핵심판 개시"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    41
+   ],
+   "headline": "코스피, 미 금리 인상 속 반도체 힘입어 상승 마감",
+   "id": "economy-5",
+   "background": "미국 기준금리 인상 발표 등 '슈퍼 목요일' 불확실성이 해소되면서 국내 증시가 반등함.",
+   "points": [
+    "코스피는 미국 기준금리 인상에도 1.7% 상승하여 5,300선에서 마감함",
+    "반도체와 로봇 관련 주식이 강세를 보임",
+    "석유 최고가격이 리터당 60원 인하됨"
+   ],
+   "outlook": "미국 FOMC 결과 소화 이후 글로벌 경제 지표에 따라 증시 변동성 지속 전망임.",
+   "why": "투자 심리 회복 및 관련 기업의 주가 상승",
+   "sources": [
+    "MBC 뉴스",
+    "YTN",
+    "네이버페이 머니스토리",
+    "뉴시스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YTkZVVXNMZzBvTktMTzRhbVhlbTJvWlFoVXZDNXZfclNfMlBiYXJ0dHJSaVhJTmZHTG9GY2tPODJxOFp2c29JMTZMeDh5cjZ1ekI4YXVJLTJKckRfOHBYak5kcVo2MmxBZXBOQzdyeGlNV0lU0gF0QVVfeXFMUHJOclhwTnJtS01RaEREZUlrdE42MTBXQ0E2VmRRLXZ3Y1BBNE1ySlpxdmVGM0ZwZW9EU2dfbTZibmNzc1NPdGVELUswY1dqc3hyZ0xiNTBqZ3l4MkZXT0hnTlVPQWhQVW1GcnprQmR6VVBKelo?oc=5"
+   ],
+   "cand_titles": [
+    "코스피, 예견된 미국 기준금리 인상에 '선방'‥1.7% 상승 5,300선서 마감"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    47
+   ],
+   "headline": "금융당국, 고액 주담대 문턱 강화 대출 규제",
+   "id": "economy-6",
+   "background": "가계대출 증가세가 이어지자 금융당국이 대출 규제 조치를 마련함.",
+   "points": [
+    "주담대 4억 원, 25억 원 집 담보 초과 시 내년부터 대출 규제 강화됨",
+    "금융당국, 고가주택 및 고액 주담대에 위험 가중치 최대 4배 적용함",
+    "지난달 가계대출은 금리 인상에도 4조 7,000억 원 늘어나 두 달째 1,200조 원을 상회함",
+    "우리은행은 17일부터 주담대 및 전세대출 금리를 최대 0.36%p 인하할 예정임"
+   ],
+   "outlook": "내년부터 고액 주담대에 대한 위험 가중치 상향 등 규제 본격 적용 예정임.",
+   "why": "가계부채 증가세 억제 및 은행권 건전성 제고",
+   "sources": [
+    "IT조선",
+    "MBC 뉴스",
+    "경향신문",
+    "뉴시스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4RDdGdHQxME1vX0VvQjQ2TWFEcWtxUUM0V0s4TzZ0cmFaTldraXp1SUZvZ1pGTUxZTW9XWXBaS2k1bEJTN21zOGIwOE10QUh0Nk8tcklXWDB1Zw?oc=5"
+   ],
+   "cand_titles": [
+    "‘주담대 4억·25억 집 담보’ 넘으면 내년부터 대출 더 조인다"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    49
+   ],
+   "headline": "시진핑 중국 주석, G20 계기 13~16일 방미",
+   "id": "world-7",
+   "background": "G20 정상회의 참석을 계기로 미중 정상회담 조율을 위한 고위급 일정이 진행됨.",
+   "points": [
+    "시진핑 중국 국가주석, 13~16일 미국 방문 예정",
+    "G20 정상회의를 계기로 올해 네 번째 미중 정상회담 개최 예정",
+    "베이징에서 미중 국방 실무회담을 개최함",
+    "미국 뉴욕증시는 고물가·긴축 우려로 급락함"
+   ],
+   "positions": "미중 양국은 정상회담 조율과 국방 실무회담을 진행 중이나 일부 현안에서 난항을 겪고 있음.",
+   "outlook": "G20 정상회의 및 미중 정상회담 개최 예정임.",
+   "why": "국제 정세 및 양국 관계에 영향",
+   "sources": [
+    "MBC 뉴스",
+    "YTN 사이언스",
+    "경향신문",
+    "뉴시스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rRTJ5XzhOMG5LQ0laUjVzc2hpUEU2WTBmTTJES0xHLTlkcEc3OThnM2Q4TjBIZ3NqQUZ4UVJTRVh6YVlRUzN2eWs2a2Z2VTJ2bW9tY3ZEb0Q0WnhlMzJxcURfd3gxNlk?oc=5"
+   ],
+   "cand_titles": [
+    "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    57
+   ],
+   "headline": "美 하원, 이란전 종식 결의안 가결로 트럼프 견제",
+   "id": "world-8",
+   "background": "미국 하원이 이란 전쟁과 관련된 행정부의 군사행동을 제동하기 위한 표결을 진행함.",
+   "points": [
+    "미국 하원, 이란전 종식 및 군사행동 중단 요구 결의안 가결함",
+    "트럼프 대통령의 전쟁 수행에 대해 의회가 제동을 건 첫 사례임",
+    "트럼프 대통령에 대한 탄핵 추진은 무산됨",
+    "이란은 관공서에 이어 대학 휴교령을 내리는 등 에너지난을 겪음"
+   ],
+   "positions": "미국 의회는 행정부의 이란 군사행동에 제동을 걸고 있으며, 행정부의 정책 집행을 둘러싼 공방이 이어지고 있음.",
+   "outlook": "미국 의회의 대(對)이란 군사행동 제동 조치에 따른 행정부의 대응 주목됨.",
+   "why": "행정부의 대외 군사 정책에 대한 의회의 견제 행사",
+   "sources": [
+    "MBC 뉴스",
+    "국민일보",
+    "뉴스1",
+    "뉴시스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qaWEzNVpOd0Zha0EtUXAxZm5iRG5nQUFBcGtZekF5a1I2WFVxdVBRNm5nenZ4UnVqb3NGRTM3Qk9ycEJtZWFidHoxRGhJbW1CdklnaFpnZUw?oc=5"
+   ],
+   "cand_titles": [
+    "美하원, 이란전 종식 결의안 가결⋯트럼프 전쟁 수행에 첫 제동"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    62
+   ],
+   "headline": "KIA, 네일 등 외국인 선수 3명 전원 재계약",
+   "id": "sports-9",
+   "background": "프로야구 KIA 타이거즈가 2026시즌을 대비해 기존 외국인 선수들과 재계약을 완료함.",
+   "points": [
+    "KIA 타이거즈, 네일·올러·카스트로 외국인 선수 3명 전원과 재계약 체결함",
+    "투수 네일은 연봉을 양보하여 24억 원에 재계약함",
+    "투수 올러는 20억 원, 타자 해럴드 카스트로는 130만 달러(17억 원)에 잔류함"
+   ],
+   "outlook": "재계약을 마친 외국인 선수들과 함께 차기 시즌 준비 진행 예정임.",
+   "why": "프로야구 구단의 전력 누수 방지 및 상위권 도약 기반 마련",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "SBS 뉴스",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IY0JsLVRKb2ZRclFYd2U2QV9IMzd0UmtDNFNncno0djQ3TFc2VDBlNVljdDRVOXUtR2M4azVhYVJQemROVGQ2bkdkYjF3RlZ3MmowNE53eV9xUEdlRV92YzhiTWF2TFU?oc=5"
+   ],
+   "cand_titles": [
+    "KIA, 네일·올러·카스트로와 재계약…외국인 선수 모두 잔류"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-11T19:39:54.873929+09:00",
+ "files": [
+  "output/2026-12-11/daily/01.jpg",
+  "output/2026-12-11/daily/02.jpg",
+  "output/2026-12-11/daily/03.jpg",
+  "output/2026-12-11/daily/04.jpg",
+  "output/2026-12-11/daily/05.jpg",
+  "output/2026-12-11/daily/06.jpg",
+  "output/2026-12-11/daily/07.jpg",
+  "output/2026-12-11/daily/08.jpg",
+  "output/2026-12-11/daily/09.jpg",
+  "output/2026-12-11/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "코스피 5300선 회복 속 미국 기준금리 인상 단행",
+ "publishable": true,
+ "grounded": false
+}
