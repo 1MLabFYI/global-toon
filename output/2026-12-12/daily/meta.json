@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-12T19:46:05.192878+09:00",
+ "files": [
+  "output/2026-12-12/daily/01.jpg",
+  "output/2026-12-12/daily/02.jpg",
+  "output/2026-12-12/daily/03.jpg",
+  "output/2026-12-12/daily/04.jpg",
+  "output/2026-12-12/daily/05.jpg",
+  "output/2026-12-12/daily/06.jpg",
+  "output/2026-12-12/daily/07.jpg",
+  "output/2026-12-12/daily/08.jpg",
+  "output/2026-12-12/daily/09.jpg",
+  "output/2026-12-12/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "12월 초 수출 호조와 미 셧다운 모면 속 러·우 휴전 논의가 부상했습니다.",
+ "publishable": true,
+ "grounded": false
+}

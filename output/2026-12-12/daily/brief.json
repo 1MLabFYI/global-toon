@@ -1,0 +1,332 @@
+{
+ "date": "2026년 12월 12일 (토)",
+ "one_line": "12월 초 수출 호조와 미 셧다운 모면 속 러·우 휴전 논의가 부상했습니다.",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "headline": "농식품부·제주도, 우박 피해 농가 복구비 신속 지원",
+   "id": "agri-0",
+   "background": "제주 서귀포 등에 내린 20분간의 우박으로 감귤과 월동무 등 수확기 농경지 피해가 크게 발생함.",
+   "points": [
+    "제주 서귀포 일대 농경지 5740㏊에 우박 피해 발생",
+    "송미령 농식품부 장관·위성곤 지사, 피해 현장 점검",
+    "농식품부와 제주도, 피해 농가 대상 복구비 신속 지급 추진",
+    "경영비 회수가 어려운 피해 농가에 저리융자 지원 병행"
+   ],
+   "outlook": "피해 조사 마무리와 함께 농가 복구비 지원 절차가 조속히 진행될 전망임.",
+   "why": "수확기 기상재해로 타격을 입은 제주 농가의 자금난과 경영 부담 완화.",
+   "sources": [
+    "JIBS제주방송",
+    "www.2news.co.kr",
+    "뉴스라운드",
+    "뉴스후플러스"
+   ],
+   "n_sources": 12,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UMEFrUGFwUzFoSUtldkZEWnZrSDFpWWtDNnctNzM3SkdxN3ZDSUNmM0RXWWN4YjBaYzBJaDExVnJYVFJ0d1FmdWgxTVVNa3NCTm5OUmRubU5RUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SYlhNMWZyNVR0RWUybWhLTF9rdFp5SFRFMnBvV2hURWk2UnQxdGRxLURqM3c1c0psbUh6dm16UUF5MGphZmxvckxRUXpnbHJrdGxuRjNjUTV4azU1SGw5MXFIemdPeXl2dW130gFuQVVfeXFMUHdlWXZtSkd4azRPYXlQQ1haLUFFeXVCR0ZaVUtObkVzY0ZjQzhQRTd6d1lFUWdfS0NEc2Yzam1PZ1dSOEtCZUtZLVp2SERjWk1MTGNTY2QzeE0zWlhLa3lnMUUyRHdQRkc2UlYtMkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQMkdOM0M4ZW5TM0tUNjNHNVplN1dmNEJwTlIzeFJMSmVCUzJhTmhYTm4xUG00Wk5ELUVvMWQtVXNLZER3NTlXM3FXSTVDcnJ1cGVUUG84d3ZZNDdzeEZYSUE1eWVfMjd3?oc=5"
+   ],
+   "cand_titles": [
+    "송미령 농식품부 장관 제주 우박 피해 점검… 복구비 지급 서두른다",
+    "“경영비조차 건지기 어려워”…송미령 장관·위성곤 지사, 제주 우박 피해 농가 신속 지원 약속",
+    "제주도-농식품부, 우박 피해 농가 신속 지원 협력… “피해농가 입장에서 최선 다할 것”"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    1
+   ],
+   "headline": "지자체, 2026년 기본형 공익직불금 순차 지급",
+   "id": "agri-1",
+   "background": "농가 소득 안정을 위해 전국 지자체가 2026년도 기본형 공익직불금 지급을 본격화함.",
+   "points": [
+    "경남 사천시, 농업인 8732명에게 115억 원 지급 완료",
+    "제주시, 1만 9033농가 대상으로 직불금 244억 7천만 원 지급",
+    "곡성군, 기본형 공익직불금 132억 3348만 원 집행",
+    "영광군과 서귀포시는 12월 15일부터 직불금 순차 지급 개시"
+   ],
+   "outlook": "각 지자체는 정해진 일정에 따라 연내 대상 농가 지원금 지급을 완료할 예정임.",
+   "why": "연말 영농 정산 시기에 맞춰 농업인의 기초 소득 안정과 경영 유지를 도움.",
+   "sources": [
+    "DWBNEWS",
+    "KNS뉴스통신",
+    "더경남뉴스",
+    "더코리아"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyZTdyTlZaeWVmckNrdFNZZGVEV1ZyOGlCS3l4UG5VSXVYTW1kSXlZbnRHSHdMTjdxZm9wN3JzOEtXdVpQSm4xeFBNalEtX3pXSlRKYg?oc=5"
+   ],
+   "cand_titles": [
+    "경남 사천시, 올해 기본형 공익직불금 115억 원 지급 완료···농업인 8732명 혜택"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    16,
+    18
+   ],
+   "headline": "농협 축산경제, 가축분뇨 고체연료 생산원가 대폭 절감",
+   "id": "nh-2",
+   "background": "농협경제지주 축산경제가 친환경 분뇨 에너지화 사업의 경제성을 높이기 위해 생산 체계를 개선함.",
+   "points": [
+    "농협경제지주 축산경제, 가축분뇨 고체연료 생산원가 52.1% 절감",
+    "기존 대비 제조 비용을 절반 수준으로 낮추는 공정 혁신 달성",
+    "가축분뇨 연료화 사업의 수익성 및 보급 경쟁력 강화 기대",
+    "축산 분뇨 악취 저감과 친환경 대체 에너지 자원화 촉진"
+   ],
+   "outlook": "원가 절감을 바탕으로 가축분뇨 고체연료의 현장 보급과 유통 확대가 이어질 전망임.",
+   "why": "제조 비용 부담을 낮춰 축산 환경 개선 및 친환경 에너지 전환 속도를 높임.",
+   "sources": [
+    "글로벌뉴스통신GNA",
+    "농어업경제귀농신문",
+    "시사앤피플",
+    "한국금융신문"
+   ],
+   "n_sources": 4,
+   "links": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZVmQ2STJNeXdyQnFOUkd1OWNSRXVGd0ZNMURYY2xNT1RISFF3YUpXb29xV1UxR3FQMS1fQ0tMUVE0Z2dOVGE3VXdwWVpKYVdJOVVXeXo0SktvWktFVEx1dGdBeWZjTGtNeDdCanUyNjBPUGNSZXBsSGEzRXE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtaXpvcXpPNU9SZVdqNEx5MTVfVFdTeFVrcWlyeV9zQlhqcVJMUlRBU1RhaW94SW5tSHZiUXI5WU5pLTl2dkpWbWlKSURrTEVkR2R6bHcyZXp0cmozQ3hIQjB6OEzSAWRBVV95cUxQbWl6b3F6TzVPUmVXajRMeTE1X1RXU3hVa3Fpcnlfc0JYanFSTFJUQVNUYWlveElubUh2YlFyOVlOaS05dnZKVm1pSklEa0xFZEdkemx3MmV6dHJqM0N4SEIwejhM?oc=5"
+   ],
+   "cand_titles": [
+    "농협 축산경제, 가축분뇨 고체연료 생산원가 52.1% 낮춘다",
+    "농협 축산경제, 가축분뇨로 만드는 연료…생산원가 절반:시사앤피플"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    17,
+    19
+   ],
+   "headline": "농협·정부, 제주 우박 농작물 피해 긴급 지원 나서",
+   "id": "nh-3",
+   "background": "제주 우박 피해로 감귤과 월동무 작황이 급감하고 가격이 하락하자 유관 기관이 지원에 착수함.",
+   "points": [
+    "제주 20분 우박으로 농작물 5740㏊ 피해, 감귤·월동무 타격",
+    "제주 겨울무 생산량 22.8%(9만 톤) 감소 전망, 경매가 28.9% 하락",
+    "정부·제주도·농협 협력으로 피해 농가 복구비 및 저리융자 추진",
+    "충북농축협발전협의회, 제주 피해 농가에 지원금 1천만 원 전달"
+   ],
+   "outlook": "겨울무 생산량 감소에 따라 전국적인 월동 채소 수급관리 방안이 가동될 예정임.",
+   "why": "생산량 감소와 가격 하락의 이중고에 직면한 피해 농가의 도산을 방지함.",
+   "sources": [
+    "www.2news.co.kr",
+    "내외뉴스통신",
+    "뉴스라운드",
+    "라이브제주 LIVEJEJU"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aeHljWFE0Z043dG1QRmJYaFdMSHVveUljZU9wTXJkODY1cWJOSXc2NG5weGpJa3ByX0FVUjZibDNFYWJrR2M1d1Jod3hlOEVRMWF4YjdQOEQtOTRacGFyTmpEZXk?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pd1hXa0RaMWtvVTNiYXplMUJlcFBZVnhmWlhXYTNGM1dsRm4xLWk0RnhuWVFpT2t5QUlPYTdWc3h5NGw0V3RtVTN3TWRVVnlwZm5XdnVwY1lFOHUwajJwMzFDaGlxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WW1pd3l5UlRqdDF3dzI0TUxXWmRidHF2ejVpRHVVSmIyNjJqY0V4MHJ0bFhHRXF6cXZiNjhQUHdKZmJ6MWVydTBzU3FYNmZoRHVfdHUwdFpHRS05RDRFY092aDJzSUhDX2Fz0gFuQVVfeXFMTy05eVM4d1JuNkU0bVhjTFlEOFBlOWZranMzaG9sM0tid3V1MFhqZVlCajZKQWZuby01enJJQlNSc2xLZnV6N3BUY2tSelkwN21qY3pJWHRrTExWZ21lVVhBNjQ5RE83VlR0RHlSYWc?oc=5"
+   ],
+   "cand_titles": [
+    "제주 20분 우박에 농작물 5740㏊ 피해, 정부·제주도·농협 지원 나서",
+    "제주 서귀포 우박에 감귤·월동무 피해…복구비·저리융자 추진",
+    "제주 겨울무 생산량 22.8% 9만 톤 감소 전망·경매가격도 28.9% 하락…농가 경영안정 비상"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    21,
+    22,
+    23
+   ],
+   "headline": "미 의회, 임시예산안 상원 통과로 연방 셧다운 모면",
+   "id": "politics-4",
+   "background": "미 연방정부 자금 지원 마감 시한 직전 상원에서 임시 지출안이 가결되어 셧다운 위기를 피함.",
+   "points": [
+    "미 상원, 마감 시한 직전 임시예산안 처리 가결",
+    "연방정부 일시적 업무 정지(셧다운) 사태를 막판에 모면",
+    "임시 지출안에서 이란전 지출 제한 조항은 제외 처리됨",
+    "법안 통과 후 트럼프 대통령 서명 절차만 남겨둔 상태"
+   ],
+   "outlook": "트럼프 대통령이 법안에 서명하면 연방정부 운영 예산이 공식 연장될 예정임.",
+   "why": "연방정부 기능 마비와 이에 따른 공공서비스 차질 및 금융시장 혼란을 방지함.",
+   "sources": [
+    "BBS",
+    "KBS 뉴스",
+    "MTN 머니투데이방송",
+    "VOA 한국어 홈페이지"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZXV5VFZEeVRjZXFScFNLMFdPQzFicm1yMllYTTBJRVNBR1ZmUTZPcDZ6T1lBV25QemdUUlM1ek4zbXJLaUZYcXY3d1pldTljMVdvUEpyOHc2LTd3bXFrWXNUQjdsQ3d4dDF3?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVF9TeW95SmMyX2lkdk53QUxGOHBuSHh0UmszdC1BVXZwaFJYc2xjRlJDcTNRSEtnc29pUHE1NmVRZHZRTWZPV0lka2Q4WUJPMm9oV2ZVaWI1Tnc?oc=5"
+   ],
+   "cand_titles": [
+    "미 정부 셧다운 모면...임시예산안 상원 통과",
+    "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아",
+    "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    33
+   ],
+   "headline": "12월 초 수출 377억 달러 역대 최대…반도체 폭증",
+   "id": "economy-5",
+   "background": "12월 초순 수출이 반도체 호조와 연말 수출 특수에 힘입어 역대 최고 실적을 기록함.",
+   "points": [
+    "12월 1~10일 수출액 377억 달러 집계로 동기간 역대 최대 달성",
+    "핵심 품목인 반도체 수출액이 전년 대비 243.8%(약 244%) 급증",
+    "연간 수출 실적 1조 1700억 달러 고지 달성 가능성 부각",
+    "수출 호조에도 증시에서 삼성전자·SK하이닉스 시총 장중 100조 증발"
+   ],
+   "outlook": "반도체 단가와 연말 수요 유지 여부에 따라 연간 최대 수출 달성이 좌우될 전망임.",
+   "why": "반도체 중심의 수출 반등이 국내 제조업 경기와 무역 실적 개선을 이끌고 있음.",
+   "sources": [
+    "매일경제 마켓",
+    "비즈한국",
+    "아시아경제",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQnl6Q3EtZEFOdm8yZjcwZWVGMVJldnBGZ3p1Q1FPeWVWdXZfcUJKMllSa2FvRjRSMjk1Vm1HWHA1ZGM0NzVndFY0TmlpNVhDT3NNNkpIckN5UG5kQ21XM0didmtvR1ZlS1lpV0pOdWZhcUhUQ2R1SjZTaGNma1ItU2ZWY2plY1RqeFNNNDEyVUdDRmFUNXh2dDVIb0h4cndtNFJFbmt1WVZQZWxDVGJ2MzV6bkxmU1U4eTk2S2ttVmp4OHdQYmpNZzdkSWJXVTdZcTdYRXRn?oc=5"
+   ],
+   "cand_titles": [
+    "12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "빅테크 AI 데이터센터, 미 곳곳서 공사 지연·중단",
+   "id": "economy-6",
+   "background": "전력 수급 부족과 환경 규제 장벽으로 미국 전역에서 AI 데이터센터 구축 차질이 번짐.",
+   "points": [
+    "텍사스주에서 18개 AI 데이터센터 프로젝트 공사 지연 발생",
+    "엔스케일의 데이터센터 공사 중단 여파로 뉴욕증시 3% 하락",
+    "환경단체, 새 법률 근거로 메타의 루이지애나 전력 공급 계획에 이의 제기",
+    "헤지펀드들이 AI 데이터센터 투자 지출을 40% 감축하며 이탈 움직임"
+   ],
+   "outlook": "전력망 확보와 규제 분쟁이 장기화될 경우 데이터센터 투자 축소가 이어질 전망임.",
+   "why": "인프라 병목 현상과 규제가 빅테크 기업의 인공지능 설비 확장 속도를 늦춤.",
+   "sources": [
+    "Investing.com 한국어",
+    "네이버페이 머니스토리",
+    "매일경제",
+    "매일경제 마켓"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUnNMalNYdFRGZHBIR2xubHNVeG41ZVBPby10cjdLaVNRZy1XR2pSSEVIWmFVX2VRSFRZLUZGaUFSRzJRRXZuNlAyUXhmTVMwVEE?oc=5"
+   ],
+   "cand_titles": [
+    "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    46
+   ],
+   "headline": "우크라이나·러시아, 연말연시 임시 휴전안 지지 표명",
+   "id": "world-7",
+   "background": "트럼프가 제안한 성탄절 및 새해 임시 휴전 구상에 대해 우크라이나와 러시아가 긍정적 입장을 밝힘.",
+   "points": [
+    "젤렌스키, 트럼프 제안 연말연초 휴전 지지 및 3404명 포로 교환 준비",
+    "트럼프, 푸틴 러시아 대통령 또한 연말연초 휴전에 동의했다고 언급",
+    "우크라이나와 러시아 간 서로 다른 성탄일 기념 기준이 합의 분쟁 불씨로 지적",
+    "푸틴 회견 직후 우크라 대공습 및 키이우 장성 차량 폭발 사망 등 교전 지속"
+   ],
+   "positions": "양국 모두 휴전안 취지에는 지지를 표했으나 서로 다른 성탄일 기준 등이 변수로 지적됨",
+   "outlook": "성탄 휴전의 구체적 일정 합의와 대규모 포로 교환 실행 여부가 주목됨.",
+   "why": "장기화된 전쟁 속에서 일시적 교전 중단 및 포로 석방의 계기가 마련될 가능성.",
+   "sources": [
+    "BBC",
+    "KBS 뉴스",
+    "경향신문",
+    "세계일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY1I2S1NOT1ZlLVZuR2RHLWpqNFRFalcyNjZ2SkdpU1VLSHdYTkc2cXhoRTNvY1h1eFE5Yk9adEJmdThDbzE2eE1qUU9PT0xTTjdLbUZ4TzZaVlNIM2fSAWNBVV95cUxOQndNWkI4dVNqZ1BnU29tOUZqWFB2VzFoTzFQU1BzRG1lY2V3aDBiLTRESHRYd1hBY1pfNXVzXzhDQWRsdjdQQjRZUlZiUDROSHFDYmtLNUtpWnhSbGwzVzVwR0U?oc=5"
+   ],
+   "cand_titles": [
+    "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    50
+   ],
+   "headline": "일본, 향후 5년간 방위비 66.3조 엔 투입 추진",
+   "id": "world-8",
+   "background": "일본 정부가 중기 방위 계획을 갱신하며 국방 예산을 역대 최대 규모로 대폭 확대 추진함.",
+   "points": [
+    "일본, 2027년부터 5년간 방위비 66.3조 엔(약 545조 원) 투입 검토",
+    "향후 5년간 안보 관련 총 90조 엔 투입 및 GDP 대비 3% 수준 목표 설정",
+    "다카이치, 5년간 545조 원 규모의 역대 최대 국방비 투입 방침 밝힘",
+    "대규모 방위비 재원 마련을 위해 법인세 증세 방안 등이 검토 대상에 포함"
+   ],
+   "positions": "방위력 대폭 증강 필요성이 제기되는 반면 재원 마련을 위한 증세 논의와 주변국 경계가 뒤따름",
+   "outlook": "방위 예산 규모 확정과 함께 법인세 증세를 둘러싼 구체적 세제 논의가 진행될 예정임.",
+   "why": "일본의 군비 확장이 가속화되며 동북아시아 지역 안보 구도에 직접적 영향 초래.",
+   "sources": [
+    "MBC 뉴스",
+    "동아일보",
+    "마켓인",
+    "아시아투데이"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec2VrRGJoRUxzcFVHdUl5QklDeGFxdkFSbm1XZHY2ZXg2RFU5YVNfWEJodDZPQ0I3MGx3M1EwV0VSOE9OLW1CUDF6a2g1dU9CZ1kyYWZQdV9oeWs?oc=5"
+   ],
+   "cand_titles": [
+    "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합)"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    58
+   ],
+   "headline": "광주FC, 연장 접전 끝 서울 이랜드 꺾고 K리그1 잔류",
+   "id": "sports-9",
+   "background": "K리그 승강 플레이오프 2차전에서 광주FC가 연장전 혈투 끝에 승리하며 잔류를 확정함.",
+   "points": [
+    "K리그1 최하위 광주FC, 서울 이랜드에 2-1 역전승 기록",
+    "연장 접전 상황에서 아이데일의 결승골로 경기 승리 확정",
+    "승강 플레이오프 승리로 광주FC의 차기 시즌 K리그1 잔류 확정",
+    "이정규 감독, 잔류 경쟁 중 외부에서 제기된 선수 이적설에 작심 발언"
+   ],
+   "outlook": "1부 리그 잔류에 성공한 광주는 전열을 재정비해 다음 시즌 준비에 돌입할 예정임.",
+   "why": "강등 위기를 넘긴 광주FC가 1부 리그 지위를 유지해 구단 경쟁력을 지켜냄.",
+   "sources": [
+    "MBC 뉴스",
+    "TSN KOREA",
+    "YTN",
+    "뉴시스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWFpnQXdGNVBiTXFLMjAzTTYyS09XdFBqWEE5dTEzemhrd1dYV1pvalhneVpadUlxX0dtdjA5ZGpVdllfWHpsZGI0QjJPYkJ3MTJNa0U4ZDRHX1BaX3ljY1ZZUUpjWDA?oc=5"
+   ],
+   "cand_titles": [
+    "광주FC, 서울 이랜드에 역전승…K리그1 잔류"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
