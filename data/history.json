@@ -768,5 +768,54 @@
   "status": "published",
   "media_id": "18129080086924571",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "daily",
+  "title": "농어민 지원·금융 개편과 미러 외교 등 주요 정책·현안 분주",
+  "link": "brief-2026-12-13-daily",
+  "headlines": [
+   "[농업] 해수부, 수산공익직불금 지급…소규모어가 130만원",
+   "[농업] 농식품부, 농촌공간정비 14곳 선정…최대 150억 지원",
+   "[농협] 농협, 제주 우박 피해 복구에 인력 100여명 투입",
+   "[농협] 차기 농협금융 회장 숏리스트 압축…금감원 출신 논란",
+   "[정치] 경찰, 연말연시 마약범죄 108일간 전국 특별단속",
+   "[경제] 건보료 동결에도 장기요양 5.78%·국민연금 인상",
+   "[경제] 정부, 외국인 원화계좌 없는 주식투자 실거래 추진",
+   "[국제사회] 트럼프 \"푸틴, 미 G20 정상회의 화상으로 참석\"",
+   "[국제사회] 네타냐후, 신임 아이젠코트에 \"이란 즉시 공격\" 촉구",
+   "[스포츠] 김원호·서승재, BWF 파이널스 男복식 2연패 달성"
+  ],
+  "cand_titles_dedupe": [
+   "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
+   "내년 건보료 동결에도…장기요양보험 5.78%↑·국민연금 0.5%p↑",
+   "정부, 외국인 원화계좌 없는 국내 주식투자 실거래 테스트 추진",
+   "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
+   "\"네타냐후, 아이젠코트에 이란 즉시 공격 촉구…인수인계차 만나\"",
+   "월드투어 파이널스 2026: 김원호-서승재, 천보양-류이 꺾고 남자 복식 2연패 달성 – 결승전 결과"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfYUNzNUs5UFA5U1hsNWJ3TG9BaExwelFXZlRwRmQ0V3JSTzl3UDdDZkRrQlNTbHpHRHJFZVl4T3ZieHRYQmVzU1ZBQktWZ1FHWXhRMFllODR0Q3N4eE82aU9UMlBhdFotYUpZ0gFwQVVfeXFMTy14QTVLRmI5eHpKbDY4dThfcGZmQldMTkxqeTI2LUJHS2F6cm9UdGlxR2JLd044QmlpVXlKT3ZKMVFKWDVFSnBucGkzN0pWZ01fNFVGVXFFVzEzRFBEUlBrd1BMbUFmY3VKcjFyMnRESQ?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KeFFUTVBoN0dDOEVRdzBHX3FVdW5NakVrclNaSGQwMk9YTXRSYTBtQzktOFFuRnZIQklnMEhlWXJDTEpqMUxWZVV4VmdBZkRMQnN6cFBlRnNRcFRUcnhTOW05WVJWMG0tOEdnS2xn?oc=5",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaOFJ2N0ZERGJuTkVPREw5ZFh6c1JqZWZ1eDdON0cyU1hvcS1KU1BHUWlvajdmaWJ2V0hRT3RfX1FCMEZSeHU3Q29LS0p5a3c4VHJGRDY4dFNfLWZaNW9udEdpWjFab0FldzNQYzVoS244QWxUUDd6VWFUNA?oc=5",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uM0I2TFE0ZS1TbS1rVnEyRDlaTXgyZXF6VkRsY0hDWnY2c1J3T3F5dWE1clRNOGtFQ3VfRDRTSnh2UWlRbzRaNno5eEJyQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aZ1JUYXNfYVZHdHpKc0ZsckhyNm1nSjg5QVlOVVY1M1ctU245Zjh5SU9VRkJQV1hwSmRVWkxUVW1TN2NaYUVyWFotdlhwdw?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkdjRMdjJ0UXFiRWhBOHd6RG80Z19xaDdJcXdEdHlSOWJnV2U0RnFRV25YeDJLV2NXU1ZJcXpHdFJ1RHBUSl9pZzczRWpjSUVUSnlPd3diSWZqVEhKZDVLZV9GZnhJS2xhek9F?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXYmtPeUZqN3U4MWNLMXEwejBpRkFfcmY3YXZkTWRhYUJqejJpV0toekxvczlDLXI4cWx3YnpMS1dlTHpIN3IwdEY0TE5rWXh0bFFFS1JhdDRlbm1EWXloWA?oc=5",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEhfdVZBMlVKLU9Ua2JlWlhtWGZRTzhHSkY5aUVYSU80bUYxY3ZsSXRGeEJST29KN0dZRHFLRDM0Q2Nsdm1naWlKTUJUZkRFZzEyZ0k3ZE9Nc0NacG0ybUdCVkNUOTFjbVRWT25QbGxNWGtMLWFfM2tSS2llSkZ5Xw?oc=5",
+   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1veEstY2tYbm9NejN3OHpla1lfNC1JWWVXaGUyMGkyX3U4MFB6SWdkOHNrWjU3Y1hERHpKejBSWFFxdkhKY2xGWnpxLXc1cURweTYzc1U0cy1JWi1lTWc?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OTGxWMWxETUItVkNzU2xZd2tPX3JfaE9SMi1zblY0cWY2VUJNNDZqdjA4SzBKMlRjVFdSMjU1b3ROZ2huME9BSk1TTHV6eXdJc3F1T2xaUkNTMVBzWHdRX0duQmkwbm9CSVlnUExXZWxFZUdx?oc=5",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5VFF1VjhhQk5JVV8yWDgyNGI2TGxRYlBINHlqU3pCbjBqYVZWTmVQX083NHNqdnYzMG14aHdZMTZHQ1VmMnpXMkNsMHg1bUNyUW9GYVVuRVVvQTR0QjZaY2lGQWI0MGYyTFZQanByNWVnZ0YwN0xIQdIBeEFVX3lxTFA5VFF1VjhhQk5JVV8yWDgyNGI2TGxRYlBINHlqU3pCbjBqYVZWTmVQX083NHNqdnYzMG14aHdZMTZHQ1VmMnpXMkNsMHg1bUNyUW9GYVVuRVVvQTR0QjZaY2lGQWI0MGYyTFZQanByNWVnZ0YwN0xIQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5QkJKekd3anJOUjhXNWhMWEd3TzMwdGRaSUxudExWM0J2bExaVGtsbDQza0IydnNXdUhEMnZXQWJSV3ZWWWNkTjBBYVg0NDdxY0QwaUx5TE43RFIzOFE4d2lVMWlFTGFWZ29BZ214MmtzQ0FwY2lhdtIBeEFVX3lxTFBHQnBwT3BEeDVsZjJ0bGhRQTNMNDJiQVNNRDYxdWx0NmtrZW54UE5iRFpMWWJENW5XUEJGNGVJenlFQkpmZC1RRWs5QW9hSUlTMjk0aU9IUmcyREs3ZFV1bjBhZ2F0b08wcjdLbktiT0pINklzYU9LRA?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vaVVIT2lxLVVxbjgyY25EeWVTV0tVYXFKaElFb01PQU1VYnNiVTlKV3dQZ0x3bDR6U1JFUTRJcW9sS29FZjg2MENGQmRsNFRqRXFka3pCSW1EXzhNWE92WUpJU0c?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUzRLM0ZMbU5Cb3k2QVZlY0VCcHI5b2dhNl9sc2dxNDhneGRheVhFbkpOdC1xZE5IREY2aE42ZGw5RTZRUmVrQTZ6eFh6b2NPcndjd2hHOGREQmNIdTROYU00NUdiSHVLZWt6c09hQ0U?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocld0cDdGTW1OWFlkY0E4cndyUzJfb3l5UjUzVXl5Q0pLS1gzaS1PZDJBdWhiVG1iSDRGYThBMjdGSFpZcEFyNHNIa09CbGFKQmxuUGVDV0ZRaXPSAWBBVV95cUxNdnFjOGMxXzVQSG9jaV9XYXoya0FqcnNhYzhtXzhZaDUyRUdsdWs3UXoybEFmdDc0NGJzbWh3dzU3QnhaSDhLSWs4Z2VHVUtFbXFWamR2bGlRdEkwQVVRRVE?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90MWRVOFZhZnc2bWluZGZTVVVMdUt3Y25CM3NnTFRBTkJUMjdieGJPN2dRWHpOZkRSdkJ2OGJjMW5weTNla0lLam9DN1p3NXo2bjNranV6QVMwU25NakpoY2tB?oc=5",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFpvOXdzX25sMHFpdEVLRHZtYk0td0JPbm9RNVByRElXal9tT2dQME4zbDZQUzRFbEI5Q21kZmhFcVctTUp0dDhzV2ZHQjhhMkI4QkZCRmRPMFkwOEJKa2xrQkJJcnBEM25VdmZLbU55Qm0xQUV1cUt2eTFzS2JXTFlfY3NBdkNibjhwamZsMHZyVUwyNC1tUmVUaG4tTEtuY2dkQU1iWWlhcTlHZzdMWWNBVnlET2lSNHVqRFdiUE1BQzg?oc=5"
+  ],
+  "dir": "output/2026-12-13/daily",
+  "status": "published",
+  "media_id": "18083534576753957",
+  "published_as": "carousel"
  }
 ]

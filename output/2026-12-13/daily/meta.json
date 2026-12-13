@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-13T17:55:03.319949+09:00",
+ "files": [
+  "output/2026-12-13/daily/01.jpg",
+  "output/2026-12-13/daily/02.jpg",
+  "output/2026-12-13/daily/03.jpg",
+  "output/2026-12-13/daily/04.jpg",
+  "output/2026-12-13/daily/05.jpg",
+  "output/2026-12-13/daily/06.jpg",
+  "output/2026-12-13/daily/07.jpg",
+  "output/2026-12-13/daily/08.jpg",
+  "output/2026-12-13/daily/09.jpg",
+  "output/2026-12-13/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "농어민 지원·금융 개편과 미러 외교 등 주요 정책·현안 분주",
+ "publishable": true,
+ "grounded": false
+}
