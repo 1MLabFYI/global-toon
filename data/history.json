@@ -817,5 +817,54 @@
   "status": "published",
   "media_id": "18083534576753957",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "daily",
+  "title": "한준호 임명에 청문회가 파행되고 피치는 한미 추가 금리 인상을 전망함.",
+  "link": "brief-2026-12-14-daily",
+  "headlines": [
+   "[농업] 농식품부, 우박 피해 복구·겨울철 재해 점검",
+   "[농업] 슈퍼 엘니뇨에 팜유·카카오 등 수급 비상",
+   "[농협] 범농협, 제주 우박 피해 감귤농가 긴급 지원",
+   "[농협] 농협경제지주, 국산 보리 6만4천 톤 수매",
+   "[정치] 국힘 보이콧 선언…홍익표 청문회 파행",
+   "[경제] 서울 아파트값 95주 만에 하락 전환",
+   "[경제] 피치 \"한·미 모두 내년 상반기 두 차례 인상\"",
+   "[국제사회] 이스라엘 가자 공습 지속…아랍권 규탄",
+   "[국제사회] 시진핑·메르츠 회담…\"통상 갈등 대화 해결\"",
+   "[스포츠] 김민수 1골 1도움…레인저스 리그컵 우승"
+  ],
+  "cand_titles_dedupe": [
+   "국힘, '한준호 임명 강행'에 홍익표 청문회 보이콧…\"국회 청문권 무력화\"",
+   "‘한준호 임명’ 후폭풍에 여야 충돌…홍익표 청문회도 파행",
+   "[전문가 긴급진단] 서울 집값 95주 만에 꺾였지만… ‘장기 하락’ 전망한 전문가 10명 중 0명",
+   "피치 \"韓·美 모두 내년 상반기 두 차례 금리 인상\"",
+   "네타냐후 사라져도…이스라엘 공습에 가자지구 민간인 피해 속출",
+   "아랍·이슬람권 8개국 외무장관 \"이스라엘 가자 공습 규탄…휴전 준수해야\"",
+   "시진핑, 유럽연합에 “다변화가 탈중국화 되어선 안돼”",
+   "’포스트 손흥민’ 김민수 트로피 들었다…1골·1도움 ’원맨쇼’"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YdDl6T1FRWVBzMHhHZDJiV2ZSRXFyMzJDVXVaU0o1UV91ZFplWXE1aGN3M0ctaHJQUUdsNFBlTUx1QmVzelhWZzlIVkRtZHVZb1FOYThteW1MUG9GbGFjS9IBeEFVX3lxTE85SlV2dDJYMmR6a1E1dDVLR3JkMkN6Rjc4RWJyM0w0aEgzYlRvRW1lc0NaLXVXb1lxUklsM0dYeXJFSWtkaWd3ZFo3dTJvY01iY081OWV1SDJkOUFkMFlIdFFpbV9JVGVLbTBCa0hSenNaXzVFTWduUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTWlyUHd5NG9hd3MxRW5UZndjSmFQZHk4Y01Zb2JYc3padFQ2amhsVnRKZG50RGV6eDlVckNJM3FwRmdySml4ZHJpeDVVNzVnY2hTZ29BSnF2T21Pam5iM2VZZHVmQVVxMEE?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoclk2WHlvY2pqSDBNU2V4eFY0ZEkxSjFMSXNLOHhpd1ZPTTY4U0JKaHBzQ0lrTXRVUFBWcjB2eFVQZzJVY3p0bEpLWnlQb2JvVmJLbXVHZmdLaENtbnVZNmN4V1dPNXph?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSd1FTQnpfMUdCeVpoS2RiWF9EWVVMSFpPR0lTRFc3SW05TzNsQ3BIblR6R2JXUkFUUm45bFMzSG9hS1hPRXBHblhGcllGYVU2anV4UDRWRGlDUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DM2RONXNQaFB3Tlcxay1nZXpCRHhITXdwU2MzemV1ZUZlVjNBX0VEYmw2VUxFcmRfalRDVWZ1eUhFQmFFdDI1d1A4SFhpXzhKbkhKWmpaSHZVaTVWV1ZFNmVZR3Q?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbklFLUVtek81TlNFdzV2RkI5ckF0UzF3Ym9qSmxqdy1fQ1JiY016WUcwOG1sRWM2VGJ0bUdvTFh0TjhDMUs1WVBnVkJZYTRuOFJjUDZZTWxGd0hxcWZlOWdDY24xTjBKc1BCTw?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaQ3lvZFJFYjJNeVg3dUswWDlUZ1paWjRCZGRwWTV2Vk0tR3V2cERpbVdFaWg1dlVmZWU0cHR1ekVCXzNpWlhKamxGSmtGbzlzQ2M0VU1RWmZKTTJrald2RHNWbEVOeTNGdTJKUG9yWmM?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zTUhQSDNSRzgxMXdiWFhuNDFNaE1OdzEyZVA1Vmw0NnBNWExqdVl1WnlVa1k3eXpXX2dwdzA0WFVSTGxDaVhwVkRTdXp5ZWU0aW9sS2tNWV82ZmNIUWZEWGt6SmpBeWtyaWc?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMlhLTHFnaV81aG9NclptZmlLV01ldUZGcjlJamg4WmhBZmlQTzB2S1k4S0dBT3RwU3V2LTlKazBsNUE3S3dqRm95Q0ZuWFJFekV3cWZ1VjhGX1k?oc=5",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazRKSU9VVUlNXzVZaW1NTjJ0d2hLX0FpeGVBejNvbll2X0NpSUc5TE9jTmF4Q05SemVvempqaktBUlNSOEZYNzRKZGp5X2xYNW5EWWVrQVhMUll5RU80RTVDSTA2eC01X01hQlVkZXFDeHo2MDRsbktYZnM3TmFEM2JyYUpzWHJZSllfeU9GSnozMW1tbVJqTNIBrAFBVV95cUxNNzh6MjAzSjZadThkLUtieWFEUHRRNjdabUNQbkYwb2FELU1GX1BZblZRZnFCVEZSc1ZHb3RIUVpsSTBMakxHMzRiTTE2UUZSWVdrVnJidkhGSlp1QWdYcmJvSVhIbmdzQk1LVFJHNHZoZkw2M0xJSVV6ZktORjg3dUhQRFRjeXpTNmVaQUxSbjJBQWJOU3U0VXJCaGMzWC1XcGkwMDlKMnIyOWp1?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRWJKSjhwWHNRaThGYW5PT3c4VHljY1B5SHcyd2JPbW1LdW91cUQ1UHJ4S0dmMGE5TldKNnlhaW5kSVdDUlpxRFJuWFBmUE5wM2s0a3lZQlBQMnJscExaUVk5d2hYRXJnX2Zodkp1WVg?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82RFV2Z1k4eE4yWWRsQVlwU2E1VGFVeTJ0eXB4Q1ZCRi04aWhVWWxuUk80WWpFLTdSbWFqU3JfMlV1WmEtZHE1MUY4VlhRaGNVVncwT0M5WDR0Vk9oQ2ZaZUdaZUVZTlU?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZTBYZTV4NTNkZENQNkNCVG54V2ExQVpvckZuaVIyaU1YMklNYkw4alVtbm85RFBZQjNZTE1ZVEZfTzAzY0pEVS1qZnlGRzIxWndwUDJpRUZCMURKRUhoVTFXRlJqWFprd2dr?oc=5",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXhPdVVvUUpRd3ZrQ3NXUVg1U0JOSU5BNkh5ZDVUMk5KZlZhaVdRMVd5VGlGVUNHaUsxX3RMTEJWcDdFTERzblRWVzg4OXRieHdMTWotOXlIVW9LN3U5LW5hVHFSZjBBdmU4WWtOdzVURlo0dXZwM1NWajhkWTlpczF3?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hOW11aWRVenVRLXExYWp6Y1R1XzBWbTBxMVdLclladlVxbXBSTWFVcDFDTXM4VG8wRDF1YU9leVdqRFVUNnBnSGdxQl9ueDFDRGd4TjJTMHRpM2tHMXY2NnVwN0p2WGM?oc=5"
+  ],
+  "dir": "output/2026-12-14/daily",
+  "status": "published",
+  "media_id": "18173493907485227",
+  "published_as": "carousel"
  }
 ]

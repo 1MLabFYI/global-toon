@@ -1,0 +1,320 @@
+{
+ "date": "2026년 12월 14일 (월)",
+ "one_line": "한준호 임명에 청문회가 파행되고 피치는 한미 추가 금리 인상을 전망함.",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    5
+   ],
+   "headline": "농식품부, 우박 피해 복구·겨울철 재해 점검",
+   "id": "agri-0",
+   "background": "최근 호우와 우박으로 농가 피해가 발생함에 따라 정부가 긴급 복구와 겨울철 농업재해 대비에 나섬.",
+   "points": [
+    "농식품부, 호우 및 우박 피해 신속 복구 방침 발표",
+    "전국 16개 시도와 겨울철 농업재해 대응상황 점검회의 개최",
+    "제주도와 협력해 우박 피해 농가 신속 지원 추진",
+    "겨울철 재해 피해 최소화를 위한 현장 점검 강화"
+   ],
+   "outlook": "지자체와 협력해 피해 복구 지원 및 재해 대응 체계 유지 예정",
+   "why": "기습 기상 이변에 따른 농작물 피해 확산을 막고 농가 회복을 도움",
+   "sources": [
+    "뉴시스",
+    "서귀포신문",
+    "연합뉴스"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YdDl6T1FRWVBzMHhHZDJiV2ZSRXFyMzJDVXVaU0o1UV91ZFplWXE1aGN3M0ctaHJQUUdsNFBlTUx1QmVzelhWZzlIVkRtZHVZb1FOYThteW1MUG9GbGFjS9IBeEFVX3lxTE85SlV2dDJYMmR6a1E1dDVLR3JkMkN6Rjc4RWJyM0w0aEgzYlRvRW1lc0NaLXVXb1lxUklsM0dYeXJFSWtkaWd3ZFo3dTJvY01iY081OWV1SDJkOUFkMFlIdFFpbV9JVGVLbTBCa0hSenNaXzVFTWduUQ?oc=5"
+   ],
+   "cand_titles": [
+    "농식품부, 호우·우박 피해 신속 복구…겨울철 농업재해 대응 점검"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    8
+   ],
+   "headline": "슈퍼 엘니뇨에 팜유·카카오 등 수급 비상",
+   "id": "agri-1",
+   "background": "슈퍼 엘니뇨 여파로 주요 농산물 주산지 생산 차질이 우려되면서 국제 원자재 수급 불안이 심화됨.",
+   "points": [
+    "슈퍼 엘니뇨로 팜유·카카오·설탕 글로벌 생산량 감소 우려",
+    "국제 원자재 가격 상승 압력에 따른 식탁 물가 불안 고조",
+    "농심과 오뚜기 등 주요 식품기업 팜유 비축량 확대 대응",
+    "카카오(코코아)와 설탕 가격 변동성에 대한 시장 경계 확대"
+   ],
+   "why": "식품업계의 원가 부담 가중과 장바구니 가공식품 물가 상승 압력으로 작용",
+   "sources": [
+    "동아일보",
+    "서울파이낸스",
+    "자본시장뉴스"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTWlyUHd5NG9hd3MxRW5UZndjSmFQZHk4Y01Zb2JYc3padFQ2amhsVnRKZG50RGV6eDlVckNJM3FwRmdySml4ZHJpeDVVNzVnY2hTZ29BSnF2T21Pam5iM2VZZHVmQVVxMEE?oc=5"
+   ],
+   "cand_titles": [
+    "슈퍼 엘니뇨에 식품 원료 수급 비상···팜유·카카오·설탕값 오르나"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    16
+   ],
+   "headline": "범농협, 제주 우박 피해 감귤농가 긴급 지원",
+   "id": "nh-2",
+   "background": "제주 지역에 쏟아진 우박으로 감귤 과수원이 타격을 입자 범농협 차원의 전방위 복구 작업이 시작됨.",
+   "points": [
+    "농협, 제주 우박 피해 과수원 복구 일손돕기 총력 투입",
+    "임직원과 농업단체 관계자 100여 명 현장 복구 지원 참여",
+    "피해 감귤 과수원 내 낙과 수거 작업 집중 실시",
+    "전국 농축협에서 피해 농가를 돕기 위한 성금 전달 이어짐"
+   ],
+   "outlook": "정부와 지자체 지원 정책에 발맞춰 과수원 복구 완료까지 지원 지속 예정",
+   "why": "수확기 감귤 농가의 낙과 피해 정리와 신속한 영농 재개를 지원",
+   "sources": [
+    "BBS",
+    "BBS뉴스",
+    "농민신문",
+    "뉴스로드"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoclk2WHlvY2pqSDBNU2V4eFY0ZEkxSjFMSXNLOHhpd1ZPTTY4U0JKaHBzQ0lrTXRVUFBWcjB2eFVQZzJVY3p0bEpLWnlQb2JvVmJLbXVHZmdLaENtbnVZNmN4V1dPNXph?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSd1FTQnpfMUdCeVpoS2RiWF9EWVVMSFpPR0lTRFc3SW05TzNsQ3BIblR6R2JXUkFUUm45bFMzSG9hS1hPRXBHblhGcllGYVU2anV4UDRWRGlDUQ?oc=5"
+   ],
+   "cand_titles": [
+    "농협, 제주 우박 피해 과수원 복구…정부도 농가 지원 추진",
+    "낙과 수거 돕고 성금 전달하고…범농협, 제주 우박 피해농가 지원 ‘총력’"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    13,
+    14,
+    15,
+    18
+   ],
+   "headline": "농협경제지주, 국산 보리 6만4천 톤 수매",
+   "id": "nh-3",
+   "background": "국산 보리 잉여 재고 문제를 해소하고 농가 판로를 안정시키기 위해 농협이 대규모 매입에 나섬.",
+   "points": [
+    "농협경제지주, 국산 보리 총 6만4000톤 매입 추진",
+    "기본 5만4000톤 수매에 주류업계 연계 1만톤 추가 매입",
+    "'2026 국산 보리 상생·발전 간담회' 개최해 상생 방안 모색",
+    "김주양 대표, 국산 보리 경쟁력 강화와 농가소득 증대 강조"
+   ],
+   "why": "보리 재고 조절과 안정적 수매처 확보로 보리 재배 농가의 소득 안정을 뒷받침",
+   "sources": [
+    "CNB뉴스",
+    "PRESS9",
+    "뉴스락",
+    "뉴스로드"
+   ],
+   "n_sources": 17,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DM2RONXNQaFB3Tlcxay1nZXpCRHhITXdwU2MzemV1ZUZlVjNBX0VEYmw2VUxFcmRfalRDVWZ1eUhFQmFFdDI1d1A4SFhpXzhKbkhKWmpaSHZVaTVWV1ZFNmVZR3Q?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbklFLUVtek81TlNFdzV2RkI5ckF0UzF3Ym9qSmxqdy1fQ1JiY016WUcwOG1sRWM2VGJ0bUdvTFh0TjhDMUs1WVBnVkJZYTRuOFJjUDZZTWxGd0hxcWZlOWdDY24xTjBKc1BCTw?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaQ3lvZFJFYjJNeVg3dUswWDlUZ1paWjRCZGRwWTV2Vk0tR3V2cERpbVdFaWg1dlVmZWU0cHR1ekVCXzNpWlhKamxGSmtGbzlzQ2M0VU1RWmZKTTJrald2RHNWbEVOeTNGdTJKUG9yWmM?oc=5"
+   ],
+   "cand_titles": [
+    "[유통소식] 농협경제지주, 국산 보리 6만4000t 매입…상생 간담회",
+    "농협, ‘국산 보리 상생·발전 간담회’ 개최…농가소득 증대 모색",
+    "[보리상생 동행]농협, 국산 보리 6만4천톤 수매…농가 판로 안정 지원"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    25,
+    32
+   ],
+   "headline": "국힘 보이콧 선언…홍익표 청문회 파행",
+   "id": "politics-4",
+   "background": "한준호 임명에 반발한 국민의힘이 국회 일정 전면 거부를 선언하면서 장관 후보자 청문회가 파행됨.",
+   "points": [
+    "국민의힘, 한준호 임명 강행에 반발해 국회 일정 전면 보이콧 선언",
+    "홍익표 후보자 인사청문회, 시작 3시간 질의 끝에 파행",
+    "국민의힘, 청문권 무력화라며 정권에 치명타가 될 것이라 비판",
+    "홍익표 후보자는 청문회에서 남북 9·19 군사합의 복원 중요성 언급"
+   ],
+   "positions": "국민의힘은 한준호 임명이 국회 청문권을 무력화했다고 반발하며 보이콧에 돌입함.",
+   "why": "인사 갈등으로 국회 일정이 전면 중단되면서 주요 장관 청문과 국정 운영에 차질 발생",
+   "sources": [
+    "KBS 뉴스",
+    "YTN",
+    "www.hidomin.com",
+    "국제신문"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zTUhQSDNSRzgxMXdiWFhuNDFNaE1OdzEyZVA1Vmw0NnBNWExqdVl1WnlVa1k3eXpXX2dwdzA0WFVSTGxDaVhwVkRTdXp5ZWU0aW9sS2tNWV82ZmNIUWZEWGt6SmpBeWtyaWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMlhLTHFnaV81aG9NclptZmlLV01ldUZGcjlJamg4WmhBZmlQTzB2S1k4S0dBT3RwU3V2LTlKazBsNUE3S3dqRm95Q0ZuWFJFekV3cWZ1VjhGX1k?oc=5"
+   ],
+   "cand_titles": [
+    "국힘, '한준호 임명 강행'에 홍익표 청문회 보이콧…\"국회 청문권 무력화\"",
+    "‘한준호 임명’ 후폭풍에 여야 충돌…홍익표 청문회도 파행"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    36
+   ],
+   "headline": "서울 아파트값 95주 만에 하락 전환",
+   "id": "economy-5",
+   "background": "가파르게 상승하던 서울 아파트값이 95주 만에 하락세로 꺾이며 부동산 시장 조정 신호가 나타남.",
+   "points": [
+    "서울 아파트 매매가격, 95주 만에 하락세로 전환",
+    "강남에 이어 마포·용산·성동(마용성) 지역까지 가격 하락",
+    "기존 60억 원에 거래되던 고가 단지가 40억 원으로 하락하기도 함",
+    "전문가들은 전셋값 상승세 등을 이유로 장기 하락 가능성은 낮게 진단",
+    "정부, 서울 전역과 경기 12개 지역 토지거래허가구역 1년 연장 검토"
+   ],
+   "outlook": "국토교통부 장관 연내 전월세 추가 대책 발표 예정",
+   "why": "단기 매매 가격은 조정 국면에 들어섰으나 전셋값 강세로 무주택자의 불안 지속",
+   "sources": [
+    "Chosunbiz",
+    "MBC 뉴스",
+    "YTN",
+    "경향신문"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazRKSU9VVUlNXzVZaW1NTjJ0d2hLX0FpeGVBejNvbll2X0NpSUc5TE9jTmF4Q05SemVvempqaktBUlNSOEZYNzRKZGp5X2xYNW5EWWVrQVhMUll5RU80RTVDSTA2eC01X01hQlVkZXFDeHo2MDRsbktYZnM3TmFEM2JyYUpzWHJZSllfeU9GSnozMW1tbVJqTNIBrAFBVV95cUxNNzh6MjAzSjZadThkLUtieWFEUHRRNjdabUNQbkYwb2FELU1GX1BZblZRZnFCVEZSc1ZHb3RIUVpsSTBMakxHMzRiTTE2UUZSWVdrVnJidkhGSlp1QWdYcmJvSVhIbmdzQk1LVFJHNHZoZkw2M0xJSVV6ZktORjg3dUhQRFRjeXpTNmVaQUxSbjJBQWJOU3U0VXJCaGMzWC1XcGkwMDlKMnIyOWp1?oc=5"
+   ],
+   "cand_titles": [
+    "[전문가 긴급진단] 서울 집값 95주 만에 꺾였지만… ‘장기 하락’ 전망한 전문가 10명 중 0명"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "피치 \"한·미 모두 내년 상반기 두 차례 인상\"",
+   "id": "economy-6",
+   "background": "국제신용평가사 피치가 한국과 미국의 통화정책 긴축 기조가 내년 상반기까지 이어질 것으로 분석함.",
+   "points": [
+    "피치, 한국과 미국 모두 내년 상반기 기준금리 2회 인상 전망",
+    "미국 경제 지표 이면의 경기 둔화 경고 신호 대두",
+    "미국 가계 자산 내 주식 비중 높아 주가 하락 시 소비 위축 우려",
+    "시장 일각(야데니)에선 1월 인상 후 동결 전망도 제기"
+   ],
+   "why": "금리 추가 인상 시 가계와 기업의 대출 이자 부담이 커지고 소비 심리 위축 가능",
+   "sources": [
+    "SBS 뉴스",
+    "네이버 프리미엄콘텐츠",
+    "뉴시스",
+    "매일경제 마켓"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRWJKSjhwWHNRaThGYW5PT3c4VHljY1B5SHcyd2JPbW1LdW91cUQ1UHJ4S0dmMGE5TldKNnlhaW5kSVdDUlpxRFJuWFBmUE5wM2s0a3lZQlBQMnJscExaUVk5d2hYRXJnX2Zodkp1WVg?oc=5"
+   ],
+   "cand_titles": [
+    "피치 \"韓·美 모두 내년 상반기 두 차례 금리 인상\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    50,
+    51
+   ],
+   "headline": "이스라엘 가자 공습 지속…아랍권 규탄",
+   "id": "world-7",
+   "background": "이스라엘의 아이젠코트 새 정부 출범 이후에도 가자지구 공격이 계속되자 국제사회의 반발이 커짐.",
+   "points": [
+    "아이젠코트 총리 취임 직후 가자 전역 공습 이어져 민간인 피해 속출",
+    "가자지구 천막촌 어린이 등 사상자 발생하며 참변 보도",
+    "아랍·이슬람권 8개국 외무장관, 공습 규탄 및 휴전 준수 촉구 성명 발표",
+    "아이젠코트, EU에 가자 군사작전 철회 예고 및 대이스라엘 제재 취소 요청",
+    "트럼프와 아이젠코트 이스라엘 총리 첫 회동 진행"
+   ],
+   "positions": "아랍·이슬람 8개국은 민간인 피해를 낳는 공습을 규탄하며 즉각 휴전 준수를 요구함.",
+   "why": "새 내각 출범에도 가자지구 내 무력 분쟁과 민간인 인명 피해가 지속",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82RFV2Z1k4eE4yWWRsQVlwU2E1VGFVeTJ0eXB4Q1ZCRi04aWhVWWxuUk80WWpFLTdSbWFqU3JfMlV1WmEtZHE1MUY4VlhRaGNVVncwT0M5WDR0Vk9oQ2ZaZUdaZUVZTlU?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZTBYZTV4NTNkZENQNkNCVG54V2ExQVpvckZuaVIyaU1YMklNYkw4alVtbm85RFBZQjNZTE1ZVEZfTzAzY0pEVS1qZnlGRzIxWndwUDJpRUZCMURKRUhoVTFXRlJqWFprd2dr?oc=5"
+   ],
+   "cand_titles": [
+    "네타냐후 사라져도…이스라엘 공습에 가자지구 민간인 피해 속출",
+    "아랍·이슬람권 8개국 외무장관 \"이스라엘 가자 공습 규탄…휴전 준수해야\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    58
+   ],
+   "headline": "시진핑·메르츠 회담…\"통상 갈등 대화 해결\"",
+   "id": "world-8",
+   "background": "G20을 앞두고 미국에서 만난 중국과 독일 정상이 양국 간 무역 갈등과 공급망 문제를 논의함.",
+   "points": [
+    "시진핑 중국 국가주석과 프리드리히 메르츠 독일 총리 미국서 회담",
+    "시진핑, 중국과 유럽연합(EU) 간 통상 갈등은 대화로 해결 가능하다고 강조",
+    "시진핑, 유럽의 공급망 '다변화가 탈중국화가 되어서는 안 된다'고 지적",
+    "회담에서 무역 현안 및 우크라이나 전쟁 관련 사안 논의"
+   ],
+   "positions": "중국은 자국에 책임을 묻지 말라며 대화를 촉구했고 EU 측은 분쟁의 원만한 해결을 요구함.",
+   "why": "유럽연합과 중국 간 무역 마찰 완화 여부에 따라 글로벌 공급망 재편 속도가 좌우됨",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "뉴스1",
+    "머니투데이"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXhPdVVvUUpRd3ZrQ3NXUVg1U0JOSU5BNkh5ZDVUMk5KZlZhaVdRMVd5VGlGVUNHaUsxX3RMTEJWcDdFTERzblRWVzg4OXRieHdMTWotOXlIVW9LN3U5LW5hVHFSZjBBdmU4WWtOdzVURlo0dXZwM1NWajhkWTlpczF3?oc=5"
+   ],
+   "cand_titles": [
+    "시진핑, 유럽연합에 “다변화가 탈중국화 되어선 안돼”"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    61
+   ],
+   "headline": "김민수 1골 1도움…레인저스 리그컵 우승",
+   "id": "sports-9",
+   "background": "스코틀랜드 프로축구 레인저스의 김민수가 결승전에서 맹활약하며 팀을 리그컵 정상에 올려놓음.",
+   "points": [
+    "스코틀랜드 레인저스, 하이버니언 꺾고 리그컵 우승 차지",
+    "김민수, 1골 1도움 기록하며 팀 승리를 직접 견인",
+    "결승골을 작렬시키며 팀 우승 트로피 획득의 일등공신 활약",
+    "엄지성·양현준 등과 함께 유럽 무대 젊은 코리안리거로 성장세 입증"
+   ],
+   "why": "유럽 1군 무대 결승전에서 주전 공격수로 활약하며 팀 우승에 기여",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "뉴스1",
+    "동아일보"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hOW11aWRVenVRLXExYWp6Y1R1XzBWbTBxMVdLclladlVxbXBSTWFVcDFDTXM4VG8wRDF1YU9leVdqRFVUNnBnSGdxQl9ueDFDRGd4TjJTMHRpM2tHMXY2NnVwN0p2WGM?oc=5"
+   ],
+   "cand_titles": [
+    "’포스트 손흥민’ 김민수 트로피 들었다…1골·1도움 ’원맨쇼’"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

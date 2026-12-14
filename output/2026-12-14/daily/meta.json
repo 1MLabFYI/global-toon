@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-14T18:12:23.745660+09:00",
+ "files": [
+  "output/2026-12-14/daily/01.jpg",
+  "output/2026-12-14/daily/02.jpg",
+  "output/2026-12-14/daily/03.jpg",
+  "output/2026-12-14/daily/04.jpg",
+  "output/2026-12-14/daily/05.jpg",
+  "output/2026-12-14/daily/06.jpg",
+  "output/2026-12-14/daily/07.jpg",
+  "output/2026-12-14/daily/08.jpg",
+  "output/2026-12-14/daily/09.jpg",
+  "output/2026-12-14/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "한준호 임명에 청문회가 파행되고 피치는 한미 추가 금리 인상을 전망함.",
+ "publishable": true,
+ "grounded": false
+}
