@@ -1,0 +1,299 @@
+{
+ "date": "2026년 12월 15일 (화)",
+ "one_line": "기본형 공익직불금 지급과 한은 금리 인상 전망 등 주요 이슈 브리핑",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0
+   ],
+   "headline": "청양군·파주시, 2026년 기본형 공익직불금 지급",
+   "id": "agri-0",
+   "background": "농가 소득 안정을 위해 지방자치단체별로 기본형 공익직불금 지급이 진행됨.",
+   "points": [
+    "청양군은 8,515농가에 152억 원의 공익직불금 지급",
+    "소득 상한 금액이 4,700만 원으로 상향 조정됨",
+    "파주시는 8,648명의 농업인에게 151억 원의 공익직불금 지급"
+   ],
+   "why": "농업인들의 소득 안정과 경제적 부담 완화에 기여함",
+   "sources": [
+    "국제뉴스",
+    "내외뉴스통신",
+    "뉴스워커",
+    "뉴스충청인"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0ZmVkQmdlVDVZQ1RGN05DMF9fRlctTnRxcTlXTndYVnZnS2RMTzVvUkE1cGQxMURrZmZqQnpBd1lsOHZLdHpYVU1sRjVKc3BqLUlLLVVuSEk0clVlMDlOamJaZjZUMk5V?oc=5"
+   ],
+   "cand_titles": [
+    "청양군, 2026년 기본형 공익직불금 152억원 지급"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    4
+   ],
+   "headline": "슈퍼 엘니뇨로 인한 농산물 작황 악화 우려",
+   "id": "agri-1",
+   "background": "슈퍼 엘니뇨 예고에 따라 겨울철 농작물 생산에 부정적 영향이 예상됨.",
+   "points": [
+    "슈퍼 엘니뇨 공습으로 겨울 농작물 작황에 빨간불이 켜짐",
+    "겨울철 습해와 봄철 냉해가 동시에 발생하는 이중고 우려",
+    "채소류 농사에 이미 직접적인 영향이 나타나는 중",
+    "농산물 물가 상승 압력으로 작용할 가능성 제기"
+   ],
+   "outlook": "기상 악화 지속 시 농산물 수급 불안 및 물가 상승 우려",
+   "why": "소비자 물가와 농가 경제 전반에 타격을 줄 수 있음",
+   "sources": [
+    "Dosya Haber",
+    "nbn 시사경제",
+    "부산일보",
+    "연합뉴스"
+   ],
+   "n_sources": 4,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxRlhydGczSVNWWjc0WWhCSjJZdXFvSGVqWldVaE5kcFRtU2FoVUMzY1c2VHRrZ1E0UDBhdFM4QVg5QlRoU01xOXprV1Y2UVBycGJERHlxaWhudDTSAWBBVV95cUxOOU5ZTnYxMGdmdnlTbkNic2Y0SkU3dmctdEtrYzNDQWc4SElPVzh1RVFPc0J6eVZldVg0bnNER1dwdDdJbjB4Z3pad0VxZGZxREItTWdKOWlTNmxMRkpwZlc?oc=5"
+   ],
+   "cand_titles": [
+    "'슈퍼 엘니뇨' 복병 만난 농산물…겨울 습해·봄 냉해 이중 우려"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+   "id": "nh-2",
+   "background": "국내 협동조합 간 협력 강화를 위해 새로운 회장 취임식이 개최됨.",
+   "points": [
+    "강호동 농협중앙회장이 한국협동조합협의회 신임 회장으로 취임",
+    "이번 취임으로 총 6개 기관 간의 협력이 확대될 예정"
+   ],
+   "outlook": "6개 기관 간 협력 확대 전망",
+   "why": "협동조합 간 유기적 협력 체계 구축의 발판이 됨",
+   "sources": [
+    "뉴시안",
+    "더트래커",
+    "데이터뉴스",
+    "동아일보"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUFlrUUl3aWxzakNQS0ZIbXFaLWdyMjVzZUs4UWtzRTh0TExaSC1Mbko1bE15aHF3REw3SmZGZmdGbDdwZ3V1ZkZSU3RlelhIT2h3UWxWTFpCY3N4LVl2V1Z4S3U?oc=5"
+   ],
+   "cand_titles": [
+    "강호동 농협중앙회장, 한국협동조합협의회장 취임…6개 기관 협력 확대"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    14
+   ],
+   "headline": "농협, 2027년 농업·농촌 10대 핵심 이슈 선정",
+   "id": "nh-3",
+   "background": "농협미래전략연구소가 다가오는 해의 농업·농촌 주요 현안을 분석해 발표함.",
+   "points": [
+    "농어촌기본소득 확대 및 농산물 가격보전 방안 포함",
+    "마늘·양파 가격안정제 첫 시행 계획 수록",
+    "식량안보와 농업 AX 등이 주요 주목 과제로 꼽힘",
+    "농협미래전략연구소가 2027년 10대 핵심 현안을 최종 선정"
+   ],
+   "outlook": "선정된 10대 이슈를 바탕으로 내년도 농업 정책 및 지원 방향 수립",
+   "why": "정부와 농업계가 미래 농촌의 주요 과제를 대비하는 지침이 됨",
+   "sources": [
+    "뉴스후플러스",
+    "라이센스뉴스",
+    "마켓인",
+    "시사뉴스"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nendldHlaemRDMjduc1VJMlIyXzRUZi10dUdET0dOY09UakdjdXFvbzItSDNtOUxKRDRZUGRaWC15bWJBSV9QYjNsX0xvUWc1bU9vNzFTeFI3cHBCTDdUbFdpX0ZpeVBhalhINFhjaVZHYm8?oc=5"
+   ],
+   "cand_titles": [
+    "농어촌기본소득 확대·농산물 가격보전…내년 농업·농촌 10대 이슈"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    25
+   ],
+   "headline": "한준호 행안부 장관 취임 후 재난 대비 지시",
+   "id": "politics-4",
+   "background": "행정안전부 장관이 취임하며 공식 업무를 시작함.",
+   "points": [
+    "한준호 장관이 취임 후 첫 국무회의에 참석함",
+    "취임 직후 첫 업무 지시로 '재난 대비'를 강조함",
+    "공무원 노조가 공개적인 우려를 표명함"
+   ],
+   "positions": "신임 장관의 성과 입증 다짐과 공무원 노조 및 야권의 우려 표명이 엇갈림",
+   "outlook": "국회 및 공무원 조직과의 관계 설정이 향후 국정 운영의 변수임",
+   "why": "행정 및 재난 대응 주무 부처의 수장으로서 초기 리더십에 영향 미침",
+   "sources": [
+    "BBS 불교방송",
+    "JTBC",
+    "KBS 뉴스",
+    "경향신문"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1FT0l6NU1mbGEybDBaaC1qUFJCRnh0bDlSa0lJbm1sMVNESUpRR2l3R2NPZXlEY21iQzJ5ZGo5bzd1M2xqTFNheEplRUUxdXBGRDB0WjNVUGFYWXM0dXdQRi0xNV9hd3l0OV9vZlVtZENhZw?oc=5"
+   ],
+   "cand_titles": [
+    "눈총 속 취임 한준호 “성과와 실적으로 입증”…첫 지시는 ‘재난 대비’"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    44
+   ],
+   "headline": "외국인 매도세 속 코스피 5000선 하회 마감",
+   "id": "economy-5",
+   "background": "대규모 외국인 자금 이탈과 대외 경제 지표 경계감으로 국내 증시가 약세를 보임.",
+   "points": [
+    "외국인의 대규모 순매도로 코스피가 5000선 아래로 하락함",
+    "AI 규제 및 미국 물가 지표에 대한 경계감이 시장에 작용함",
+    "달러-원 환율이 장중 급등하는 등 변동성 확대"
+   ],
+   "outlook": "미국 물가 및 환율 변동성에 따라 증시의 추가 조정 여부 결정될 전망",
+   "why": "국내 투자자들의 자산 가치 변동과 거시경제 불안정성을 심화시킴",
+   "sources": [
+    "Investing.com 한국어",
+    "MBC 뉴스",
+    "네이버페이 머니스토리",
+    "머니투데이"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVUdDcE1xRmdKWXpKR3pCQVRtdmdFV0NoeVk5MGJDeW5xQmFKeko4cHowTUlCM1ptNnl1STM4dDZYN3pJZDVzR2FWa1hZOXRFcDlkamUyQ0l6ZmVtZVJIUnFPQTVQckk20gFuQVVfeXFMT1JFNVdXTlhWR295YkpnSl9nVHdKX0ttRmFiN0tCZ0pBeU95d3drUExnSGxrY1lyUGpEeWtmdXplaWp1TmVvWHNndXNnaG91bEVVM2o1U0NFSE9XcFFmUEszZnZhOHo4TnkxTHFtQVE?oc=5"
+   ],
+   "cand_titles": [
+    "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "국제유가 급락에 11월 수입물가 4.1% 하락",
+   "id": "economy-6",
+   "background": "국제 에너지 가격 하락의 영향으로 수입물가가 내림세를 기록함.",
+   "points": [
+    "11월 수입물가가 전월 대비 4.1% 하락하며 두 달 연속 감소함",
+    "환율 상승에도 불구하고 국제유가 하락이 하락세를 견인함",
+    "반도체 호황으로 11월 수출물량이 증가함"
+   ],
+   "outlook": "수입물가 하락세가 향후 국내 생활물가 안정으로 이어질지 주목됨",
+   "why": "원자재 비용 감소를 통해 국내 물가 압력을 완화하는 요인으로 작용함",
+   "sources": [
+    "KBS 뉴스",
+    "뉴스1",
+    "뉴시스",
+    "아시아경제"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObHZLeTZIZm5WNUE2eUJ3b0RZQ2Q1OHRaaC1XbUxlSTY5NXRyR3p1VE1KM1NzcTlScm1Dd2dJYlRXQWMtWklxMjNTZlJvQW5sSlRWb1lwQ1hydkszMWhlb2xOd3cxOWRfczFZZ3l6UkhBQzBqU3I0LWIybUpoazVyMDBsVW5saU42TC0zbXpKZ3pQM1FGNkFzd3NzaEc1T0dvam1yX1NOdmhZLVBCT25BLXowSVFJTDJsN2NUZ2ZtdzdKUWxsdHdyclMzbWNHc1VFZ3RIRWJR?oc=5"
+   ],
+   "cand_titles": [
+    "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    55
+   ],
+   "headline": "러시아·우크라이나, 개전 후 최대 규모 포로 교환",
+   "id": "world-7",
+   "background": "성탄절을 앞두고 양국 간 전쟁 포로 송환과 휴전 논의가 진전됨.",
+   "points": [
+    "러시아와 우크라이나가 개전 이후 최대 규모의 포로 교환을 단행함",
+    "젤렌스키 대통령이 성탄 및 새해 휴전 합의를 확인함",
+    "G20 회의에서 푸틴 대통령의 참석을 두고 서방 정상들의 비판이 이어짐"
+   ],
+   "positions": "유럽 정상들은 즉각적인 전쟁 중단을 요구함",
+   "outlook": "완전한 휴전 합의 이행 여부와 국제사회의 종전 중재 노력 지속 전망",
+   "why": "장기화된 전쟁의 인도적 피해를 줄이고 평화 국면을 열 계기가 됨",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "미주중앙일보",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeDY0bkdhQUt4bXVwc1R1MDduZkc4bTd3WGJ6cWh3VzZ6Z0Fwd1F1WUlkN3A1OXdQTFJxM0RYZWYwWmEyWnQ5SVlzZWFwMWljUkhNOHJZeWtZVDTSAWBBVV95cUxPYzdfTEk2MmNEOHQwQUlmUzBWWmozWWQwVm1ZNnBhRDM4UzljbC11T1RQNmIxaFBaZFR3VFBJeExIOWhVUHR4ODhoMGwxWkxNRjR1bW9fS2tJMHJwVEdkeGc?oc=5"
+   ],
+   "cand_titles": [
+    "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    56
+   ],
+   "headline": "호르무즈해협서 카타르 LNG 운반선 피격 발생",
+   "id": "world-8",
+   "background": "중동 해상 물류 요충지인 호르무즈해협에서 선박 피격 사건이 발생함.",
+   "points": [
+    "삼성중공업이 건조한 카타르 LNG 운반선이 호르무즈해협에서 피격됨",
+    "이란 해군은 유조선들이 기뢰와 충돌해 화재가 발생했다고 주장함",
+    "미국의 해상 봉쇄에 맞서 이란이 통행 문제와 관련해 긴장을 높임"
+   ],
+   "outlook": "중동 지역 해상 안보 불안으로 글로벌 에너지 공급망 차질 우려",
+   "why": "국제 에너지 수급과 운송 비용에 타격을 줄 수 있음",
+   "sources": [
+    "Chosunbiz",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84cHdxUDNwWjJ4UEtHS2NtNWN5U19ORWtlT1dweXVvM2o2NE9yQWhUX2Zvck5VRy1rRUk1QnV0TFE1ekw5SGh4ZWNzSVhORHZsRnZyTXZZODV1RzRSeTNrVldrdXo2elE?oc=5"
+   ],
+   "cand_titles": [
+    "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 충돌\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    66
+   ],
+   "headline": "고 최동원, 야구선수 최초 스포츠영웅 헌액",
+   "id": "sports-9",
+   "background": "고인의 업적을 기리기 위해 대한민국 스포츠영웅 선정식이 개최됨.",
+   "points": [
+    "고 최동원 선수가 야구선수로는 최초로 대한민국 스포츠영웅에 헌액됨",
+    "AI 기술을 활용한 고인의 모습이 재현되어 감동을 전달함",
+    "후배 야구선수들이 소감과 함께 고인에 대한 존경을 표함"
+   ],
+   "why": "한국 야구 역사에 큰 족적을 남긴 전설의 업적을 공식적으로 기림",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "국제신문",
+    "뉴시스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14VnVieHlMNzB1a3doYUk1Y2ozTWk4MzdyamFYV1FmaTdXLXVqN2xIb1F0Q1hIdlM5aWJiQkw0UTAtR3lRUm5HS3ZBa1FEeGxlQ1pQU0EzNXpTZ9IBX0FVX3lxTFBiaVc3bHlibG5FeHZ4Q0JlS2N5di1oZlRRQ29zYmJQSVhjbE5VNFlOTEJYZEtJb2lRcmt0b0d2LUZYSTBlcjNxd1ZpSkNjTFpRak9femlUSGJGdVV0UEhV?oc=5"
+   ],
+   "cand_titles": [
+    "‘마운드의 전설’ 고 최동원, 야구선수로는 첫 대한민국 스포츠영웅 헌액"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

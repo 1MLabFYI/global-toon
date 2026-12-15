@@ -866,5 +866,47 @@
   "status": "published",
   "media_id": "18173493907485227",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "daily",
+  "title": "기본형 공익직불금 지급과 한은 금리 인상 전망 등 주요 이슈 브리핑",
+  "link": "brief-2026-12-16-daily",
+  "headlines": [
+   "[농업] 청양군·파주시, 2026년 기본형 공익직불금 지급",
+   "[농업] 슈퍼 엘니뇨로 인한 농산물 작황 악화 우려",
+   "[농협] 강호동 농협중앙회장, 한국협동조합협의회장 취임",
+   "[농협] 농협, 2027년 농업·농촌 10대 핵심 이슈 선정",
+   "[정치] 한준호 행안부 장관 취임 후 재난 대비 지시",
+   "[경제] 외국인 매도세 속 코스피 5000선 하회 마감",
+   "[경제] 국제유가 급락에 11월 수입물가 4.1% 하락",
+   "[국제사회] 러시아·우크라이나, 개전 후 최대 규모 포로 교환",
+   "[국제사회] 호르무즈해협서 카타르 LNG 운반선 피격 발생",
+   "[스포츠] 고 최동원, 야구선수 최초 스포츠영웅 헌액"
+  ],
+  "cand_titles_dedupe": [
+   "눈총 속 취임 한준호 “성과와 실적으로 입증”…첫 지시는 ‘재난 대비’",
+   "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로",
+   "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
+   "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환",
+   "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 충돌\"",
+   "‘마운드의 전설’ 고 최동원, 야구선수로는 첫 대한민국 스포츠영웅 헌액"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0ZmVkQmdlVDVZQ1RGN05DMF9fRlctTnRxcTlXTndYVnZnS2RMTzVvUkE1cGQxMURrZmZqQnpBd1lsOHZLdHpYVU1sRjVKc3BqLUlLLVVuSEk0clVlMDlOamJaZjZUMk5V?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxRlhydGczSVNWWjc0WWhCSjJZdXFvSGVqWldVaE5kcFRtU2FoVUMzY1c2VHRrZ1E0UDBhdFM4QVg5QlRoU01xOXprV1Y2UVBycGJERHlxaWhudDTSAWBBVV95cUxOOU5ZTnYxMGdmdnlTbkNic2Y0SkU3dmctdEtrYzNDQWc4SElPVzh1RVFPc0J6eVZldVg0bnNER1dwdDdJbjB4Z3pad0VxZGZxREItTWdKOWlTNmxMRkpwZlc?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUFlrUUl3aWxzakNQS0ZIbXFaLWdyMjVzZUs4UWtzRTh0TExaSC1Mbko1bE15aHF3REw3SmZGZmdGbDdwZ3V1ZkZSU3RlelhIT2h3UWxWTFpCY3N4LVl2V1Z4S3U?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nendldHlaemRDMjduc1VJMlIyXzRUZi10dUdET0dOY09UakdjdXFvbzItSDNtOUxKRDRZUGRaWC15bWJBSV9QYjNsX0xvUWc1bU9vNzFTeFI3cHBCTDdUbFdpX0ZpeVBhalhINFhjaVZHYm8?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE1FT0l6NU1mbGEybDBaaC1qUFJCRnh0bDlSa0lJbm1sMVNESUpRR2l3R2NPZXlEY21iQzJ5ZGo5bzd1M2xqTFNheEplRUUxdXBGRDB0WjNVUGFYWXM0dXdQRi0xNV9hd3l0OV9vZlVtZENhZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVUdDcE1xRmdKWXpKR3pCQVRtdmdFV0NoeVk5MGJDeW5xQmFKeko4cHowTUlCM1ptNnl1STM4dDZYN3pJZDVzR2FWa1hZOXRFcDlkamUyQ0l6ZmVtZVJIUnFPQTVQckk20gFuQVVfeXFMT1JFNVdXTlhWR295YkpnSl9nVHdKX0ttRmFiN0tCZ0pBeU95d3drUExnSGxrY1lyUGpEeWtmdXplaWp1TmVvWHNndXNnaG91bEVVM2o1U0NFSE9XcFFmUEszZnZhOHo4TnkxTHFtQVE?oc=5",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObHZLeTZIZm5WNUE2eUJ3b0RZQ2Q1OHRaaC1XbUxlSTY5NXRyR3p1VE1KM1NzcTlScm1Dd2dJYlRXQWMtWklxMjNTZlJvQW5sSlRWb1lwQ1hydkszMWhlb2xOd3cxOWRfczFZZ3l6UkhBQzBqU3I0LWIybUpoazVyMDBsVW5saU42TC0zbXpKZ3pQM1FGNkFzd3NzaEc1T0dvam1yX1NOdmhZLVBCT25BLXowSVFJTDJsN2NUZ2ZtdzdKUWxsdHdyclMzbWNHc1VFZ3RIRWJR?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeDY0bkdhQUt4bXVwc1R1MDduZkc4bTd3WGJ6cWh3VzZ6Z0Fwd1F1WUlkN3A1OXdQTFJxM0RYZWYwWmEyWnQ5SVlzZWFwMWljUkhNOHJZeWtZVDTSAWBBVV95cUxPYzdfTEk2MmNEOHQwQUlmUzBWWmozWWQwVm1ZNnBhRDM4UzljbC11T1RQNmIxaFBaZFR3VFBJeExIOWhVUHR4ODhoMGwxWkxNRjR1bW9fS2tJMHJwVEdkeGc?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84cHdxUDNwWjJ4UEtHS2NtNWN5U19ORWtlT1dweXVvM2o2NE9yQWhUX2Zvck5VRy1rRUk1QnV0TFE1ekw5SGh4ZWNzSVhORHZsRnZyTXZZODV1RzRSeTNrVldrdXo2elE?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14VnVieHlMNzB1a3doYUk1Y2ozTWk4MzdyamFYV1FmaTdXLXVqN2xIb1F0Q1hIdlM5aWJiQkw0UTAtR3lRUm5HS3ZBa1FEeGxlQ1pQU0EzNXpTZ9IBX0FVX3lxTFBiaVc3bHlibG5FeHZ4Q0JlS2N5di1oZlRRQ29zYmJQSVhjbE5VNFlOTEJYZEtJb2lRcmt0b0d2LUZYSTBlcjNxd1ZpSkNjTFpRak9femlUSGJGdVV0UEhV?oc=5"
+  ],
+  "dir": "output/2026-12-16/daily",
+  "status": "published",
+  "media_id": "18115137290223852",
+  "published_as": "carousel"
  }
 ]

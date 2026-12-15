@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-16T00:09:35.901051+09:00",
+ "files": [
+  "output/2026-12-16/daily/01.jpg",
+  "output/2026-12-16/daily/02.jpg",
+  "output/2026-12-16/daily/03.jpg",
+  "output/2026-12-16/daily/04.jpg",
+  "output/2026-12-16/daily/05.jpg",
+  "output/2026-12-16/daily/06.jpg",
+  "output/2026-12-16/daily/07.jpg",
+  "output/2026-12-16/daily/08.jpg",
+  "output/2026-12-16/daily/09.jpg",
+  "output/2026-12-16/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "기본형 공익직불금 지급과 한은 금리 인상 전망 등 주요 이슈 브리핑",
+ "publishable": true,
+ "grounded": false
+}
