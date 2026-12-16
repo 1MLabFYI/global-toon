@@ -908,5 +908,38 @@
   "status": "published",
   "media_id": "18115137290223852",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "daily",
+  "title": "국내 증시 외국인 매도세 속 혼조세 및 트럼프-푸틴 G20 화상 참석",
+  "link": "brief-2026-12-16-daily",
+  "headlines": [
+   "[농업] 경남 곶감 생산량 41% 이상기후 피해",
+   "[농협] 강호동 농협회장, 협동조합협의회장 취임",
+   "[정치] 이 대통령, 19일 트럼프와 정상회담",
+   "[경제] 코스피 반등 5000선 회복 마감",
+   "[국제사회] 중국 간쑤성 강진에 최소 62명 사망",
+   "[스포츠] 메시, MLS 최초 3년 연속 MVP 수상"
+  ],
+  "cand_titles_dedupe": [
+   "이 대통령, 19일 트럼프와 정상회담…핵잠·전작권 논의할 듯",
+   "코스피, 장중 강보합 전환‥5,000선 회복",
+   "中 간쑤성 강진 현장에 구조대 투입… 최소 62명 사망",
+   "메시, MLS 최초 3년 연속 MVP 금자탑"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9TQW5DS0pLa3RwTkowaEdLTkxNVTZJQXRYVE9GRjRFNElQVktwV09CaHBfdWVCQ3RpeFQtaDhlYk5qbmZTbG5NYVdGamI0b05xd0xXRzllU04zQWo1OEVNZGxWOE1aR2NZOGxCT3U4YWZMZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SWGtlS2lwQXFOZl9xS1FTNXZIaERFTU0tZW52OHhkV184UWpmbGZBRjE3cXk5U0t6bzRyRGxTLXAyR1BxX0xVUWdvWElka0ptcFFURkhLLVdhM1BmYTNTbjZDaHR5ZG96?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42YmVJU2F4R1A2Ui1ielZyaEJPaVhTLUloak51aGo4bmZzRW1mbWZRSWxIT0ZqNjVkSmdEMV9nR3JfSmhhY043UkN3YlpoNE5vcnhCN3FxV19ybUV5RWIxOGJvTVljRWs?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbjI1TGlwSTFDdFJRd0ZQZE9lU0dmX3dzSzJIaDZIY1VrTlNzbUV6MTcwUXRUZ0E4V2draThiN05NYWtzU0doNkhOQzhkeUFTTmd6U3NKN3haU19nSEFtemQzZmE3ZlRUcW5ZdHR5UnEzVlN6U1HSAXZBVV95cUxNdTB0cHA1QmEteWE4cEZCRWZxRDBBdWcycVc0Vm5nNFg2VVB3VGxxcDdDX3FwUDJhVzJ3eHVpQU1rbzdHT1FHM042Z0hSeW5udUdVcDRZZmJuc2RWTzV4VDFuOWx0VmVYTGdjR0QtMF9pWVJjTlN3?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE80ZHVWVXRVdVZsdWxpLWVXODRRVktSSGZkdEladjE5V1ZFMVh4MG95ckk1ZGJYdm5xcHlPMHNxSTRTYzhIS010SGh4WGJETHFfeVBnSVdYN0tRNy1aZ2VUbkx0X1JSWFlMUXFBRVR0MGdtYUHSAWZBVV95cUxQSjg5N2RweGFJY0thRDVWVFZUeHBTZU1WcWRVWXhqa2x1SHVrbU1QaHZvNzJJeVAwMi1PQy1ibkNBaVcxWndMZmRSVmdaUVA3endFazVOQlpXRk80UF9Gem5QU21VVXc?oc=5",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGtiRlVnemhnYTdzbmpXVmt2Si1lUHhhWVFJQjhZMHdRUGFFekdrR1psLW84Njk4eHBYT1VIVWo5d01qQzZXMTZnX1QtZzQ0WFg4Mk9MSEJOZjE1TXlNZm9xeEFndm4zUF9GQllwUVE5MFI4UXM2SXphZDVONHkyMHFydjdOV2Ff?oc=5"
+  ],
+  "dir": "output/2026-12-16/daily",
+  "status": "published",
+  "media_id": "18107687636562126",
+  "published_as": "carousel"
  }
 ]
