@@ -1,0 +1,323 @@
+{
+ "date": "2026년 12월 17일 (목)",
+ "one_line": "사법부 탄핵 갈등 격화 속 ECB 금리 인상과 미·중 무역 연장 논의",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    6
+   ],
+   "headline": "온라인도매시장 거래액 1.5조 돌파",
+   "id": "agri-0",
+   "background": "농림축산식품부가 추진한 농수산물 온라인도매시장이 목표를 조기 달성하며 성장세를 보임.",
+   "points": [
+    "농식품부, 온라인도매 거래액 올해 목표 조기 달성",
+    "농수산물 온라인도매시장 거래액 1.5조 돌파",
+    "온라인 도매 거래액 40% 증가 기록함",
+    "농식품부는 유통 혁신 가속화 방침 밝힘"
+   ],
+   "outlook": "온라인 도매 중심의 농수산물 유통 혁신 지속 추진 전망",
+   "why": "온라인 도매 활성화로 농수산물 유통 효율화 기대",
+   "sources": [
+    "SBS Biz",
+    "뉴스1",
+    "매일경제 마켓"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qejFDNHpyTEtRT2d4SWlUYy16aDgyRHhHUEdlTzJ4eHN3NE50UzRjcGYxblB2YnJmOE1DRzAteUtnSENtMFR3c3RyZElKZTd2N2c?oc=5"
+   ],
+   "cand_titles": [
+    "농식품부 \"올해 농수산물 온라인 도매 거래액 목표 조기 달성\""
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    2,
+    7
+   ],
+   "headline": "농식품부, 충남 보령서 AI 방역 점검",
+   "id": "agri-1",
+   "background": "겨울철 고병원성 조류인플루엔자(AI) 확산 위험이 커짐에 따라 정부가 현장 점검에 나섬.",
+   "points": [
+    "농식품부 식량정책실장, 충남 보령 방역 현장 점검",
+    "충남도 및 보령시의 고병원성 AI 방역실태 확인",
+    "대형 산란계 농장 중심 관리 강화 집중 지도함",
+    "정부, 충남지역 전반의 가금 농장 방역 현장 점검"
+   ],
+   "outlook": "가금농장 중심 차단방역 강화 지속",
+   "why": "산란계 농장 감염 차단으로 가금류 폐사와 계란 수급 불안 방지",
+   "sources": [
+    "BBS불교방송",
+    "농민신문",
+    "뉴시스",
+    "서울Pn"
+   ],
+   "n_sources": 4,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WUp2bDJUbmk5aTFxWkY3QVNqcGxNcXlFWmd6ZHZCU3BOcllDMnpjNzdRNXhzMTFFdWFQbHZnQjZ1Q0NnX3NlMlJjaVJIdTQtTk9yQ1NOV2lpeHNWYTd2VmNZdFVjaXBUWUo0?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HVkVYVGYtdFNBRTJLN0VGV3ZETW1fd0lNM3FiZGZybkVabUtzTVBzcHNidEp3TENZSy1wYWNZRDdHanZJelowN0Y3T2JudWh3WFdrVEZkb1BmX19odENKMU9B?oc=5"
+   ],
+   "cand_titles": [
+    "농식품부, 충남 보령 고병원성 조류인플루엔자 방역 점검",
+    "식량정책실장, 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    14,
+    16
+   ],
+   "headline": "농협중앙회, 권익위 청렴도 2등급 달성",
+   "id": "nh-2",
+   "background": "국민권익위원회의 공공기관 종합청렴도 평가 결과 농협중앙회의 등급이 전년보다 상승함.",
+   "points": [
+    "농협중앙회, 권익위 공공기관 종합청렴도 2등급 달성",
+    "지난해 3등급에서 1개 등급 상승 기록함",
+    "내·외부 청렴체감도 개선이 등급 상승 견인함",
+    "청렴도 점수 급락 2년 만에 2등급 회복함"
+   ],
+   "outlook": "국민 신뢰 회복을 위한 조직 내 청렴도 개선 활동 지속 추진",
+   "why": "기관 신뢰도 개선으로 향후 대외 공신력 및 사업 추진력 회복 전망",
+   "sources": [
+    "FETV",
+    "www.ecojournal.co.kr",
+    "뉴스드림",
+    "뉴스로드"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pa0lkNWx6UnpDcUE0WVFGeFVaTDBWYjdWQmRMVTlKTkwwNk53SklaaTl4bktQQ0M2dmEtXzAwQjVQN0JEeVJ4cTZlUndYMUxFa01DM1pjTW9ZQjJKODNIWDF5aUtzQU02Tjlv0gFvQVVfeXFMTWhFWGJfOEY5dVZPdmdCY1RQRFlNZV9hSFFVTV9VTmNYTjJ2akp1ODI2OWJCYzdMZG14QlJPRzBCdzhrdkpxV0xwUDhyYlp6RXdpTjhnSUNBOE9PZXlyenRxY3dHR1hvcGtNN2p5NHZB?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vVzNIQ3JWWFMtOUhQd0xnTG1Ca3NNZk1IMW04Z2hoblV4UDdkMHRRd0NBcERTVWIwVWJNaFJTMUQ1aTV1ZFE5bE1jOTRscXpSN2JBR3h5R3hvRm9qNEtJY1VKeU9ZQVBHQmxWbdIBb0FVX3lxTE51dmJSSDctQ0tyOTQ4eFB3QVRoMnFnZDFFTVBBRWZXMW5sRzhZTjF0MFVSXzBMMXdoV19uNDZud2lHUDdGc0R4bmRfUE15MTBTS1dWMmhSN3FvVmItbzhOWFE0YzI4QUd6eG1iaVgzaw?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FbU10eE1aV3h6SHFtV0x4Q1kxX3pzeDFIbnk5ZHZxaVlJTEVEeXpha2tmdVVjR3hwd2FlUnVsbGtUNnlPTmlBMEIxZ2lOZm9OZkhjZU1najFZNm5uVFJhT1RBUm1xTTItZnh2c0R3Yw?oc=5"
+   ],
+   "cand_titles": [
+    "농협중앙회, 공공기관 종합청렴도 2등급…전년 대비 한 단계 상승",
+    "농협중앙회, 권익위 청렴도 평가 2등급…“국민 신뢰 개선 신호탄”",
+    "농협중앙회, 국민 신뢰 회복에 힘 쏟는다…종합청렴도 2등급으로 상승"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    13,
+    17
+   ],
+   "headline": "영동 햇곶감 출하…상촌 경매시장 개장",
+   "id": "nh-3",
+   "background": "감고을로 알려진 충북 영동군에서 겨울철 별미인 햇곶감의 본격적인 출하가 시작됨.",
+   "points": [
+    "영동군, 상촌 곶감 경매시장 개장해 산지 경매 운영",
+    "상촌 경매장 첫날 628접 거래되며 출하 시작",
+    "영동 햇곶감 본격 출하로 전국 소비자 공략",
+    "산지 경매시장 운영을 통한 출하 활성화 진행"
+   ],
+   "outlook": "겨울철 성수기 동안 산지 경매와 햇곶감 출하 집중 진행",
+   "why": "산지 경매를 통해 감 재배 농가의 안정적 판로 및 수익 확보",
+   "sources": [
+    "경충일보",
+    "내외뉴스통신",
+    "뉴스핌",
+    "동양일보"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE01alFBc0F5M2hINlNBaFNZS2FiMUNqcDYyWlJaQVU2bjBNWExuR3ZUcXVTTTBXRjBWUXRTQnlXMmJFZ3pXdHZpcFkxejFzQzdZMXh5OUhqcjg0dDRqUDNpVjg3R0hWeEJYa3RtYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcWw2NVE1NlpfUXNVQVVmRWU3VXpUUnRWUFlMYW9jZFFoeV8tTUdNQXp0SUZCRzBJcm5RQ1o2bXFuSTlBQVlkMUstUXNXVFVHcVZubXpWVUM0TVp5?oc=5"
+   ],
+   "cand_titles": [
+    "감고을 영동 햇곶감 본격 출하… 산지 경매시장 운영",
+    "영동 햇곶감 출하 시작…상촌 경매장 첫날 628접 거래"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    24,
+    30,
+    31
+   ],
+   "headline": "국회 앞 분신 50대 남성 치료 중 숨져",
+   "id": "politics-4",
+   "background": "조희대 대법원장 탄핵 반대를 주장하며 국회 앞에서 분신했던 남성이 병원 치료 중 사망함.",
+   "points": [
+    "국회 정문 앞 차량서 분신했던 50대 남성 병원서 숨짐",
+    "사망자는 민주당원 출신 윤석열 지지자로 파악됨",
+    "\"대법원장 탄핵 멈춰라\" 등 탄핵 반대 요구 주장함",
+    "국회 앞 차량 화재 발생 일주일 만에 치료 중 사망"
+   ],
+   "why": "대법원장 탄핵을 둘러싼 극단적 정치 갈등 심화 노출",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "동아일보",
+    "매일경제"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44NXQ3OTZkdkVNVVFCc2Vlek5DSmwzTXhpWjFZYnRubW9hNUJEQkRfOHoyVWRnWFZYcGtleVF0YTNHakVvM0FLVWlOR01oV1FoQTd0YXQyUjBUNWfSAWBBVV95cUxNVnMtOWtqOVBpdHZKdXFrQ2JrRjRtM3VUSnBmZEl5bERLUUlJcWhaZjBheVQ5ZHpQaEtZZ2pvRE1Md2JVaDhnNkNQQU5xN2hhLWUtOWRLa2doV3RDQzlaM2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53ZGU1MWVIRWVITDlhSUQ0U01TUzFvTVJyNlVsWmJOM0NDaXBqWW5xWXA2S0xoRWNyU2l5cHVmbGlWOGRBRTlCd0NzLWY3THY0N1FRMDdrQWpJOWNkUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQmZaMWhYdElVLVBBZy1tT0FBcWdoNGZmX3hXNWdfcjBNNHlWVzh2T29HMTFUSTBZUHJjWmFYVk9Fb0YtaGVmNnEzT1pWdUR3UUY0VDF6clFTSktOMTE2cFB6WlhfNklMczNn?oc=5"
+   ],
+   "cand_titles": [
+    "국회 앞서 분신한 민주당원 출신 尹지지자 치료 중 숨져",
+    "‘조희대 탄핵 반대’ 국회 정문 앞 분신 50대 남성, 치료 중 숨져",
+    "조희대 탄핵 반대한 민주당원 출신 50대, 국회 앞 차량 화재 일주일 만에 사망"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    26
+   ],
+   "headline": "고려대 학생총회, 대법원장 탄핵 규탄 가결",
+   "id": "politics-5",
+   "background": "고려대학교 비상 학생총회에서 국회의 조희대 대법원장 탄핵 추진을 규탄하는 결의안이 통과됨.",
+   "points": [
+    "고려대 학생총회 소집 6시간여 만에 개의, 철야 진행",
+    "총 2201명 참석자 중 2166명 찬성으로 결의안 가결",
+    "결의안에 국회의 과도한 권한 행사 비판 내용 포함",
+    "한동훈, 계엄과 탄핵 모두 민주공화정 파괴라는 학생들 입장에 동의"
+   ],
+   "why": "사법부 수장 탄핵에 대한 대학 청년층의 공식 반대 의사 표출",
+   "sources": [
+    "JTBC",
+    "MBC 뉴스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
+   ],
+   "cand_titles": [
+    "‘조희대 탄핵 규탄’ 고려대 학생총회 개의…소집 6시간여 만에"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "ECB, 금리 0.25%p 인상…올해 3번째",
+   "id": "economy-6",
+   "background": "유럽중앙은행(ECB)이 물가 압력에 대응하기 위해 기준금리 추가 인상을 결정함.",
+   "points": [
+    "ECB, 예금금리를 0.25%p 인상해 연 2.75%로 확정",
+    "이번 결정으로 ECB는 올해 들어 총 세 차례 금리 인상",
+    "내년 물가 전망 대폭 상향…2029년에야 목표 도달 전망",
+    "유럽증시는 금리 결정 소화 속 기술주 주도로 상승 마감"
+   ],
+   "outlook": "물가 목표 달성 지연 전망에 따른 통화정책 점검 예상",
+   "why": "유로존 기업 및 가계의 차입 비용 증가로 경제 회복세 둔화 우려",
+   "sources": [
+    "Investing.com 한국어",
+    "MBC 뉴스",
+    "뉴스핌",
+    "아시아경제"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByUHVmaVYxc0xWcm1ueTRjV2RhU0lseXh0Z1U1RlFTZEFWbFZ5OGRmanM5UjJOY1ZJOTdhVEFNd3J0eTRfVlA5cXBubG94cXFaUEwyUTZ6U01xekNEekVxRHRvWjdWem8?oc=5"
+   ],
+   "cand_titles": [
+    "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    51
+   ],
+   "headline": "미 의회, 트럼프 거부권 무력화…법안 가결",
+   "id": "world-7",
+   "background": "미국 하원이 도널드 트럼프 대통령이 거부권을 행사한 엡스타인 관련 자료 공개 법안을 재의결함.",
+   "points": [
+    "미 하원, 트럼프 대통령 거부권에 맞서 법안 재의결",
+    "공화당 내에서도 동조하며 대통령 거부권 무력화 수순",
+    "엡스타인 관련 자료 공개 의무화 법안 재의결 통과",
+    "민주당은 트럼프 거부권을 저지했다며 긍정 평가"
+   ],
+   "outlook": "상원 절차 등을 통한 최종 법률안 확정 여부 주목",
+   "why": "트럼프의 당내 장악력 약화 및 행정부 대 의회 갈등 표면화",
+   "sources": [
+    "SBS 뉴스",
+    "미주중앙일보",
+    "연합뉴스",
+    "연합뉴스TV"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EdW1LX1owRXpla3ZDNXlFMHhxR25mY19MM1dhWkJ5dVpaUlpYNXhWTDVpQzctZWJXOWRYQ3FWYzdFaE8tWWZvQUl3Q2dVSjBYcDJqZ2RaSGlEZVXSAWBBVV95cUxNQ0VwU1VmVE1KNU5yWUItR2Y4dWJRZlM0aTVLMU9NTmhQRHNaYjJWY2hLZ2pnTndVa1Z1ajZ0UmtuVFNQSUExcGs2VTJzTF9neEZwRjlOeDJNeTZ4djR5bkk?oc=5"
+   ],
+   "cand_titles": [
+    "'엡스틴법' 트럼프 거부권 무력화…공화도 \"철통장악 끝났다\"(종합2보)"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    53
+   ],
+   "headline": "중국 \"미중 무역 휴전 합의 연장할 것\"",
+   "id": "world-8",
+   "background": "미국과 중국 간의 무역 휴전 조치가 연장될 가능성이 제기됨.",
+   "points": [
+    "중국 상무부, 미·중 간 무역 휴전 합의 연장 방침 밝힘",
+    "트럼프, '올바른 합의'가 전제된다면 연장 가능 입장 밝힘",
+    "트럼프, 최상급 제외 반도체 수출 및 AI 규제 협력 거론",
+    "트럼프-시진핑 간 정상 차원의 북한 문제 논의 언급"
+   ],
+   "outlook": "양국 간 세부 조건 조율 후 합의 연장 진행 여부 주목",
+   "why": "수출입 제재 유예로 글로벌 공급망과 양국 교역의 불확실성 완화",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "뉴스1",
+    "대한민국 정책브리핑"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jM1RKT2haUlpJejhxelp4RVZfeVhzdHN6VVpjVVdFSmxkQktkZnNWMDZST3diaEVaUFFobTVkNzVBcUx0ajVVTlUwZUlpblpsSUxQa0ctVHB6dw?oc=5"
+   ],
+   "cand_titles": [
+    "[속보] 中상무부 \"미중, 무역 휴전 합의 연장할 것\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    68
+   ],
+   "headline": "한국 U-18 대표팀, 일본에 3-1 완승",
+   "id": "sports-9",
+   "background": "김정수 감독이 이끄는 한국 U-18 축구대표팀이 SBS컵 국제청소년축구대회 1차전에 나섬.",
+   "points": [
+    "한국 U-18 대표팀, SBS컵 1차전 한일전서 3-1 완승",
+    "2008년생 중심 대표팀 선수들의 대회 산뜻한 출발",
+    "일본 안방에서 3-1 승리 거두며 첫판 승리",
+    "대회 첫 경기 승리로 쇼케이스 무대서 기선 제압 성공"
+   ],
+   "outlook": "SBS컵 남은 대회 경기 일정 소화 예정",
+   "why": "유망주 대표팀의 국제 경쟁력 확인 및 한일전 승리로 사기 진작",
+   "sources": [
+    "뉴스1",
+    "스포츠경향",
+    "연합뉴스",
+    "연합뉴스TV"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFREtDWTN3a3ZoZEg2eHpPQXNIbmxPNVh5UERCS3dYTG5hMmNIVEdBLVpFWnJLTEdJTGdVZ2ZtcmRvOVZrZXRBUGRrVEItZHZoaGZyQg?oc=5"
+   ],
+   "cand_titles": [
+    "한국 U18 축구, SBS컵 1차전서 일본 3-1 완파"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

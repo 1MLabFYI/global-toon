@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-18T08:55:23.439902+09:00",
+ "files": [
+  "output/2026-12-18/daily/01.jpg",
+  "output/2026-12-18/daily/02.jpg",
+  "output/2026-12-18/daily/03.jpg",
+  "output/2026-12-18/daily/04.jpg",
+  "output/2026-12-18/daily/05.jpg",
+  "output/2026-12-18/daily/06.jpg",
+  "output/2026-12-18/daily/07.jpg",
+  "output/2026-12-18/daily/08.jpg",
+  "output/2026-12-18/daily/09.jpg",
+  "output/2026-12-18/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "사법부 탄핵 갈등 격화 속 ECB 금리 인상과 미·중 무역 연장 논의",
+ "publishable": true,
+ "grounded": false
+}
