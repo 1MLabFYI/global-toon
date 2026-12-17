@@ -941,5 +941,47 @@
   "status": "published",
   "media_id": "18107687636562126",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "daily",
+  "title": "지구촌 외교와 국내 증시 변동성 속 각 분야 현안 발생",
+  "link": "brief-2026-12-17-daily",
+  "headlines": [
+   "[농업] 경남 곶감 이상기후 피해 201억",
+   "[농업] 보은군, 과수화상병 예방 교육 진행",
+   "[농협] 강호동 농협회장, 협의회 회장 취임",
+   "[농협] 영동군, 햇곶감 첫 낙찰과 본격 출하",
+   "[정치] 이 대통령, 임웅순 외교장관 재가",
+   "[경제] 애플·마이크론 11.5조 반도체 계약",
+   "[경제] 금감원, 디지털금융보안국 신설",
+   "[국제사회] 이스라엘 포격에 시리아 UN시설 피해",
+   "[국제사회] 유엔, 22년 연속 북한인권결의안 채택",
+   "[스포츠] 이강인, 국왕컵서 이적 후 첫 2도움"
+  ],
+  "cand_titles_dedupe": [
+   "이 대통령, 임웅순 임명안 재가…청 “한-미 회담에 외교장관 필요”",
+   "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급",
+   "금감원, AI 해킹 대응할 '디지털금융보안국' 신설",
+   "시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망",
+   "유엔 총회, 미국 기권 속에 22년 연속 북한인권결의안 채택",
+   "이강인, 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강행 기여"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qTUJibmlGQVp0c2hzLVIwdzNnUU9qeG00YVJrSk1ZSUdYYklONTdpeVZ6Sy1JYjRDRlhybzdZVnhmLWV1anRjOGZfSi1BTkxuckRfN080c1pZRC1nLUVLUXNUWU44c3cxd3I1WGZ5NNIBb0FVX3lxTE5qTUJibmlGQVp0c2hzLVIwdzNnUU9qeG00YVJrSk1ZSUdYYklONTdpeVZ6Sy1JYjRDRlhybzdZVnhmLWV1anRjOGZfSi1BTkxuckRfN080c1pZRC1nLUVLUXNUWU44c3cxd3I1WGZ5NA?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVS1kX1J6Qm53QlFyWUdwUk9PVS13eUhRbWJsVzlBOWtTcW5JSXRMb1A1bmpVdTU1LXZxbGVtM2IyU2g2bHkwb19UTVNDS1hMd2NqUzRWZGFPeWs4YUJlN1FJbEs3TlU?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE5IcGZuTVFxM05BVWJsbXZUWF9iYmdXeU5Md194LVkzbUVNdk1tNHpyN1I3TTUxaU5fMDBFaThSajN6Q19KY1dTM2huNUo5ejgtR214V3RMZFJfTi1HYXJob2l2d19kbVpta0EtbW9TMk9sdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80UElXbWt1dXZfWG14SG1TNnNWcXFPMC1yNmRFTlM1ZnZKLXpsQ3NqR3VXRzYxOWdRU0hGSFpMR3F3bG5PS1JWa19rbHJELXQwdVRmY25JQ2F0aW4yMzlBQ0JR?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE42NUxpQ29KbS1VdTNsd0lhQ3l5Y2F4eXdFNUtJM0czMXFtdmw3N1pTeWZuZmpvbXJXaUktdWZLRkc5OHpwNjUteS0wZkxTYUpmcU9mRjdCLThleUJMY2lZcGxxUVJfRklZTUtRZkx2WVRhczcx?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UlVvZHktb3FrWktEaC01YWhlendwaWxzQklSbkVJcHMxRmV1X19DRkw1eXk4WEttbUVhckgxVUh1dFJlTFhMbUFWZEl5X04wX19qSWJ1MXhSWVhWRmlIbk5HYlJ4RmhuR2g1ZUl2WFdsd1E2VXfSAXZBVV95cUxQcEFKZGswOWUxVGtIbjR1TkJzMW9HTTRPMWh6ZmhqazRyUU1FdTRwc2x1b3JQZFpsMWVLNHM3RWYta1lrLUY2N241U0NBNGVpazctMkNGaWt0QU91VzhGWXVadmNOc0gtUHRaWGgxU3BHcW1mQVln?oc=5",
+   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5",
+   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJQzMwN01fLW5GZmQwcS1KTWlpX0twQ2lCRThIZjhTMk5zU3p4ZU4xSlhzYkhFTFlQaElhR1hrMXJWdmpVdDZXTm5SN1hodTRE0gFTQVVfeXFMTWNfaHhCVVZ0OGxwbUo0V3k5TEUtc3F1RkJhYUtKNWVHRldIdFU4ekowX1pHWlJLVHBpYmVTSFBMYy1GQk9KYlBpb2FyM3IzckxTa00?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icTdHaVd2ZHVkQV96ZHhMY0d0ZUotLVpoUUl6algzbzZnODJPQWhMRWlXUTFnZEhCUGl4X2NxUGl5VnZURVJoNHJhZ2hiTUVmMlFYTmpoVjhReVHSAWBBVV95cUxQY0NmLTR2VEpMQ3I5a1NDQjdKSlBlOVRoaXo5X1Q0dWNRMTZfVjNGSVpXbm9SR1U0WFRneEpWZkM2R09EMDBQQkhneXlXOTItOGdoLWt4Vy1hWUxsM1BiWW4?oc=5"
+  ],
+  "dir": "output/2026-12-17/daily",
+  "status": "published",
+  "media_id": "18130282703598278",
+  "published_as": "carousel"
  }
 ]
