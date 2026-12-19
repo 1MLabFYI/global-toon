@@ -1,0 +1,306 @@
+{
+ "date": "2026년 12월 19일 (토)",
+ "one_line": "충북 구제역 확진과 전작권 진전 속 주요 소식",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1
+   ],
+   "headline": "충북 청주·충주 돼지농장 구제역 확진",
+   "id": "agri-0",
+   "background": "충북 청주와 충주의 돼지농장 2곳에서 구제역 양성 반응이 확인됨.",
+   "points": [
+    "청주 및 충주 돼지농장 2곳에서 구제역 양성 확인",
+    "충북 지역에서 3년 7개월 만에 구제역이 확진됨"
+   ],
+   "why": "축산 농가와 방역 당국에 비상 체계 가동 필요성을 부각함",
+   "sources": [
+    "국제뉴스",
+    "비건뉴스",
+    "제주교통복지신문"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56MEUydTNXNmJTcmQ0WHlVMHBmSU1lbjY0a1lmVFVpV0g3M3B6UEJIOUFfMEtfV2tDSDBpc3FhTW8teE00V2J5aTVuU2lYS0FBc0dLd0JBQTFMdm1wWi1JY3RZQlE3UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOWEZVVW53akw0aXhZUl9pYk04bGR1TF9QemN3SGJXYWc1eEN2TUxMMllMbUVDNHQ0YXVma2l2X0Rna0VMVkJYQ0FKVDFMN1hmVVNyMFVrRVMxUFdCSndtdTlILXVNVHlQVDN5dmp3?oc=5"
+   ],
+   "cand_titles": [
+    "청주·충주 돼지농장 2곳서 구제역 양성",
+    "충북 청주·충주 돼지농장서 3년 7개월 만에 구제역 확진"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    2,
+    3
+   ],
+   "headline": "잦은 비·일조량 급감으로 농가 피해 확산",
+   "id": "agri-1",
+   "background": "잦은 비와 일조량 부족으로 인해 딸기와 멜론 등 농작물 피해가 발생함.",
+   "points": [
+    "밀양 지역에서 잦은 비와 일조량 부족으로 딸기 농가 피해 발생",
+    "나주 지역은 일조량이 60% 급감하며 세지멜론과 딸기 농가 피해 확산",
+    "밀양시장이 직접 딸기 농가 현장을 방문해 점검함"
+   ],
+   "why": "농산물 수급 불안 및 지역 농가 경제에 직접적 타격을 줌",
+   "sources": [
+    "신아일보",
+    "중앙이코노미뉴스"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tOTFSSDYtVS10dG80WGtaYnVXMzVyZWVYbzJ4ak0xc3Q4U29DZnVxTWlXZkRfZE9OejhSdXVFdmxyazhlMTgwWkE3bFhRanU4eGVFeXdqVVZCbmZXSHRIeHd1VmtEV1V3RVpEdjBOcm0?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFAxQndJZlNDdHBOWTZmWWZlZ1dzbDZ1X01qUElOUldDeDdHX195SDZVeXZJOVd3YUVQRVI4Y0NnNXM0aDR2eEdfWXVjZ25aSVloOEVHTjNEREM4TkUxOEY0MDB5QW5yOWQ5SGNkbHZOaXRFZw?oc=5"
+   ],
+   "cand_titles": [
+    "밀양 안병구 시장, 잦은 비·일조량 부족에 딸기 농가 현장 점검",
+    "나주 일조량 60% 급감…세지멜론·딸기 농가 피해 확산"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    4,
+    6,
+    8
+   ],
+   "headline": "제주도·농협, 우박 피해 감귤원 복구 총력",
+   "id": "nh-2",
+   "background": "우박 피해를 입은 제주 감귤원의 복구와 비상품 처리 문제가 대두됨.",
+   "points": [
+    "제주도와 농협이 우박 피해 감귤원 복구 작업 및 일손 돕기에 나섬",
+    "도지사를 포함한 도청 간부공무원들이 피해 복구에 투입됨",
+    "21일 종합 지원대책을 마련할 예정임",
+    "부패한 비상품 감귤 처리와 농가 일손 부족, 농협 보관난 가중"
+   ],
+   "outlook": "21일 종합 지원대책 마련 예정",
+   "why": "제주 감귤 농가의 피해 최소화와 유통 안정을 위한 지원 촉구",
+   "sources": [
+    "뉴스1",
+    "뉴스N제주",
+    "제주뉴스",
+    "제주의소리"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE51WVNTTXNZeW9acklYcGxpbDJ3U1BLak05WEJoc2FKRjEzVWJEWS12R0Z0SzJmVW9OdlY0VExBMHVUeXM3QUJjc3Q5dlFyUkxZQmhvQXU4UUQwX3p0ckhNX0ZMdEZvOHFHSlpjYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TeEc1a2M2TkhlY2NOSTRQMGxWanF6RFJjbFY4bkZ1aWkwOTZrNkJRdF9fbHUtUXQwRnRpUU1qRDZFbjMwZFQtMnoyeVZVZ1lOSndsaEZKX2tEZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyNXV5UmJtTDRVUTc1Ujdvci0zTFJXNGRaTVlMVTdybFQzcDNCVURVNE5CQjBFRWxDc1BsQ1VHN3ZEWnhHYmhiMEdxZjdlSzdz?oc=5"
+   ],
+   "cand_titles": [
+    "“한 해 농사 지켜야”…제주도·농협, 우박 피해 감귤원 복구 총력",
+    "우박 덮친 제주 감귤밭… 농가는 일손 부족, 농협은 보관난",
+    "'우박 피해' 제주 감귤 부패 비상품 처리도 골머리…농가 일손도 부족"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    9,
+    10
+   ],
+   "headline": "강화군, 농산물 공동수송 체계 구축 완료",
+   "id": "nh-3",
+   "background": "인천 강화군이 농산물 수송차량 지원사업을 완료함.",
+   "points": [
+    "인천 강화군이 농산물 공동수송 체계 구축을 완료함",
+    "농산물 수송차량 지원사업을 통해 공동출하 기반을 확충함",
+    "고령농의 출하 부담을 줄이는 효과가 있음"
+   ],
+   "why": "지역 고령 농업인의 물류 부담 완화 및 출하 편의성 증대",
+   "sources": [
+    "녹색경제신문",
+    "브릿지경제"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44c2ZHSFlqZ0h4djNiYWo1Ynl5MVRhYjFBZDM5RVZWQVdmazE1TjlJUjdTR2JWeHAyWVZNWE1OQmxodTdiVGtQMGhCWVdYZTVaQ0M3amJrTUp1QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBybW9hZUVLRlI2cXVfaVYwTlZKb3MzSEsxRnVVRklEYXAxYWRmdENUaFNjRGMzRWZ6TDlDODNaZTVQY1FfQzVuMHJlOGozZ2JMMkhtWUJ5Ty1CQlRELWNPVmFBTkxXVDJR?oc=5"
+   ],
+   "cand_titles": [
+    "강화군, 농산물 공동수송 체계 구축 완료⋯ 고령농 출하 부담 줄인다",
+    "인천 강화군, 농산물 수송차량 지원사업 완료…공동출하 기반 확충"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    14
+   ],
+   "headline": "미 국무장관 '전작권 전환 협의 진전'",
+   "id": "politics-4",
+   "background": "한미 정상회담을 계기로 전시작전통제권 전환 논의가 진행됨.",
+   "points": [
+    "마코 루비오 미국 국무장관이 전작권 전환 협의에 어느 정도 진전이 있다고 밝힘",
+    "미국 측은 조건이 충족돼야 한다는 입장이지만 한국 측은 시기 이견이 없다는 온도차를 보임",
+    "헤그세스 미 국방부 장관은 정상회담에 배석하지 않음"
+   ],
+   "positions": "미국은 조건 충족 강조, 한국은 시기 이견 없다는 입장으로 온도차 존재",
+   "why": "한미 안보 협력 및 방위 체제 변화에 중요한 분기점 제공",
+   "sources": [
+    "MBC 뉴스",
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdjFrMUJzRExaUWFvUkZ0RDF1UUE3RTFBSzJlUWJFU1dmMXlxS2JUM1JacUFfUWZ6UTJZSDR2UUx5ZXlyNzljdF8xRkc2dGlfMW41cjA4eTE3T0JSQ092cFllQmFyazFiamhTNWNIRkZGMmJkQ1HSAXZBVV95cUxPV1R2TURFWjV2OUE5b3Fxcl9KZFVMdTlHMVBtOEYxS09WNWpLcmZXNnRNSUJ6eVBfYVNhWGxGdS1VXzBzZzQyemRac1Y5azFpcXNQUzE5MEIzUjVuZUZWeFItT01OMjdJMTZuV1p4ajM2ZG9vQ0Vn?oc=5"
+   ],
+   "cand_titles": [
+    "미국 국무장관 \"전작권 전환 협의 계속‥어느 정도 진전 있어\""
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    23
+   ],
+   "headline": "엔비디아 사태로 미 트럼프 경제팀 내홍",
+   "id": "economy-5",
+   "background": "엔비디아 관련 사태와 대만 반도체 우회 수출 조사 등으로 미국 경제팀 내 갈등이 발생함.",
+   "points": [
+    "러트닉의 엔비디아 책임 전가 발언에 베선트가 격분하며 재무·상무 간 네 탓 공방 발생",
+    "미국은 대만 반도체 우회 수출 조사에 착수하고 12개 기업·개인 무역 제한",
+    "미국 추가 수출규제 대상에 일본 기업 3곳 포함"
+   ],
+   "positions": "재무팀과 상무팀 간 책임 전가 및 네 탓 공방 치열",
+   "why": "글로벌 반도체 공급망 및 대외 무역 정책에 불확실성 증대",
+   "sources": [
+    "KBS 뉴스",
+    "YTN",
+    "뉴스1",
+    "매일경제 마켓"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BWnBJOW8wdEhsWjFHOFBnVndzOEFkSmxyZHUwbHpzeUVPX2Q2TVl3RV9kelRoLUNtUUF6b2k3a2hUWkUtbVd1aVVMM0R4VUJIZ1hDOTJMNUg?oc=5"
+   ],
+   "cand_titles": [
+    "엔비디아 사태에 트럼프 경제팀 내홍…\"러트닉 책임 전가에 베선트 격분\""
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    25
+   ],
+   "headline": "정부, 대미투자 1호 사업에 76억 달러 추가 납입",
+   "id": "economy-6",
+   "background": "AI 전력 수요를 겨냥한 미국 텍사스 발전소 건설 사업에 추가 자금이 투입됨.",
+   "points": [
+    "정부가 대미투자 1호 사업에 76억 달러를 추가 송금하기로 결정함",
+    "총사업비의 45%를 한국이 납입하는 구조임",
+    "인구 543명인 텍사스 시골마을에 30조 원 규모의 발전소 건설이 본격화됨",
+    "한미정상회담에서 미국산 에너지 추가 구매를 추진하며 알래스카 사업에는 이견을 보임"
+   ],
+   "positions": "한국의 대규모 자금 투입과 알래스카 사업 등에서 한미 간 입장 조율 중",
+   "why": "국내 재정의 대규모 대미 투자에 따른 경제·외교적 영향 발생",
+   "sources": [
+    "JTBC",
+    "대한민국 정책브리핑",
+    "연합뉴스",
+    "자본시장뉴스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UFdWUWJKVDlQdDVzX0plUFZNYWQ0anVQMDgyS1k0RTlDeDZaTDlxdkVnZ0Zwb3hYcHJGbFZ3TkNwTG1MZ0JOeUFFVUV2RmtLX19reHA3cFJZbUxLVkU0d1ZiTi01OTdL?oc=5"
+   ],
+   "cand_titles": [
+    "정부 대미투자 1호에 76억달러 더…총사업비 45% 납입"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    46
+   ],
+   "headline": "유엔 사무총장 선출 무산…65년 만의 대행 체제",
+   "id": "world-7",
+   "background": "유엔 사무총장 선출이 끝내 무산되면서 임시 대행 체제로 전환됨.",
+   "points": [
+    "유엔 사무총장 선출이 무산되면서 65년 만에 임시 대행 체제로 운영됨",
+    "북한 유엔대사는 유엔 사무총장을 미국의 꼭두각시라 비판함",
+    "유엔총장의 퇴임 일성으로 국제사회의 핵 이중잣대를 지적함"
+   ],
+   "positions": "국제사회의 핵 인식과 유엔 운영 방식을 두고 북한 등과의 입장 대립",
+   "outlook": "임시 대행 체제로 운영 예정",
+   "why": "국제 외교 무대와 유엔의 리더십 공백에 따른 외교적 파장",
+   "sources": [
+    "Chosunbiz",
+    "MBC 뉴스",
+    "뉴스1",
+    "매일경제"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2xUV2l6bXFfRWpEVHRKZ204dGVmcGNudi13MHNWS3lSb01aUU9uSXFGQ1BGTThqaE1HVjItdHFMSjJzSVVyVERPWGJVSDQyUXY2N0RfSnNIWm9NSFhhZjdmQkVXRGR2Wm9WeU81U0JsR0hwZjNZTXdnMklmTzVzNFFBalN5N0F0WWNPMVVSNHdXcUcyVS1ndGpjODFKZ9IBsgFBVV95cUxQeS1CN0thYzlEb2xvcXBuSXR3dTdxSHBoSlhXTzcxSUpmOVk3ejc5YVdyUDFXU1NIbXktc1gxUkZmaExmZUhpdXpqaWpsd2luQzhTemVPdGx3aEpxelRLZ3NpX1FsekxENHNWTjduX3BEYzVwalNiNzhEZ2pWZnFrQkFlUHBfWmd5b2ZZdzd0TkpFR2ZjOXlXYlEzMEwwdVNqQi1TT0JZLWZaZUdQNDFrZEVn?oc=5"
+   ],
+   "cand_titles": [
+    "유엔 사무총장 선출 끝내 무산… 65년 만의 ‘임시 대행 체제’"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    43
+   ],
+   "headline": "중국서 11년 만에 메르스 발생으로 1명 사망",
+   "id": "world-8",
+   "background": "중국에서 원인불명 폐렴 환자들을 조사한 결과 메르스로 확인됨.",
+   "points": [
+    "중국에서 11년 만에 메르스 확진 환자가 발생하여 70대 1명이 사망함",
+    "원인불명 폐렴으로 입원한 환자들 중 메르스로 최종 판정됨",
+    "대만은 신장 여행객을 대상으로 주의를 권고함"
+   ],
+   "outlook": "대만의 신장 여행객 주의 권고 등 주변국 대응 이어짐",
+   "why": "아시아 지역 감염병 확산 우려 및 보건 방역 경각심 고조",
+   "sources": [
+    "SBS 뉴스",
+    "VOA 한국어 홈페이지",
+    "뉴스1",
+    "마켓인"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ycUVseFNOcmlMMkY1OE14Vkg5THJzTHlkQlBsVDFid0lPcnFTaDR1Zm5UbV9IZU5qZS1KVWluUlVCMWJJNWhVU0hUQ1lUTXNB0gFTQVVfeXFMTWEwcDVrTjg1X0xwSnlScnN5VjNwR1dINHBHQldSZVZGSnNHQlg1RW1CNWpUdVF3OWJ0ek9MYVkxMWtuQXZtMFFkTFVSTG1la2RETWc?oc=5"
+   ],
+   "cand_titles": [
+    "중국서 11년 만에 메르스 환자 발생…1명 사망"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    47
+   ],
+   "headline": "SK 워니, 통산 10호 트리플더블 달성",
+   "id": "sports-9",
+   "background": "프로농구 경기에서 SK가 DB에 역전승을 거두며 워니가 대기록을 세움.",
+   "points": [
+    "SK 워니가 26점 15리바운드 10도움을 기록하며 통산 10번째 트리플더블 달성",
+    "KBL 역사상 단 두 명뿐인 기록으로 역대 최다 공동 1위 등극",
+    "SK는 원주DB에 연장 역전승을 거둠"
+   ],
+   "why": "KBL 역사에 남을 대기록 수립 및 팀의 승리 견인",
+   "sources": [
+    "YTN",
+    "강원일보",
+    "뉴스핌",
+    "뉴시스"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TT1RCU2RULXBoTFZxX3U0WThZbTFpMFZQaUNQUlNNQVBPVzdEWUJWV0UtV0gyY2JBQmdLWWY4UTJYMXBUVFRrdUpURHFQeDJuQl9CbkVIZGlrcEk?oc=5"
+   ],
+   "cand_titles": [
+    "원주DB, 12점 차 리드 못 지키고 SK에 연장 역전패"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

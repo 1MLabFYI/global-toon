@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-20T08:35:25.104495+09:00",
+ "files": [
+  "output/2026-12-20/daily/01.jpg",
+  "output/2026-12-20/daily/02.jpg",
+  "output/2026-12-20/daily/03.jpg",
+  "output/2026-12-20/daily/04.jpg",
+  "output/2026-12-20/daily/05.jpg",
+  "output/2026-12-20/daily/06.jpg",
+  "output/2026-12-20/daily/07.jpg",
+  "output/2026-12-20/daily/08.jpg",
+  "output/2026-12-20/daily/09.jpg",
+  "output/2026-12-20/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "충북 구제역 확진과 전작권 진전 속 주요 소식",
+ "publishable": true,
+ "grounded": false
+}
