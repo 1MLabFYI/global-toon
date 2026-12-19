@@ -1,0 +1,329 @@
+{
+ "date": "2026년 12월 18일 (금)",
+ "one_line": "충북 구제역 발생과 정부부채 역대 최대 기록 등 대내외 현안이 이어진 하루",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    11
+   ],
+   "headline": "충북 청주·충주 돼지농장 구제역 추가 발생",
+   "id": "agri-0",
+   "background": "충북 청주와 충주 소재 양돈장에서 구제역이 확진되며 방역 당국이 긴급 차단 방역에 나섰다.",
+   "points": [
+    "충북 청주와 충주 돼지농장 2곳에서 구제역 양성 확진",
+    "올해 25건째 발생이자 충북에서는 3년 7개월 만의 발생",
+    "확진 농장 돼지 49마리 살처분 및 12개 인접 시군 이동중지 발령",
+    "위기경보 '심각' 격상 및 경남도 등 타 지자체 긴급 방역 돌입"
+   ],
+   "outlook": "12개 시군 대상 이동중지 조치와 함께 추가 확산 방지 방역에 주력할 예정이다.",
+   "why": "충북 축산 농가에 살처분 피해를 주고 인근 시군으로의 전파 위험을 키움.",
+   "sources": [
+    "BBS불교방송",
+    "KBS 뉴스",
+    "경남도민뉴스",
+    "경향신문"
+   ],
+   "n_sources": 30,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd2s2TEY5aUtPRGZTUkpUMXdUdXBTT3pPTG9GWkJ1RmYwaFFQRG45YnU5YlhLd0FBdHJFckZvQUNZeF9vQm85ODNyVjNnT29IdHRyQXg0bmM0RkEwd1RrQlkxLVpNbnFYT29F0gFwQVVfeXFMTWhlZ21OR3J2cHRpV05aTkd6UlY4Z2tGdUNMbERyckNfb1RfQjZfWGRXX2tvQmlrSTY3WTR0bGFzakF0WE94Qlp5QVhQT3JySUd6emhZcFB2bU5RQkdKZkFQUlREMUp5WEJlYVUyVkp6eg?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTG1uOFhkLUZwTElhckc5TDVNajJoSkNzZl9PTElPc20yMGdaRmZBM01RMUZGY05GdGZkdTJ0cThsc2hDQjBtdi1Tb3ctcUpKOHpQeEhRaFRzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5b2JCNWlmVDR3MXoxSnZOVWxYcFZRNU96QmJ5UTk2aEx3OFdEb1U2R2pObjMxbzA4NHdteG5qQjNQRXIzdmpqbGdPdDlabkZ5aXNOZF9oc0hNNnlpY0RteDJpcWtVQVhQRzZRZA?oc=5"
+   ],
+   "cand_titles": [
+    "충북 청주·충주 돼지농장서 구제역 추가 발생…긴급 방역 강화",
+    "“구제역 충북도 뚫었다”…청주·충주 돼지농장 2곳서 확인",
+    "청주·충주 돼지농장 2곳 구제역 확진…49마리 살처분·12개 인접 시군 이동중지"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    4,
+    10
+   ],
+   "headline": "농식품부, 이상기상 대응 TF 가동",
+   "id": "agri-1",
+   "background": "겨울철 고온과 우박 등 이례적인 이상기상 현상으로 농가 피해가 발생하자 정부가 대응에 나섰다.",
+   "points": [
+    "농식품부, '농축산물 안정생산지원 TF' 본격 가동",
+    "겨울철 고온·우박 등 이상기상에 따른 농가 피해 대응",
+    "농축산물의 안정적인 생산 유도 및 수급 불안 선제 차단",
+    "농축산물 수급안정을 위한 상시 점검 체계 가동"
+   ],
+   "outlook": "TF를 통해 기상 변화에 따른 품목별 생육 상황을 모니터링하고 수급 안정책을 추진함.",
+   "why": "이상기후에 따른 농가 피해를 줄이고 주요 농축산물 가격 안정을 도모함.",
+   "sources": [
+    "SBS Biz",
+    "뉴스1",
+    "뉴시스",
+    "매일경제 마켓"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FUGFNalUyWlcwbGVBZDdISW9SRmdYRklHWnV3RGc2MjhSX2tiWEl4eHNEZndWWHpwVkdYZzZnM2MwQzhxTGI4YmVXRFJ3X09hRXpGMVZIaGNuUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrR1RDcm9qb1dqak1laDlERWxOcXN4R0xqcmwwSksyQi1pVUs3eXRIN29Ocm1UVVlIM2xNRkkzLUtqNVE0NU1HY3lRQzhYZHlMbEpUNW5Gby1EUXpSOEJuaFZycWFvaXFKZnBTTGVPaw?oc=5"
+   ],
+   "cand_titles": [
+    "농식품부, 이상기상 대응 TF 가동…농축산물 수급안정 총력",
+    "농식품부, 잦아진 이상기상에 농축산물 생산·수급 안정 총력"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    14,
+    16,
+    18
+   ],
+   "headline": "강호동 농협회장, 신규직원 203명 부모에 선물",
+   "id": "nh-2",
+   "background": "강호동 농협중앙회장이 새로 입사한 범농협 신규직원들의 가족에게 축하와 감사의 뜻을 전했다.",
+   "points": [
+    "범농협 신규직원 203명의 부모 등 가족에게 감사 선물 전달",
+    "축하 떡케이크와 감사의 마음을 담은 카드를 함께 발송",
+    "농협의 새로운 가족을 맞이하며 가족까지 챙기는 조직문화 실천"
+   ],
+   "why": "신규 입사자 가족에게 감사를 표해 소속감을 높이고 가족 친화 문화를 확산함.",
+   "sources": [
+    "PRESS9",
+    "글로벌E",
+    "뉴스1",
+    "뉴시안"
+   ],
+   "n_sources": 12,
+   "links": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQnlQZ3BSSkt5bjNoVWVOeWNCcmJNeEd5RTRoUXkxRERJdFFlWjFQQVNtQThwQWk3MVFoSGdqUXZjUklxVjdwbWUtQW9famx2R2UyQkhqbGZrNk4zbmdXbldIaUI2cmp1MFpBSWFHTjRVOHhoN1Bac2VEbVBlanFnLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93V09PZ3c5SEJHclZhbEYtdUt0VFgtSFEyMFAyY1ZWc2VjdXNzMmZFel9ycUdPbi12eW9NMVpVTUpCSnFHbGxNcXF5SXB1SGp5RDlPd1Q3dVQyMmswSkhoMFlaZ1Q5dw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yeHdXSnVyeWlZQl80aEFDZjdwOU44NGdYYWhIZXFBeUpCbUMyQm9WcUdqaU9yRFJPNlBlc2NvbnN2RDk1eG1nOTlYOWcxNVIyb2x6M1ViWUNYV2h4SXlYOXRUQnltOGhmYmliZQ?oc=5"
+   ],
+   "cand_titles": [
+    "[포토] 강호동 농협회장, 신규직원 가족에게 감사 마음 전달",
+    "강호동 농협중앙회장, 신입직원 203명 가족에 감사 선물",
+    "농협중앙회, 신규직원 203명 부모에 감사 선물 … 가족까지 챙기는 조직문화"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    20,
+    22
+   ],
+   "headline": "경북농협, 영천·의성 마늘밭 겨울비 피해 점검",
+   "id": "nh-3",
+   "background": "12월 관측 이래 최고 폭우가 내리면서 마늘 주산지 밭이 피해를 입어 현장 점검이 진행됐다.",
+   "points": [
+    "경북농협, 영천과 의성 등 마늘 주산지 긴급 현장점검 실시",
+    "12월 관측 이래 최고 폭우와 겨울장마로 마늘밭 피해 발생",
+    "침수 피해 상황을 확인하고 농가 지원 및 방제 대책 점검"
+   ],
+   "outlook": "현장 조사 결과를 토대로 침수 농가의 생육 회복과 피해 지원 대책을 마련할 계획임.",
+   "why": "이례적 폭우로 인한 마늘 농가의 작황 악화와 침수 피해를 줄이기 위함.",
+   "sources": [
+    "농민신문",
+    "이뉴스투데이",
+    "투어코리아"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TOTV3Nk1yUmt3LV9sYmhaQnNtT0RFLVJ3MzhUS3BFY252TTF6UFdnbUFXNzhqaERlUXN3UWk0Q2R6WUpDX1A1OVBUNG81YXF6LS0tWjQ0bjBnUm9DWnlnQTlScGZTOVFCX1duYjFn?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUzR4c3U3dXZkSTJPRENMRDFTLUVHbnRxT05oTXFwUzlUakVmUGNDTzVyMEEyYWdaZHBVelhYR1VCZ19ldjBDaXdUUGdfSDZJdm9LTzE4bE5nS3dZWGZ2cGM0S3FhSVVPczJXWlUyZTnSAXRBVV95cUxNSmZPb3Z2ZDZuT0NXZVVYMy15ZXl5RXdaVm55emR1b1pQTmFVWFNuSW5wMC03VXd0aDZhZEs0WXJhLXFQOHo5R0F3MFFTVjdKMGlpb0d6X1FLQU1hOVVoOTNQXzFqQ0RGRi1fUHlSZEVqSUxsWQ?oc=5"
+   ],
+   "cand_titles": [
+    "경북농협, 영천·의성 마늘 주산지 겨울비 피해 현장 점검",
+    "관측 이래 12월 최고 폭우에 마늘밭 ‘신음’… 경북농협, 영천·의성 주산지 긴급 현장점검"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    24,
+    27
+   ],
+   "headline": "갤럽 李 지지율 31% 취임 후 최저치",
+   "id": "politics-4",
+   "background": "한국갤럽 조사에서 대통령 지지율이 취임 후 최저인 31%를 기록하고 부정평가는 60%를 넘어섰다.",
+   "points": [
+    "이 대통령 지지율 31%로 취임 후 최저치, 부정평가 첫 60% 돌파",
+    "정당 지지율 국민의힘 33%, 민주당 32%로 정부 출범 후 첫 역전",
+    "다음 총선 지지 여론은 여당 31%, 야당 54%로 조사됨",
+    "'조희대 탄핵' 및 '한준호 임명' 여파와 부동산 문제 등이 하락 요인으로 분석"
+   ],
+   "positions": "비판 측은 민심을 외면한 결과로 레임덕이라 지적하고, 여권은 국정 쇄신 과제를 안게 됨.",
+   "outlook": "지지율 반등 여부와 정당 지지율 역전 현상이 향후 국정 운영의 핵심 변수가 될 전망임.",
+   "why": "여당 지지율 역전과 국정 동력 약화로 정국 주도권 유지에 부담이 커짐.",
+   "sources": [
+    "MBC 뉴스",
+    "SBS 뉴스",
+    "YTN",
+    "경향신문"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGxpdWlDY3lfLWx3YjdrRUt3cUFHOFBDN1ZXdjBNNGFQQ2MtdVF0VFNFOVBvRlJrbTRJcDZscHlBQkVGc1ZlMEVoeUl5UmM1OFJ3UWROa0R2Und5bm5jOEJPUTh0LVRWYVNhVVMySmxsckdUTDduMXRpVFZfaThzRWVyZE1UZw?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE84bjExTkRqOV9kdlFDWHl2VWRfR2dwR3psc1ZRc2JzbHdnUmhUV29WdC1tYzhORktwRzJ5Y2doR0lEZnNlWDAyQjFWZ04wQS1rLW0zczdGVlhhN1pTMHdWV2s5ZFZFRjlna21RSG9R0gFzQVVfeXFMTWVZMWd4NVpDMWpYeUtQY3AwX0lNdjhrMjJmY3ZwbEp0NTlxN3FCa24zSmxraTlhdUtKQmN1S1c1bzlvV1RIRkFiekpHb2RKeUR1aEJTcU45UzRhS0Z0ZDRRV3Y1MGJIZFdkVGhGenczUWpaZw?oc=5"
+   ],
+   "cand_titles": [
+    "\"다음 총선 지지\" 與 31% 野 54%",
+    "이 대통령 지지율 31% '취임 후 최저'… 민주 32%·국힘 33%[한국갤럽]"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    38
+   ],
+   "headline": "작년 정부부채 1427조…GDP 53.3% 역대 최대",
+   "id": "economy-5",
+   "background": "두 차례 추가경정예산 편성 등의 영향으로 지난해 일반정부 부채가 1,400조 원을 넘어섰다.",
+   "points": [
+    "지난해 일반정부 부채 1,427조 원으로 전년 대비 156조 원 급증",
+    "GDP 대비 부채 비율 53.3%로 역대 최고치 기록",
+    "공공부문 부채는 2,000조 원에 육박하며 GDP 대비 70% 초과",
+    "두 번의 추경 편성 등 재정 지출 확대로 나랏빚 급증"
+   ],
+   "positions": "일각에서는 습관성 추경 등 방만 재정을 비판하며 재정건전성 관리 필요성을 지적함.",
+   "outlook": "급증한 나랏빚으로 인해 향후 정부의 재정 운용과 건전성 관리에 부담이 커질 전망임.",
+   "why": "정부의 재정 부담이 늘어나 향후 경기 대응을 위한 재정 여력이 제한될 수 있음.",
+   "sources": [
+    "KBS 뉴스",
+    "YTN",
+    "동아일보",
+    "매일경제 마켓"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWHNqdDRGdzQzXzdBUUZRY2VpVnhqTE5oMmdJRVhTejZBTS0xVklFVTB1YXpvRkkyRl9qODNkTTFDT1FwTkVKVkJORFRTVkdVOElldEpuN1BqNl9Mcmc?oc=5"
+   ],
+   "cand_titles": [
+    "추경 두 번 지난해 정부부채 1,427조...GDP 대비 53.3% 역대 최대"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    40
+   ],
+   "headline": "서울 전역·경기 12곳 토허구역 6개월 연장",
+   "id": "economy-6",
+   "background": "부동산 시장 안정세 정착을 속단하기 이르다는 판단에 따라 토지거래허가구역 규제가 연장됐다.",
+   "points": [
+    "서울 전역 및 경기도 12개 지역 토지거래허가구역 6개월 추가 연장",
+    "시장 안정세가 정착됐다고 판단하기 이르다는 정부 판단 반영",
+    "해당 구역 내 부동산 거래 시 실수요 입증 및 허가 의무 지속"
+   ],
+   "outlook": "지정된 서울과 경기 12곳에서는 향후 6개월간 거래 허가 규제가 그대로 적용됨.",
+   "why": "토지거래허가구역 유지를 통해 갭투자 등 투기 수요 유입을 차단하려는 목적임.",
+   "sources": [
+    "KBS 뉴스",
+    "YTN",
+    "네이버페이 머니스토리",
+    "대한민국 정책브리핑"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05QUdjeGhjOHJHQ0I5R3hHYUlsTkxKVk11alFDYnNiWVpJd2FqeHRZWWluaTIzQnBfMnpiTnRoUU9UV3FJQ3RDZEpMQnJ2X1NFYjdjZUdGYTZNTkx4ckR3Z3o4NkN4Zw?oc=5"
+   ],
+   "cand_titles": [
+    "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    56
+   ],
+   "headline": "이란, 호르무즈 불법 통항 선박 제재 해제 시사",
+   "id": "world-7",
+   "background": "이란이 새해를 맞아 호르무즈 해협을 불법 통항한 선박에 부과했던 제재 완화를 시사했다.",
+   "points": [
+    "이란, 새해 맞아 호르무즈 해협 불법 통항 선박 제재 감면 및 해제 시사",
+    "이란 외무부, 현재 미국과 진지한 협상 없이 간접 메시지만 교환 중이라 밝힘",
+    "미국의 대이란 압박이 커질 경우 향후 협상 조건을 더 강화하겠다고 경고"
+   ],
+   "outlook": "미국의 압박 강도와 간접 접촉 결과에 따라 호르무즈 해협 내 선박 제재 수위가 결정될 예정.",
+   "why": "호르무즈 해협의 긴장 완화 여부와 글로벌 해상 물류의 통항 안정성에 직결됨.",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZDNjeFFfeUtTNVplMzFUYzJDdnNzOEFYdlVERGV3NUI4cW84dE4xOW01RDNQSGpXeEl6aGVtQ3g0SzIwWE5uVnpwbl91N1lTMF82RGIxYXFYdjDSAWBBVV95cUxQbWRtWTlCOVoyTnFrcjg2QXJkRDVhLWhuVzRVYUo2Z2VWcVI1MG1zdk95U21Nb1RkUC1vaUhOWHVaenpOU1lKcmVYSWFNVGZLdmNXSFAyM1ZrOTBjc2hrZGM?oc=5"
+   ],
+   "cand_titles": [
+    "이란, 새해 맞아 호르무즈 '불법 통항' 선박 제재 해제 시사"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    59
+   ],
+   "headline": "독일 연방상원, 극우 AfD 해산 검토안 통과",
+   "id": "world-8",
+   "background": "독일 극우 정당 독일을 위한 대안(AfD)의 첫 주정부 집권 열흘 만에 상원에서 해산 검토안이 통과됐다.",
+   "points": [
+    "독일 연방상원, 10개 주정부 주도로 AfD 해산 검토그룹 구성 촉구 결의안 가결",
+    "극우 정당인 AfD의 헌법상 해산 가능 여부에 대한 법률적 검토 착수 촉구",
+    "AfD 소속 주총리가 이민자 추방 전담부서 신설을 공언하는 가운데 의결"
+   ],
+   "positions": "10개 주정부는 헌법 수호를 위한 해산 검토를 촉구했으나, 극우 정당 측 반발이 예상됨.",
+   "outlook": "결의안에 따라 법률 전문가 그룹을 통해 AfD에 대한 정당 해산 심판 청구 검토가 이어짐.",
+   "why": "극우 정당의 정치적 영향력 확대에 맞서 정당 해산이라는 초강수 검토가 시작됨.",
+   "sources": [
+    "뉴스1",
+    "뉴스핌",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3VkhDVlljLWxEWkJVNVh2anJRUkliZzQ2RlFtT3I4UldSRXhPZlRPdHNod1ZncDhVNUd1d3FjeDJlMS1qMEQtckdFcVlCSGJKRmZzUFJnOG45d1ZEZTIxSHRMRmtVUVgtUUZKakRn?oc=5"
+   ],
+   "cand_titles": [
+    "독일 연방상원, ‘대안당 해산 검토그룹 구성 촉구’ 결의안 통과"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    61
+   ],
+   "headline": "2027 프로야구, 3월 20일 역대 최단 개막",
+   "id": "sports-9",
+   "background": "KBO가 역대 가장 이른 개막일을 포함한 2027시즌 프로야구 정규시즌 일정을 확정 발표했다.",
+   "points": [
+    "2027 KBO 리그 정규시즌, 역대 가장 이른 3월 20일 개막 확정",
+    "올스타전은 2027년 7월 3일 개최 예정",
+    "류지현 감독은 대체구장에서 친정팀인 LG 트윈스와 개막전 격돌",
+    "구자욱은 4월 16일 친정 삼성 라이온즈와 첫 맞대결 예정"
+   ],
+   "outlook": "이른 개막에 맞춰 각 구단은 스프링캠프와 프리시즌 훈련 일정을 앞당겨 진행할 전망임.",
+   "why": "시즌 개막이 역대 가장 빨라져 선수단의 컨디션 조절과 구단 훈련 계획에 큰 영향을 줌.",
+   "sources": [
+    "KBS 뉴스",
+    "YTN",
+    "동아일보",
+    "마이데일리"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5"
+   ],
+   "cand_titles": [
+    "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

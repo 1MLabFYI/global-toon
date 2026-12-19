@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-19T08:55:49.614824+09:00",
+ "files": [
+  "output/2026-12-19/daily/01.jpg",
+  "output/2026-12-19/daily/02.jpg",
+  "output/2026-12-19/daily/03.jpg",
+  "output/2026-12-19/daily/04.jpg",
+  "output/2026-12-19/daily/05.jpg",
+  "output/2026-12-19/daily/06.jpg",
+  "output/2026-12-19/daily/07.jpg",
+  "output/2026-12-19/daily/08.jpg",
+  "output/2026-12-19/daily/09.jpg",
+  "output/2026-12-19/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "충북 구제역 발생과 정부부채 역대 최대 기록 등 대내외 현안이 이어진 하루",
+ "publishable": true,
+ "grounded": false
+}
