@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-21T08:53:29.201368+09:00",
+ "files": [
+  "output/2026-12-21/daily/01.jpg",
+  "output/2026-12-21/daily/02.jpg",
+  "output/2026-12-21/daily/03.jpg",
+  "output/2026-12-21/daily/04.jpg",
+  "output/2026-12-21/daily/05.jpg",
+  "output/2026-12-21/daily/06.jpg",
+  "output/2026-12-21/daily/07.jpg",
+  "output/2026-12-21/daily/08.jpg",
+  "output/2026-12-21/daily/09.jpg",
+  "output/2026-12-21/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "미 상원 AI칩 통제 통과와 해킹 피해, 충북·경기 구제역 확산 비상",
+ "publishable": true,
+ "grounded": false
+}
