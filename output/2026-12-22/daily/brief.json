@@ -1,0 +1,332 @@
+{
+ "date": "2026년 12월 22일 (화)",
+ "one_line": "구제역 확산 방역과 공공기관 유치전, 국내외 정세 불안이 이어진 하루.",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1
+   ],
+   "headline": "용인 돼지농장서 11년 만에 구제역 발생",
+   "id": "agri-0",
+   "background": "용인시 백암면 돼지농장에서 11년 만에 구제역이 발생해 방역 당국이 긴급 대응에 나섰다.",
+   "points": [
+    "용인시 백암면 돼지농장에서 구제역 확인",
+    "발생 농장 반경 3㎞ 내 가축 이동 제한 조치 시행",
+    "용인시 관내 가축 18만 6,000여 마리 대상 긴급 백신 접종 추진",
+    "올해 돼지 구제역 총 26건 중 12월에만 6건 발생",
+    "청주 및 충주 돼지농장에서도 발생해 확산 우려 증대"
+   ],
+   "outlook": "긴급 백신 접종 추진 및 이동 제한 조치로 전파 차단 주력",
+   "why": "겨울철 구제역 확산 시 축산 농가 전반의 가축 이동 및 사육 피해 우려",
+   "sources": [
+    "OBS경인TV",
+    "경기일보",
+    "농민신문",
+    "뉴스클레임"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SbmE3NlRiZktLQ1gwWXUtMlF0cWw5Q2FNUDVaeVVVYWhMUy1OZ2hRZUdEWlBxME95UU9xVnptdGZQNHB1WVVwaTg4a05fOVpuT0V0R3pVdTFXSnZ6UTY2eDNSUEdlbzVreGdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UmhvTWlhWlRGLWt5amdDNXJiQzI0OHA3RGFGLWxPelZtNHUyVm5SWVdWVDN0VUEtWFB1cGt0aHd6V2VJQWFoY1VnOFd1ZXU0MU9ZVHluSTkzNS14bVNXZ3l2Nlc?oc=5"
+   ],
+   "cand_titles": [
+    "용인시, 백암면 돼지농장 구제역 발생에 긴급 방역 강화…11년 만에 발생",
+    "백암서 돼지 구제역 발생 … 18만 6000마리 긴급 백신 접종"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    5,
+    11
+   ],
+   "headline": "검역본부, 미발생 구제역 4종 백신 기반 마련",
+   "id": "agri-1",
+   "background": "농림축산검역본부가 국내에서 발생하지 않은 구제역 바이러스 백신의 국산 상용화 기반을 확보했다.",
+   "points": [
+    "국내 미발생 구제역 바이러스 4종 백신 상용화 기반 마련",
+    "Asia1형 및 SAT 1~3형 백신주 확보 성공",
+    "해당 구제역 바이러스 항원뱅크 국산화 기반 구축",
+    "해외 유입 가능 바이러스에 대한 선제적 방어 체계 강화"
+   ],
+   "outlook": "항원뱅크 국산화 기반을 통한 후속 백신 상용화 절차 추진",
+   "why": "해외 변이 구제역 유입 시 국산 백신 비축으로 방역 대응력 강화 가능",
+   "sources": [
+    "livesnews.com",
+    "농민신문",
+    "돼지와사람",
+    "한국농촌경제신문"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sOVNWMGlocEpOeXVMb3J0SkZuOVZCdFc3N2E4M3Z6Z21UaXlaaXpKS1MwQ3ZIamRVLVo3c25GdmNrRWJjWE9PQ2FCZ3pJelFVVzc1Y0FQbEdTdXM0LTRmTg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oUjdJd3d1SUFraS1yV0FaWmdrUzFJTGVQNWl3RU1DUGRoOS1zU2dtZnREVlRfV21BSjdITVo5Q210ZlZEcTVYNlkxWF9qNlhWVzRqeTQyT1hKejREZHMxdlF2Z0Y?oc=5"
+   ],
+   "cand_titles": [
+    "검역본부, 국내 미발생 '구제역 바이러스' 백신 상용화 기반 마련",
+    "검역본부, Asia1·SAT1~3형 구제역 항원뱅크 국산화 기반 확보"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    17,
+    21
+   ],
+   "headline": "2차 공공기관 이전 앞두고 농협 유치전 격화",
+   "id": "nh-2",
+   "background": "정부의 2차 공공기관 이전 발표를 앞두고 농협중앙회 등을 유치하려는 지자체 간 경쟁이 치열해지고 있다.",
+   "points": [
+    "2차 공공기관 이전 계획 공식 발표를 앞두고 지자체 유치 경쟁 심화",
+    "농협중앙회와 한국마사회가 주요 유치 대상 기관으로 부상",
+    "전북, 전남·광주, 강원, 경북, 제주 등 다수 지자체 유치전 가세",
+    "전북은 농협중앙회 및 유관 금융기관 유치 집중 추진"
+   ],
+   "positions": "각 지자체는 서로 자신이 최적지라며 유치 경쟁을 벌이고 있음.",
+   "outlook": "정부의 2차 공공기관 이전 세부 계획 발표 후 유치전 본격화 예정",
+   "why": "농협 유치 결과에 따라 이전 지역의 농업 금융 및 지역 경제 파급효과 결정",
+   "sources": [
+    "뉴시안",
+    "전라일보",
+    "전북의소리"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ybDVpWXdyMzQ1Q0FHRmx6UnhxZFowajNqODFRYXNXTXFJOUIzNnZBNU5ENlhrTFlPZERBZHZwRUU0UWVWY2RESDBjcDJIdEV3S09uaUNvSmVWUEc5WEZGbDBXZVZQREU?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdmo2MjN5MUV3TktveEZKOE55ZWR2eWtPZk9zNkhKSjB6OFhoWS1WZkdxQ1ZXeFItMmxmajlZSmhXMm1GYXlBOGg5ei1qai1YSHQ0RUVpSEs3NXdqV25NQ3hmejJSV3ROeUNUbg?oc=5"
+   ],
+   "cand_titles": [
+    "'2차 공공기관 이전' 발표 D-1, 농협중앙회·한국마사회 '중복 유치전' 치열...전북·전남광주·강원·경북·제주 “우리가 가장 적합” 신경전",
+    "[지방 이전 발표 D-1] 농협·마사회 잡아라…2차 공공기관 이전 앞두고 지방 유치전 격화"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    19,
+    20
+   ],
+   "headline": "농협은행 최대 실적에도 행장 연임 갈림길",
+   "id": "nh-3",
+   "background": "NH농협은행이 역대 최대 순이익을 달성했으나 자산 건전성과 내부통제 문제가 부각되며 행장 연임에 변수가 생겼다.",
+   "points": [
+    "NH농협은행, 견조한 영업을 바탕으로 역대 최대 순이익 달성",
+    "강태영 농협은행장의 실적 성장 견인 성과 확인",
+    "자산 건전성 악화 및 내부통제 리스크 관리 부담 상존",
+    "성과와 리스크 요인이 맞물리며 행장 연임 여부 불확실"
+   ],
+   "outlook": "실적 성과와 자산 건전성·내부통제 리스크 부담 속에서 연임 여부 결정 주목",
+   "why": "경영 실적뿐 아니라 건전성 관리 여부가 차기 행장 인선과 은행 경영에 영향",
+   "sources": [
+    "마이데일리",
+    "파이낸셜포스트"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbVdDdWI2VjF0N1Fqc2kwNjg4MVI0M3Y3UmZZdi14Vzd0UVFDclljdUIzYVNaVG43QThGdk5fbi0wZndGc1piNTFKLXU4ZDRkLURoYVdpNmJwa2ppN19sRXp6V2g2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE83d0xuNTMyT2FOM3dUaXBwWVUtMWYtVnFwaU1lOFRrSElWLU1LWUVxS0s1Q0hMVUdseGNVY3FLWVRIczVZZl9uUGpQWjN1dFVQa1NGZENWaUR2SjhCdnBUTlFFYnFydmYwMElaLUhocWFUcmZj?oc=5"
+   ],
+   "cand_titles": [
+    "[MD포커스] 역대 최대 순익에도 건전성·내부통제 부담…강태영 농협은행장 연임 갈림길",
+    "실적 성장 이끈 강태영, 농협은행장 연임 문턱 넘을까"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    25,
+    29
+   ],
+   "headline": "대학가 '조희대 탄핵 규탄' 총회 및 행진",
+   "id": "politics-4",
+   "background": "조희대 대법원장 탄핵소추안 발의에 반발한 주요 대학 총학생회들이 규탄안을 가결하며 국회 행진을 예고했다.",
+   "points": [
+    "연세대 학생총회 밤샘 논의 끝에 '조희대 탄핵 규탄' 결의안 가결",
+    "중앙대, 부산대에 이어 서울대, 서강대 등으로 학생총회 확산",
+    "전국 31개 대학 학생들의 국회 방면 대규모 행진 추진",
+    "김민석, 학생총회 상황을 무겁게 본다며 행진 대학생들과 대화 의사 표명",
+    "경찰은 23일 예정된 대규모 집회에 대비해 사전 대책회의 진행"
+   ],
+   "positions": "대학생들은 탄핵 규탄 행진을 추진하는 한편, 김민석은 상황을 무겁게 보고 대화하겠다는 입장임.",
+   "outlook": "23일 전국 31개 대학 학생들의 대규모 국회 행진 및 집회 진행 예정",
+   "why": "사법부 탄핵안에 대한 청년층 여론 반발이 집단행동으로 표출되며 정국 긴장 고조",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "매일일보"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzNTFzaWZoczA0UHRJcVB5NzgtWVViVlphN0Z1UklrUkxQS2hlWlFTNGVrTlplQVBjTUVMOGYxTzlOZ2NjVWJGcEQtcjZua0FVQkt4NGRQdW43UTAwMWxuNG5HSQ?oc=5"
+   ],
+   "cand_titles": [
+    "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
+    "대학가 曺 탄핵 규탄 ‘들불’…전국 31개大 국회 행진"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    28
+   ],
+   "headline": "대통령 지지율 20%대 기록…여권 우려",
+   "id": "politics-5",
+   "background": "국정 지지율이 주간 기준 처음으로 20%대로 하락하고 호남 지지율이 급락하자 정치권 원로들이 우려를 나타냈다.",
+   "points": [
+    "주간 국정 지지율 조사에서 첫 20%대 기록",
+    "호남 지역 지지율 급락 확인",
+    "인사 및 탄핵 논란, 대미 관계 부담 등이 지지율 하락 요인으로 거론",
+    "박지원, 지지도가 20%대로 내려앉은 것을 중대한 사태로 규정",
+    "한준호는 국회 행안위에 출석했으나 지지율 하락 질문에 미응답"
+   ],
+   "positions": "여권 원로들은 오기로 가면 안 되며 한준호 정리가 필요하다고 촉구함.",
+   "outlook": "추가 지지율 하락 방지를 위한 인사 쇄신 및 국정 기조 전환 여부 주목",
+   "why": "지지율 20%대 하락으로 국정 추진 동력 약화 및 여권 내부 쇄신 압박 심화",
+   "sources": [
+    "JTBC",
+    "경향신문",
+    "뉴시스",
+    "문화일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZw?oc=5"
+   ],
+   "cand_titles": [
+    "주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37
+   ],
+   "headline": "삼성전자·현대차 급등에 코스피 5,290선 마감",
+   "id": "economy-6",
+   "background": "미국 반도체 규제 우려 속 하락 출발한 코스피가 대형 제조업주 급등세에 힘입어 2.7% 상승 마감했다.",
+   "points": [
+    "코스피 지수 전일 대비 2.7% 오른 5,290에 거래 종료",
+    "현대차 주가 15% 급등, 삼성전자 4% 상승하며 지수 견인",
+    "코스닥 지수도 1.6% 상승하며 동반 강세 기록",
+    "외국인은 12거래일 연속 순매도 유지",
+    "인공지능(AI) 및 바이오 섹터 전반에 매수세 유입"
+   ],
+   "outlook": "외국인 매도세 지속 속 대형주 중심 상승 랠리 지속 여부 관건",
+   "why": "주요 대형주의 주가 급등이 지수 반등을 견인해 증시 투자 심리 개선에 기여",
+   "sources": [
+    "KB Think",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "네이버페이 머니스토리"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5"
+   ],
+   "cand_titles": [
+    "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    39
+   ],
+   "headline": "생산자물가 4개월 만에 하락…한은 '압력 여전'",
+   "id": "economy-7",
+   "background": "농축산물과 공산품 가격 하락으로 생산자물가가 넉 달 만에 내림세로 돌아섰으나 한국은행은 경계감을 유지했다.",
+   "points": [
+    "생산자물가지수 4개월 만에 전월 대비 하락 전환",
+    "농축산물 및 공산품 가격 안정이 전체 지수 하락 주도",
+    "한국은행은 누적된 물가 상승 압력이 여전히 존재한다고 진단",
+    "10월 생산자물가는 전년 동월 대비 7.2% 상승한 바 있음"
+   ],
+   "outlook": "원자재가 등 누적 압력이 지속되는 가운데 향후 소비자물가 반영 추이 점검",
+   "why": "기업 생산 비용이 다소 진정되었으나 기저 압력으로 최종 소비재 가격 안정은 제한적",
+   "sources": [
+    "MBC 뉴스",
+    "네이버 프리미엄콘텐츠",
+    "뉴스핌",
+    "매일경제 마켓"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aMVdDNGRsODljWGUxNjZ3WGRLVzdFd1FqcXU4Z0xXVVI1U1g0V1lGdHJza3Z2S19CWE5CZERCeXhUN1NWdUNzZ0Y5RC1XVG9Oakk1Mm01Q2dvUlBfNXNwdjVhZ2JWYlc0TncxNUExd0RTY084V2fSAXZBVV95cUxPSThlSFExWjlyR0UxUTRFRXdMRkNrYlRCWFpIc2tsMEVDOHRaSVgwQ1BnMHJPX0pGeU9YYkxIQTBzVDdJN2d2OGx6MDdmY0MxdzF0cUVuVmEyXzdPbjFPaWMzVTZvcEVDVERQeHVUYWZ2QUNBLTV3?oc=5"
+   ],
+   "cand_titles": [
+    "생산자물가 넉 달 만에 내림세‥한은 \"물가 상승 압력 여전\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    49,
+    50
+   ],
+   "headline": "이란 \"쿠웨이트 미군 기지 공습\"…중동 긴장",
+   "id": "world-8",
+   "background": "이란 혁명수비대가 미국의 영공 침범에 대응해 쿠웨이트 내 미군 패트리엇 기지를 타격했다고 주장했다.",
+   "points": [
+    "이란 혁명수비대, 쿠웨이트 미군 패트리엇 포대 미사일·드론 타격 발표",
+    "미국의 영공 침범 행위에 대한 군사적 보복 조치라고 주장",
+    "쿠웨이트 전역에 공습경보 발령 및 방공망 가동",
+    "이란군 대변인, 서아시아 외 지역의 미국 이익 공격 가능성 경고",
+    "호르무즈해협 선박 피격 급증으로 인도 환적 등 물류 불안 심화"
+   ],
+   "positions": "이란은 자위권 행사로 타격했다고 주장하며 미국의 해상봉쇄 돌파를 예고함.",
+   "outlook": "미국의 군사적 대응 여부 및 호르무즈 해협 물류 차질 지속 전망",
+   "why": "중동 주둔 미군 기지 피격으로 지역 안보 불안 고조 및 해상 수송로 위험 가중",
+   "sources": [
+    "MBC 뉴스",
+    "SBS Biz",
+    "SBS 뉴스",
+    "경향신문"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OYUVOYzJ1TnRsR2F2dTFMWm9PU25qS29xVjdQQS1NU2NERWRfbjJDOS1DckJEcEJfRTA2UzFVRGg3eE1CQ2RiVW1pTG9HaUNYczdhQnI2b2sxemt1Wl9HQzNONU1Pdk1wcUl4MmdZUm5MYzhzSmfSAXZBVV95cUxQR29nYW5IdHF5SzdSS3hjOWlyTzloRXFobDFPSjUwMjVLRmEtSlJQZk56MmJoU2tlT2VEakNuUVR5Z05udmNkNjMtby1ScW4xZWd6ZnBMemdrWjZrN0ZNeVRkSE9FUF8tU05HSTMxTUJCaGdYRjhn?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuRTFfc2pHT3NMMzR4Sk9ORVdiWUFnWUZJZUQzbXU4Wm1EVm0xYWh6eHhvRTdSUlZ5blZKclYyS2RoNFRabjQ3elU0aGxWNVRQdDRIOUM5bVh0cktVX0d5X29MeDlYTE0?oc=5"
+   ],
+   "cand_titles": [
+    "이란 \"미국의 영공 침범 대응해 쿠웨이트 미군 기지 공격\"",
+    "이란 혁명수비대 \"미국 해상봉쇄 곧 돌파…항모 배치는 낭비\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    61
+   ],
+   "headline": "KT, MLB 통산 57승 투수 로렌젠 영입",
+   "id": "sports-9",
+   "background": "프로야구 KT 위즈가 메이저리그 올스타 출신 우완 투수 마이클 로렌젠을 영입하며 외국인 투수진을 보강했다.",
+   "points": [
+    "KT 위즈, 투수 마이클 로렌젠과 총액 100만 달러에 계약 체결",
+    "로렌젠, 메이저리그 통산 57승 및 노히터 게임 달성 경력 보유",
+    "메이저리그 올스타 출신으로 우수한 구위와 제구력 평가",
+    "계약 조건에 시즌 중 메이저리그 이적 허용 조항 포함"
+   ],
+   "outlook": "차기 시즌 KT 위즈 선발진의 에이스 역할 수행 기대",
+   "why": "빅리그 베테랑 투수 합류로 KT의 선발 마운드 전력 강화 기대",
+   "sources": [
+    "Chosunbiz",
+    "KBS 뉴스",
+    "경기일보",
+    "데일리스포츠한국"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15c2JHU3Q4d1FZZm42T2NsRE1iUGpTU0F6UTJmWW9ycmE1VzY4OUNLczRwU1hGcmJjYk1WcjdHbzdiWGxySkxhZTZiTU1zQlpFdUtqVHhxWGF2RVE?oc=5"
+   ],
+   "cand_titles": [
+    "KT, MLB 올스타 출신 베테랑 로렌젠 100만 달러에 영입"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
