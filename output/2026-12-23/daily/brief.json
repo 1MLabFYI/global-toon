@@ -1,0 +1,211 @@
+{
+ "date": "2026년 12월 23일 (수)",
+ "one_line": "정부, 연말연시 가축전염병 방역 총력 속 농협은 준법감시위 출범",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    3
+   ],
+   "headline": "AI·구제역 전국 확산 우려 속 방역 총력전",
+   "id": "agri-0",
+   "background": "전남 강진에서 구제역이 추가 확진되고 고흥에서 고병원성 AI가 발생하는 등 가축 전염병이 동시 확산 중이다.",
+   "points": [
+    "전남 강진 소 농장에서 올해 27번째 구제역이 확인돼 위기경보 '심각' 상향",
+    "전남광주통합특별시 고흥 육용오리 농장에서 고병원성 조류인플루엔자 확진",
+    "경기도는 AI 확산으로 가축 135만 마리를 처분하고 연말연시 13개 시군 점검",
+    "충남도 당진 등 지자체들이 현장 점검을 강화하며 휴일 없는 차단 방역 진행"
+   ],
+   "outlook": "방역당국은 연말연시 방역 공백 차단과 추가 확산 방지에 집중할 방침임.",
+   "why": "축산 농가의 추가 살처분 피해와 방역 행정 부담이 크게 늘어남.",
+   "sources": [
+    "경기도뉴스포털",
+    "광역행정신문",
+    "농수축산신문",
+    "누리일보"
+   ],
+   "n_sources": 21,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCR01aTTZ3aGkzNnJuREdkNHBPVkVxUl96YVU5b1VBbVVCVW8wVkhWVVc5TTlTamROSG9LUDVsRFpTVXJZaVNkaHhVTXN4U0c4bDVvTDJqRzRvNlVmTVdNZ0x6ektRbExRSko2YXhn?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NVXI4RndHQ0V0UDBDX2JxRkdNQlFaVWJVOTNQM0VoejlpdVpZakpjcjZGYXh0SEdFNUF4eEJGb1lJUHA3dVVMcklHcUROcWtVaGtCVA?oc=5"
+   ],
+   "cand_titles": [
+    "고병원성 AI·구제역 차단 방역 강화…현장 점검 총력",
+    "전남 강진 소 농장서 올해 27번째 구제역 발생…전국 확산 차단 총력"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    14
+   ],
+   "headline": "농협, 안철상 위원장 준법감시위 공식 출범",
+   "id": "nh-1",
+   "background": "농협이 최고경영진의 법 위반을 감시하고 내부 통제를 강화하기 위해 외부 독립기구를 출범시켰다.",
+   "points": [
+    "농협 최고경영진을 감시할 범농협 준법감시위원회 공식 출범",
+    "초대 위원장으로 안철상 전 대법관 위촉",
+    "위원회는 최고경영진의 법 위반 관련 신고를 직접 접수·조사하는 구조",
+    "강호동 농협중앙회장은 위원회의 독립성과 전문성을 존중하겠다고 밝힘"
+   ],
+   "why": "독립 기구를 통해 농협 지배구조 감시와 준법 경영의 실효성을 높임.",
+   "sources": [
+    "BBS 불교방송",
+    "FETV",
+    "PRESS9",
+    "노컷뉴스"
+   ],
+   "n_sources": 28,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaHVZU2x0TDNhbkRUeEVaWnRaR01IV19WUmpwSWpGaW1GaUxHOHgyUkxScE5NQkNsUmJhTm0wS2o2WXVRVkg4QzR3bDFIWURlVTYwUXdJTW5YUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CM2VGVWo1cUJva1FiejAyems1eW1nSUE2LXptNGZnanRSeHNYQ251amUyVFo3WnBOSEM4SXNTb0RhLXZFZVNjelJEX2pRbVRTLVVWdThrS0pzUdIBVEFVX3lxTFBLcDJ1WkRZal90WGNBekRweUVRZXRSNE1aLUI1OUJ2TEQ5b0FmMGlUbU4wSk5iSGZ5VGZKUjVHVjdOWGdLdWlEckhTOURPQ1dxaHlJUw?oc=5"
+   ],
+   "cand_titles": [
+    "농협 최고경영진 감시할 외부 독립기구 출범…초대 위원장에 안철상 전 대법관",
+    "농협, 준법감시위 공식 출범…강호동 회장 \"독립성·전문성 존중\""
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    24,
+    28
+   ],
+   "headline": "대통령 지지율 하락 속 한준호 거취 논란",
+   "id": "politics-2",
+   "background": "대통령 지지율 하락세와 조희대 대법원장 탄핵 소추 이후 여야 대치가 이어지고 장관 거취 논란이 불거졌다.",
+   "points": [
+    "이 대통령 지지율 폭락 속에 여당 내부에서도 한준호 행안장관 사퇴론 대두",
+    "국민의힘 의원들은 국회 본회의에서 한준호 장관 사퇴 촉구 피켓 시위 진행",
+    "청와대는 민심을 무겁게 받아들이며 신년 기자회견을 열겠다고 예고",
+    "조희대 탄핵 관련 청와대는 헌재 독립 판단을 존중한다며 국정 전념 입장 표명",
+    "조희대 탄핵에 반발한 대학가에서 신촌 5천 명 집회 및 국회 행진 진행"
+   ],
+   "positions": "야당인 국민의힘은 한준호 사퇴를 촉구하며 탄핵 반발, 청와대는 성과로 우려 불식 입장",
+   "outlook": "청와대는 신년 기자회견을 열고 국정에 전념하며 민심 수습을 모색할 예정임.",
+   "why": "국정 운영 동력 약화 속에 여야 간 정국 주도권 갈등이 심화됨.",
+   "sources": [
+    "JTBC",
+    "MBC 뉴스",
+    "SBS 뉴스",
+    "경향신문"
+   ],
+   "n_sources": 12,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWUEtqQm5HVlA1aDVxcGM3U0hFd3BqSHBVOFFPT1BWa1hCTXloSEtqTG10TVI1ZDQ5TFVodGVXTmxEWVdPbFZpc0pvMG9rSzFtNXd2YXhB?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VTzY0bHNITmZRbUNjMWxZRTlndWF2QmFjeFZ6UGtLVkdEdXZtUWY5R3I2aHR1bUpfcnZJTDdKQTQwUTZTUWxHOGtmaWR3OEFpUm5iV1NZNENiTEExVnFNT29sTHZQOVdDZDNFREFwUG4tRXhwUWF4NkRB0gF6QVVfeXFMT2M3TFRMS0JOaUJ0VzNWODNCXzRDX0pTTkNrUzVDYlBWNWh2RUVpclRieUtxNzg5SThERjJpWmw4SHJFVlV5MWtRdXkwejhLMFVYVVc0enhDME40a3lySUJWME9WcVRLVm1idzNZdFZXTHh0WGx4WkpoWnc?oc=5"
+   ],
+   "cand_titles": [
+    "박지원 “이 대통령 지지율 10%대 땐 해법 없어…민심 이기려 해선 안돼”",
+    "한준호, 국회 본회의 첫 인사‥국힘 \"거짓말\" 외치며 야유"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    39,
+    41
+   ],
+   "headline": "미 반도체 통제법 통과에 기술주 급락",
+   "id": "economy-3",
+   "background": "미국 의회에서 대중 반도체 수출통제 법안이 통과되면서 글로벌 증시의 기술주가 크게 흔들렸다.",
+   "points": [
+    "미 의회의 대중 반도체 통제법 통과로 필라델피아 반도체지수 4.6% 급락",
+    "엔비디아 신용 강등 악재가 겹치며 반도체지수가 장중 6%대까지 하락",
+    "중국은 법안 통과에 '반드시 반격하겠다'며 강력한 보복 조치를 예고",
+    "유럽과 일본 업계가 반발하는 가운데 일본 장비업계 실적 악화 우려 확산",
+    "트럼프는 산업 타격을 우려하며 의회 통과 법안에 제동을 시사"
+   ],
+   "positions": "중국·동맹국 장비업계는 반발하는 반면, 미국 의회는 통제 입법을 강행함",
+   "outlook": "트럼프의 법안 서명 여부와 중국의 구체적 보복 조치 시행에 시장 촉각.",
+   "why": "글로벌 반도체 기업들의 매출 불확실성과 공급망 타격 우려가 커짐.",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "뉴스핌",
+    "매일경제"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tdi1NOHo1b1VpUndsc0luTlR4cnI3dnhzMDBEamRVUURTWUEzRFdwbVlHTDRFbk9TbGV3NlFMM2Y2aWxLRERJc1ktT1pOemhPVi1TLU5iRVkyMHJBMXREV0h2eEd0a0dwb0NVdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QaEFHMThZeGpBTGYwN1k2a1BfcHNtT2RPS0I2U2o4YVhiUWpVS1J4MEVVT2hXbHhyLWQzX1hmdGRCU2t2cUNOdUdXN3d0bVdlS212WWNseU1GRkxo?oc=5"
+   ],
+   "cand_titles": [
+    "트럼프 서명만 남은 ‘반도체 통제법’…미중 무역휴전 흔들리나",
+    "美 반도체 수출통제법 통과에 기술주 휘청…반도체지수 4.6%↓"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48,
+    59
+   ],
+   "headline": "미·이스라엘 정상회담과 이란 보복 경고",
+   "id": "world-4",
+   "background": "미국과 이스라엘 정상 회동으로 중동 정세가 요동치는 가운데 이라크 내 표적 공습으로 긴장이 고조됐다.",
+   "points": [
+    "트럼프와 이스라엘 아이젠코트 새 총리가 22일 플로리다에서 정상회담 진행",
+    "양측 정상은 하마스 무장 해제 및 가자지구 철수 방안 등을 핵심 의제로 논의",
+    "이스라엘 국방부는 하마스가 90일 내 무장해제하지 않으면 강제 해체 경고",
+    "이라크서 차량 피격으로 혁명수비대원 및 화학무기 개발 주도 과학자 등 4명 사망",
+    "이란 안보 수장이 군 피살에 대해 대미 보복을 경고"
+   ],
+   "outlook": "하마스의 90일 무장해제 시한 및 이란의 보복 예고로 중동 긴장 지속 전망.",
+   "why": "가자지구 전후 처리 문제와 이란-미국 간 군사적 충돌 위험이 확대됨.",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "SBS 뉴스",
+    "VOA 한국어 홈페이지"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEJiZUxTVU0tSXhIMlZ1VmtCbVVFTTFkMHJFSlViQTZFYWNBc1E0NjRnNU5oNUpFRTg1NzVXcEdrbDVCVS03MFhaelBhOFhfRXVNNHFwMTZWNXQxV2lobW5jMVAxRnRQdGh1dGhsNTBZRUVKYWpVQXRkbkNQNGM3TUpn?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE12SVRBd2xwRy1CNExUMGxaYUgtOUNqT3hXQXhXTXNKVm1Zd3pyZG52eEZEcUEtZXNVXzRET2ozUTBXdGJFVXFJNzFkU0FNMHlHRmNfdllLWXV0dWtEbEg5TEtSTkp3NG9OeGQtMF9GcDA?oc=5"
+   ],
+   "cand_titles": [
+    "트럼프, 이스라엘 새 총리 손 꼭 잡고…“좋은 사람, 강인한 인물”",
+    "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    60,
+    64
+   ],
+   "headline": "체육회 공동 TF 가동 및 도로공사 선두",
+   "id": "sports-5",
+   "background": "축구협회 선거 관련 국제기구 공조가 시작된 가운데 V리그에서는 도로공사가 선두를 달렸다.",
+   "points": [
+    "FIFA·AFC·대한체육회가 KFA 회장 선거 해법 마련을 위한 공동 TF 첫 회의 개최",
+    "유승민 대한체육회장이 공동 TF의 주요 소통 창구를 담당",
+    "북중미 월드컵 조별리그 탈락이 '2026 한국 스포츠 10대 뉴스' 1위로 선정",
+    "김영래 감독의 한국도로공사가 GS칼텍스를 3-0으로 꺾고 6연패 탈출 및 선두 질주",
+    "도로공사 강소휘는 12득점을 기록하고 현행 FA 규정 개편에 대해 소신 발언"
+   ],
+   "outlook": "FIFA·AFC·대한체육회 TF 논의를 거쳐 KFA 선거 해법이 마련될 예정임.",
+   "why": "축구계 행정 갈등 수습과 프로배구 순위 경쟁 판도에 영향을 줌.",
+   "sources": [
+    "KBS 뉴스",
+    "국제신문",
+    "동아일보",
+    "머니투데이"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ1B2aHltUV96dzZidE9jZ1JFdjdja1BMdmFzRkF1VVNrd0VMREhPTW5Pai02RXJhaUt0SXBjQTRPcF9PblVxelhjeFQxNGNEVXMyTllPVG9VR0dEVUw0XzBPeHNWc3N5cXVlUlVWaXFIQ3pYQTFxZEpCdThHem92MzhiUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MWGMybVROMHUtN0N5dDZjNXplcDNqWUtIRl90OUpFU0tTcXBVWk1uRmxiN092WTBBRUZac0F1MDhyY09mOU40blU0NVVSLUJIb293bnl4V0h3RknSAWBBVV95cUxNT25CSWlzV2lFNGZ3ZTBwZHJoVjBiZzRJQWFLREUwamhVdDdETmZGWFpaVlpMRF9YNGdZdmxFMW1PZEVZS3NZXzNfVkFJQ0FwVTZiZTAxaXN3aUluMzNnUUE?oc=5"
+   ],
+   "cand_titles": [
+    "[단독]KFA 회장 선거 해법 찾을 FIFA·AFC·대한체육회 공동 TF, 첫 회의 '스타트'...유승민 회장, 소통 창구 맡는다",
+    "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
