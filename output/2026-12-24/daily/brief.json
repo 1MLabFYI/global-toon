@@ -1,0 +1,331 @@
+{
+ "date": "2026년 12월 24일 (목)",
+ "one_line": "공공기관 지방 이전 반발과 가축 방역 비상 속 미 물가 불안 지속",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1,
+    2,
+    11
+   ],
+   "headline": "강진 구제역 발생에 전국 연휴 방역 총력 대응",
+   "id": "agri-0",
+   "background": "전남 강진 한우농장에서 구제역이 발생해 위기경보가 상향되고 연말연시 전국 방역망이 긴급 가동됨.",
+   "points": [
+    "전남 강진군 한우농장에서 구제역이 발생해 가축전염병 위기경보 상향됨",
+    "전남광주통합특별시는 강진을 포함한 인근 4개 군에 긴급 방역 조치를 실시함",
+    "경기도는 AI·구제역 동시 확산 차단을 위해 13개 시군 방역체계를 점검하고 가금류를 살처분함",
+    "충북 청주시는 추가 확산 차단을 위해 구제역 보호지역 방역 수위를 높임"
+   ],
+   "outlook": "연말연시 이동 증가에 대비해 지자체별 집중 소독과 추가 확산 차단 조치가 지속될 예정임.",
+   "why": "축산 농가의 추가 피해를 막고 이동량이 많은 연휴 기간 전국적 전파를 차단하기 위함임.",
+   "sources": [
+    "KBC광주방송",
+    "LG헬로비전",
+    "OBS경인TV",
+    "광주드림"
+   ],
+   "n_sources": 21,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SNEg3VGRxb0FMWXMzdlFWUDRWbDdsV1hSSzVYd1Rsd1VxRllFLUhSVHZZd2Q5NDBQdVh6QWhGSDZDQ25ueXhKM2M3UTY2ajNvaGxsNWNYTk5RM194?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE11ZnVzdWNvWEtqR1hpQmlpSUJtMm1zbWQxOEpfTU4tQktOOVdNY0I1YnFkcFFtUVlhdktvN3VOMmxqWW8tcEdJYzdzUVY0TXR3N3JIZ0tiQjJtLUl6eUJOalZiQkw1ZUlMTy1tVDBsS01rVDh40gF3QVVfeXFMTk4tOWZSMk1aRnlxN1VoSmRQX3FTSjY5a3JVaDNFZWxnZ3ZlQkt5c3dWNllYdWRxRVhwWHdDdmJKRTJYb2NTNF9LQ2VvTnJWdHNIMUw0UFU2V3FUUkJ6TTJlQl9pVjlrUERJc3B4eDVwNFdxM3ExT0k?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yb2xlVV9vMFV0ZVNfQzUxZnM2bWhyakV3SkdoRmtvMnNKa25sR0xpOVlSQ3ZFMjBJLWxBcHFka1U2QTBnOC1faHl5WVNjc1lkSEFzX0RydmFJdmJuekdyTWRB?oc=5"
+   ],
+   "cand_titles": [
+    "경기도, AI·구제역 확산 차단 총력…\"연휴 방역 공백 막는다\"",
+    "[광주시 민형배 시장] 강진 한우농장 구제역 발생 비상 방역",
+    "청주시, 구제역 추가 확산 차단에 총력… 보호지역 방역 수위 높여"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    5
+   ],
+   "headline": "농식품부, 2031년까지 지능형 농기계 6천대 보급",
+   "id": "agri-1",
+   "background": "농촌 고령화와 일손 부족에 대응하고 농업 혁신을 가속하기 위해 정부가 중장기 기계화 계획을 수립함.",
+   "points": [
+    "농림축산식품부, '제10차 농업기계화 기본계획' 수립 발표",
+    "2031년까지 인공지능(AI) 기반 지능형 농기계 6000대 보급 추진",
+    "노동력 투입이 많은 밭농업 분야 기계화 확대 집중 추진",
+    "농작업 안전 강화 및 첨단 기술 접목으로 농업 생산성 혁신 유도"
+   ],
+   "outlook": "기본계획에 맞춰 연차별 세부 보급 일정과 연구개발(R&D) 지원이 단계적으로 추진될 예정임.",
+   "why": "농촌 인력난을 해소하고 지능형 기계화를 통해 농가의 작업 안전과 생산성을 끌어올리기 위함임.",
+   "sources": [
+    "BBS불교방송",
+    "CWN",
+    "더경남뉴스",
+    "매일경제 마켓"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FenhpbHRINmNQT3VyUF9DejcxVDk2Z3VZNGk1QVQ2ZkN4TlVNejRhWDJGQ2p4aFViYTdVc2wtNnJNYlNJMS1tR3ZuNA?oc=5"
+   ],
+   "cand_titles": [
+    "농식품부, 2031년까지 지능형 농기계 6천대 보급"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    13,
+    14,
+    22
+   ],
+   "headline": "정부, 농협중앙회 전북 이전 결정에 노조 총력투쟁",
+   "id": "nh-2",
+   "background": "정부가 2차 공공기관 이전 계획을 통해 농협중앙회의 전북 이전을 발표하자 노조가 강하게 반발함.",
+   "points": [
+    "정부, 공공기관 174곳 이전 계획서 농협중앙회·한국투자공사 등 15곳 전북 이전 결정",
+    "농협 노조는 사전 협의 없는 일방 통보라며 본사 이전 철회를 위한 총력투쟁 선언",
+    "농협·수협·새마을금고 등은 민간 협동조합 성격임에도 이전 대상에 포함됐다며 일제히 반발",
+    "농협 정관상 주사무소 이전을 위해 대의원 300명 중 3분의 2 이상 찬성이 필요한 과제 상존",
+    "전북도는 금융·농생명 거점 육성을 환영했으나 전북 조국혁신당은 반쪽 이전 반대와 완전 이전 요구를 제기함"
+   ],
+   "positions": "정부·전북은 지역 균형발전과 농생명 거점 육성을 강조하나, 노조는 일방적 정책이라며 철회를 요구함.",
+   "outlook": "노조의 투쟁과 함께 정관 변경을 위한 대의원총회 의결 절차가 주요 분수령이 될 전망임.",
+   "why": "본사 근무 임직원의 근로 여건 변화는 물론 향후 농협 사업 구조와 지역 금융권에 큰 파장을 줌.",
+   "sources": [
+    "Chosunbiz",
+    "국제뉴스",
+    "노컷뉴스",
+    "농민신문"
+   ],
+   "n_sources": 36,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KbFJnUXNlaUtTdWo3SXFzS1BsMEF0aUY5b0V4V0ZsbFZCNXZQTVJQaFNXWU5lU2xBeUJCTEhxZlRWaFA5UG5qOW9GSzFLYk1tckR0OGZMcDZRQUdJMi16akxib1BUeWpfbzNkWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoUExlX01uQ2dhS3RnM1VLdTJTa1BqM1VvMUg3VW84NVZPeTNnRjlVc0tRRWN2YzNfOGp6X080Q1VJOEgzNkx3cUZRX1JJMkxXRHRscTA3QWlFZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1URTVnQk9uX09waU9JdF9QZ042WFBOa1FHVmkwekU2akJzSEtiNmFqWHJUNWkxRDhQYTJ3SHFlM2pSZ0VLRVcyWTNySlB5eU1VRlZDMzRnRDRxUQ?oc=5"
+   ],
+   "cand_titles": [
+    "[공공기관 이전] 농협중앙회·한국투자공사 등 15곳 전북행…금융·농생명 산업 판 바꾼다",
+    "전북 가는 농협중앙회…‘공공기관 지방 이전’ 후폭풍 불가피",
+    "농협 노조 \"협의 없이 통보\"…농협중앙회 전북 이전 총력투쟁"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    19,
+    20
+   ],
+   "headline": "농협, 우박 피해 제주 감귤 농가에 구매·성금 지원",
+   "id": "nh-3",
+   "background": "제주 지역에 쏟아진 우박으로 큰 피해를 본 감귤 재배 농가를 돕기 위해 지역 농협들이 지원에 나섬.",
+   "points": [
+    "강원농협, 우박 피해를 본 제주 감귤 농가를 돕기 위해 20.9톤 규모 공동구매 추진",
+    "경기농협, 재해 피해를 입은 제주 관내 농축협에 재해성금 2000만 원 전달",
+    "지역 간 상생 협력을 바탕으로 피해 감귤 판로 지원 및 복구 지원 진행"
+   ],
+   "outlook": "타 시도 농협 조직과의 연계를 통해 우박 피해 감귤 판로 확대 지원이 추가로 이어질 예정임.",
+   "why": "자연재해로 시름하는 제주 농가의 경제적 손실을 줄이고 영농 재개를 돕는 실질적 지원임.",
+   "sources": [
+    "강원일보",
+    "경기일보",
+    "농민신문",
+    "뉴스1"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmVWZUeTZqUTlsa1Vvb0tvR25QbVNiblFRWC05bGZ4SVZwc05KUTdCLXhKbk5jRGVHdEE3TjNxbklQZllBY2duQWgtb2FTQmVVQVRCX19BRkotN0lBQ2pFV2tNX0lOZllwaHR6UEhNRmFRVVZuUVl3STRWM28?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yUDhpbXhvUUQ0Rk9MWXZXZDF6QlVLRFBOZ2JXbkt0T3RfU2dHRTNld3lZWW93THhYMFNjNndzUlBBZjdIZFhVTA?oc=5"
+   ],
+   "cand_titles": [
+    "강원농협, 우박 피해 제주 감귤농가 돕기 나섰다",
+    "경기농협, 제주 우박 피해 농축협에 재해성금 2천만 원 전달"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    24
+   ],
+   "headline": "정의당, 조희대 탄핵 철회 요구…진보 진영 첫 목소리",
+   "id": "politics-4",
+   "background": "대법원장 탄핵 소추를 둘러싼 정국 갈등이 심화하는 가운데 진보 정당에서도 철회 요구가 제기됨.",
+   "points": [
+    "정의당, 여당을 향해 조희대 대법원장 탄핵 철회를 공식 요구(진보 정당 중 첫 사례)",
+    "국민의힘은 충남 공주서 현장 최고위원회의를 열고 4박 5일 일정 도보투쟁 진행",
+    "오세훈 서울시장, 대법원장 탄핵 규탄 대학생들을 '헌정 수호 세대'로 지칭하며 격려",
+    "대학가에서 대법원장 탄핵 규탄 집회가 열리며 청년층을 중심으로 반대 여론 확산"
+   ],
+   "positions": "국민의힘과 대학가는 탄핵 규탄 및 도보투쟁에 나섰고, 정의당도 여당에 탄핵 철회를 요구함.",
+   "outlook": "국민의힘의 도보투쟁과 진보 진영의 철회 요구 속에 여당 지도부의 대응 방향이 주목됨.",
+   "why": "사법부 수장 탄핵 정국에서 정치권과 청년층의 찬반 여론 지형이 급격히 재편되고 있음.",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "SBS 뉴스"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWduZzYxMlRaVkZCMmhidWNQekQwbTZHWl9aNFpvYUl1cTFsR3lrZHJVbGtKWW9mbzBHc0tfVzdadlQ5bDlvRmlNNjRFSVV1QVZRenFVMjBhMWVuM2UxclB1QlRVWG5TcGRhSHR5SERaam90YjYwR2ZDMmRQaERURWxxV3JPZw?oc=5"
+   ],
+   "cand_titles": [
+    "정의당 \"曺 탄핵 철회해야\"... 진보정당 중 與에 첫 요구"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37,
+    39
+   ],
+   "headline": "美 11월 PCE 물가 3.8% 상승…금리 인상 우려 확산",
+   "id": "economy-5",
+   "background": "미국의 11월 물가 지표가 예상보다 높게 나오면서 연방준비제도의 내년 금리 인상 가능성이 커짐.",
+   "points": [
+    "미국 11월 개인소비지출(PCE) 물가지수가 전년 동월 대비 3.8% 상승함",
+    "근원 PCE 물가는 3.4% 상승해 3년 만에 최고 수준을 기록하고 슈퍼코어 오름폭도 확대됨",
+    "시장에서는 연준이 내년 1월 금리를 올릴 확률을 85%로 반영하며 추가 인상 시사 분석 나옴",
+    "미국 국채 금리와 달러화 가치가 동반 상승했고 비트코인은 2.8% 하락세를 보임"
+   ],
+   "outlook": "연준이 내년 상반기 두 차례 금리 인상을 단행할 가능성이 제기되며 증시 변동성이 커질 전망임.",
+   "why": "미국의 통화 긴축 기조가 장기화할 경우 글로벌 자산시장 위축과 차입 비용 증가로 이어질 수 있음.",
+   "sources": [
+    "Chosunbiz",
+    "KB Think",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "n_sources": 12,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WZ3A2SkFpaEpNaF9NUC1DQmNwVTBaWVRkV2hFWnZLc2pHRkZ1N1BDYmoyTk1DelgxYXZYX0tMNk5wRC05SFhOWG1WVEhmNTlCT0hoSWdENDBtQVktY3gxd1JuOWxwNnNfbFJFekMyUUg?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE15aUFVMUZLOEdiM2E4d3pMWTVoS0VfbndGLUpETDNhZmtoM0NhY2xTbUU4NGZRWVBzd21oamNJMFJldFUwVzd2MVdSVUkyUnBXeTZTVTBrTEp6eUJodmJ2OTFoOWxWU0d4RDhSRUJn?oc=5"
+   ],
+   "cand_titles": [
+    "美 11월 근원 PCE, 전년비 3.4%↑…'슈퍼코어' 오름폭 확대(종합)",
+    "미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시사"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    36
+   ],
+   "headline": "주산연 \"내년 전국 집값 0.6% 하락…서울은 상승\"",
+   "id": "economy-6",
+   "background": "주택산업연구원이 내년 주택시장 전망을 발표하며 전국과 수도권·서울 간 양극화를 예고함.",
+   "points": [
+    "주택산업연구원, 내년 전국 주택 매매가격 0.6% 하락 전환 전망",
+    "서울 집값은 연간 0.5% 소폭 상승 전망(상반기 0.5% 하락 후 하반기 반등하는 '상저하고')",
+    "내년 주택 전셋값은 전국적인 전세난 영향 등으로 연간 3.7% 상승할 것으로 분석",
+    "금리와 세제 규제 여파가 이어지는 가운데 연말 소비심리지수는 석 달 연속 하락세를 기록"
+   ],
+   "outlook": "상반기 관망세 이후 전셋값 상승이 매매가를 밀어 올리며 하반기 회복세가 나타날 것으로 전망됨.",
+   "why": "전세 공급 부족에 따른 주거비 상승 압력과 지역 간 집값 양극화가 한층 심화할 것으로 보임.",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "뉴데일리 경제",
+    "매일경제"
+   ],
+   "n_sources": 14,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YcW8yRC1jbDJZekx2VjhVSHp6VExSTVZsajZzVUxGTDhxdXhjQjdvcXpXSVRIZU1QRW9hQ2NaNnBLSzhKc3UzWWgwOHJ5aVdvOHlmTy1obHI?oc=5"
+   ],
+   "cand_titles": [
+    "주산연 “내년 전국 집값 0.6% 하락”…서울은 0.5% 상승 전망"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    54
+   ],
+   "headline": "러시아·우크라이나, 48시간 성탄 휴전 전격 돌입",
+   "id": "world-7",
+   "background": "러시아와 우크라이나가 성탄절을 맞아 일시 휴전에 합의했으나 직전까지 격렬한 교전이 이어짐.",
+   "points": [
+    "우크라이나와 러시아 양국, 성탄절을 맞아 48시간 일시 휴전에 돌입했으며 새해 휴전도 예고",
+    "휴전 돌입 직전까지 탄도미사일 난타전 등 극한 공세가 이어져 우크라이나에서 17명 사망",
+    "젤렌스키 대통령은 성탄 직전 트럼프에게 개입을 요청했으나 실질적 효과가 없었다고 밝힘",
+    "러시아와 국경을 접한 핀란드는 영공을 침범한 드론 비행체를 격추했다고 발표함"
+   ],
+   "outlook": "새해 추가 휴전 합의 여부와 함께 휴전 종료 직후 전선의 교전 재개 수위가 주목됨.",
+   "why": "단기 인도적 휴전에도 불구하고 구조적 종전 합의가 없어 양국 주민의 전비 피해는 지속되는 상황임.",
+   "sources": [
+    "KBS 뉴스",
+    "SBS 뉴스",
+    "경향신문",
+    "동아일보"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93QXdxeGtFcWoxWmJEQkM0WDRfVzFjc0VQZGVNaGxUODM2UEJqQWhSM3ZXNkJyZmg4a1p6RFBqVTBubTlGdm5fS1U5N1l6VS1EX3NQYU9BRElvSWvSAWBBVV95cUxOdThSSVM5UWozekFKNUFPRjBNU2FpTHlnWHBxVjJrMTJuNHB4QkFQcmt5NGtTVG5IZDRnX3FtdXkzVHBVZnk2T0lXUUdqYXdYOTlrMmcwRDdCZzd2dHc3TXE?oc=5"
+   ],
+   "cand_titles": [
+    "우크라·러시아, 48시간 성탄 휴전 돌입…새해에도 휴전"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    53
+   ],
+   "headline": "유엔 81년 역사상 첫 여성 수장 취임…임기 두 달 임시",
+   "id": "world-8",
+   "background": "유엔 총장 공백 사태를 맞아 81년 역사상 처음으로 여성 수장이 임명되었으나 두 달 임시직에 그침.",
+   "points": [
+    "유엔, 65년 만의 수장 공백 사태 해소를 위해 캐서린 폴라드 사무차장을 임시 총장으로 임명",
+    "유엔 창설 81년 역사상 최초의 여성 수장 취임이나 공식 임기는 2개월로 제한됨",
+    "폴라드 임시 수장은 취임 직후 조직 운영을 중단 없이 안정적으로 이어가겠다고 밝힘",
+    "임시 총장 체제 장기화 우려 속에 글로벌 분쟁 조정 등 유엔의 리더십 위기 심화 지적"
+   ],
+   "outlook": "두 달의 임기 동안 차기 공식 사무총장 선출을 위한 안전보장이사회 협의가 진행될 예정임.",
+   "why": "국제 분쟁이 산적한 가운데 임시 수장 체제로 운영되며 유엔의 대외 영도력 약화가 불가피함.",
+   "sources": [
+    "뉴스1",
+    "마켓인",
+    "서울경제",
+    "세계일보"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CUmFDVG53bzhiOTJMMzJjM2o2R3g4YzV4TE9IZXQ4QUphU0g0cXFtM2ZjRUpHT2RWMU15X285OTl1Rkt6WmtXVlVuWDNoY0gtZWpZ?oc=5"
+   ],
+   "cand_titles": [
+    "유엔 81년 역사상 첫 여성 수장 취임했지만…임기 두 달 임시직"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    62
+   ],
+   "headline": "NC 김주원, 10년 310억 원…프로야구 역대 최고액 계약",
+   "id": "sports-9",
+   "background": "NC 다이노스가 핵심 내야수 김주원과 초대형 장기 계약을 맺으며 KBO 최고 몸값 기록을 갈아치움.",
+   "points": [
+    "NC 다이노스, 주전 유격수 김주원과 10년 총액 310억 원 비FA 다년계약 체결",
+    "노시환의 307억 원, 구자욱의 308억 원을 넘어서며 프로야구 역대 최고액 계약 경신",
+    "통산 타율 0.260대 타자에게 거액을 투자한 것을 두고 몸값 인플레이션 논란과 신트렌드 평가 공존",
+    "원태인(195억 원) 등 대형 계약이 잇따르며 이번 프로야구 FA 시장 규모는 사상 첫 1000억 원 돌파 눈앞"
+   ],
+   "positions": "구단과 선수는 장기 안정성을 택했다는 입장이나, 시장 일각에선 성적 대비 과도한 인플레이션이라 평가함.",
+   "outlook": "장기 비FA 계약이 안착할지 여부와 함께 향후 주전급 선수들의 몸값 협상 기준선이 상승할 전망임.",
+   "why": "구단 프랜차이즈 스타 선점 경쟁이 격화되며 프로야구 선수 계약 구조가 초장기·초고액화되고 있음.",
+   "sources": [
+    "Chosunbiz",
+    "KBS 뉴스",
+    "경향신문",
+    "동아일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KMUxoaHdkeDBVNEJoaDNjVEZrQTZ3NHE5aHVDaXAzSXlLTTNVU3pnR1luYmNKcERQc3U2T3EyQTQxdUVINW1zRnluU3d0MnFPUGJ1R3c3bFU4QkdnNWF0Tnh1SEZETTRyVGVuSlFxVk5vWEhf0gFmQVVfeXFMTUhkYzlHczhCeEJwekQtN3NRNVVzR0VxcWF3RlFmdHVINjZwekpvTko2cExkNXNXMk1OMGNveHFZU1lxMzhDMjJjSDJ1LWNaM2ppMkV0RlI1ekM5aWxaT3poYXo0d2d3?oc=5"
+   ],
+   "cand_titles": [
+    "이번엔 310억… NC 김주원, 프로야구 역대 최고액 계약"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
