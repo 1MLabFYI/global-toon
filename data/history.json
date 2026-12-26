@@ -1326,5 +1326,47 @@
   "status": "published",
   "media_id": "18151183213581515",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "daily",
+  "title": "청주·충주 구제역 발생 및 농협중앙회 도농상생기금 지원",
+  "link": "brief-2026-12-26-daily",
+  "headlines": [
+   "[농업] 청주·충주 돼지·염소농장 구제역 5곳 추가 발생",
+   "[농업] 나주시, 잦은 강우 피해 농가 551곳 복구 지원",
+   "[농협] 농협중앙회, 농촌 농축협에 도농상생기금 지원",
+   "[농협] 파주 통합RPC 벼 수매가 갈등 성탄절 극적 타결",
+   "[정치] 고려대·연세대 졸업생, 조희대 대법원장 탄핵 규탄",
+   "[정치] 진도 해상 화물선 충돌로 기름 유출…방제 3단계",
+   "[경제] 미국 증시 산타랠리 첫날 상승…반도체주는 약세",
+   "[경제] 기업 사이버보험 가입 급증…11개월 만에 작년 추월",
+   "[국제사회] 미국 성탄 연휴 강타한 겨울 폭풍…항공 결항·정전",
+   "[스포츠] 대한항공, OK저축은행 꺾고 5연승 달리며 선두 탈환"
+  ],
+  "cand_titles_dedupe": [
+   "고려대 이어 연세대 졸업생도 ‘조희대 탄핵 규탄’ 성명…879명 서명",
+   "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령",
+   "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다",
+   "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+   "美 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해",
+   "자리 바꾼 케트진스키, 돌아온 정지석…대한항공 5연승 비결"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNjhtR254NlRlOFZhSTY0bi1tcElfYlBPMnhDTHBiM2xGU1RPY3BLSFJyd1JxdVk1ZUtiWWU3cXRBdHkzeXNGUWM3ZjNwZ09UTFpaS1NaR0VwWEpBT1NZLVNn?oc=5",
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTVN5RnhxSUNMMlpzR1B5TkJaaVA0WU5pTzVXMEk5MnhpQW1SY0I5dXBqRVNpanNjNV9tOHF5WDh4UzBwMVVOTDNrUWppQlk4aEFQVzl3?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUnpBbkFlT0t0alFnd1BIc3ZuTEJxUEFmTjF6RG9OR0ZYbGdORFJhS3k5R2xqR1FDYlJNOUZpTUhsRUNGWEw4ZDh2U1dOVTREejF5bGRZRzAwS283VFNRcXZmVWh1T0NhUkFn?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jTWhZS0J6b1lqWkMzbDJGZi1TbzJPZnNLUWR3Q1MzeWh6MnJNcmNTX2hTQXgwdnRzOGR3WWp6SWF6TG9TZGk0VjhVTWtuUjNmMm9Xdkh2TTkwLVR4OVY0OHVnS2c?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYXVEOHdMYlJfSmRKNmJvVDNxZUZ6UVh3cmZqbnQwTFQxZkxXSmZDYlJFMEtUN2xENTdibGktMzJaQXpyRHBfeXozNmJUVEZPajF4cHRuTXp1OUXSAWBBVV95cUxQV2o2c0JZS1kxbXdadXhuYlVzQjZxXzN6WUw0THFDSWotb3BfZUNlRnNqTWVmci02cUFvaFdrRTNZY003VWoxUjQ2RWtjV29Fd1I1VXIydVppRjFwLWdhU1c?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZlpxYWg2Snd3WHBmSnN0SGdkcG1kdEZUaUZhT0sxMXJFN211c250cDVhcmM5RDYwbGlXRGxQcEt1c1VZQ0lzSy14MU9WOGt5MXpOUjhEdUtBekZOQkxaS0FESldvcFJKR0E?oc=5"
+  ],
+  "dir": "output/2026-12-26/daily",
+  "status": "published",
+  "media_id": "18195808213441583",
+  "published_as": "carousel"
  }
 ]

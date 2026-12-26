@@ -1,0 +1,299 @@
+{
+ "date": "2026년 12월 26일 (토)",
+ "one_line": "청주·충주 구제역 발생 및 농협중앙회 도농상생기금 지원",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0
+   ],
+   "headline": "청주·충주 돼지·염소농장 구제역 5곳 추가 발생",
+   "id": "agri-0",
+   "background": "충북 청주와 충주 지역 방역대 내 농장에서 구제역 감염이 잇따라 확인되며 확산세가 이어짐.",
+   "points": [
+    "충북 청주와 충주 소재 농장 5곳서 구제역 추가 확진됨",
+    "돼지 및 염소 농장 대상 검사에서 양성축 151마리 확인",
+    "방역 당국, 구제역 확인된 151마리에 대해 매몰 처분 조치",
+    "이번 추가 확진으로 올해 구제역 발생 건수는 총 32건 기록"
+   ],
+   "why": "가축 살처분으로 축산 농가의 피해와 방역 부담 가중",
+   "sources": [
+    "KBS 뉴스",
+    "공감신문",
+    "글로벌이코노믹",
+    "노컷뉴스"
+   ],
+   "n_sources": 18,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNjhtR254NlRlOFZhSTY0bi1tcElfYlBPMnhDTHBiM2xGU1RPY3BLSFJyd1JxdVk1ZUtiWWU3cXRBdHkzeXNGUWM3ZjNwZ09UTFpaS1NaR0VwWEpBT1NZLVNn?oc=5"
+   ],
+   "cand_titles": [
+    "청주·충주 돼지·염소농장 5곳서 구제역 추가 발생…151마리 매몰 처분"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    4
+   ],
+   "headline": "나주시, 잦은 강우 피해 농가 551곳 복구 지원",
+   "id": "agri-1",
+   "background": "잦은 강우와 호우 등 이상기후로 인해 두류와 시금치를 재배하는 농가들에 피해가 발생함.",
+   "points": [
+    "전남 나주시, 잦은 강우 피해 입은 농가 대상 지원 착수",
+    "나주 지역 두류 및 시금치 재배 551개 농가 피해 집계",
+    "이상기후 피해 입은 경남 시금치·사과 농가도 재난지원금 수령",
+    "12월 호우와 우박 피해 복구 지원에 총 133억원 투입"
+   ],
+   "why": "기상 이변으로 작물 피해를 본 농가의 영농 재개 지원",
+   "sources": [
+    "뉴스21 통신",
+    "부산일보",
+    "식약일보"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTVN5RnhxSUNMMlpzR1B5TkJaaVA0WU5pTzVXMEk5MnhpQW1SY0I5dXBqRVNpanNjNV9tOHF5WDh4UzBwMVVOTDNrUWppQlk4aEFQVzl3?oc=5"
+   ],
+   "cand_titles": [
+    "나주시, 잦은 강우 피해농가 지원 나선다…두류·시금치 551농가 피해"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    10
+   ],
+   "headline": "농협중앙회, 농촌 농축협에 도농상생기금 지원",
+   "id": "nh-2",
+   "background": "농협중앙회가 농촌지역 농축협의 경영 지원과 겨울철 자연재해 피해 복구를 위한 자금 지원에 나섬.",
+   "points": [
+    "농협중앙회, 농촌지역 농축협에 도농상생기금 5099억원 지원",
+    "겨울철 농업재해 복구 지원 위해 6435억원 추가 지원 투입",
+    "재해 피해 농축협 대상 무이자 자금 공급 등 복구 지원 전개"
+   ],
+   "why": "농촌 농축협 재정 여건 개선과 재해 피해 복구 속도 제고",
+   "sources": [
+    "데일리팝",
+    "퍼블릭뉴스통신",
+    "포인트데일리"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUnpBbkFlT0t0alFnd1BIc3ZuTEJxUEFmTjF6RG9OR0ZYbGdORFJhS3k5R2xqR1FDYlJNOUZpTUhsRUNGWEw4ZDh2U1dOVTREejF5bGRZRzAwS283VFNRcXZmVWh1T0NhUkFn?oc=5"
+   ],
+   "cand_titles": [
+    "농협중앙회, 농촌지역 농축협에 도농상생기금 5099억원 지원"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "파주 통합RPC 벼 수매가 갈등 성탄절 극적 타결",
+   "id": "nh-3",
+   "background": "파주 지역 농가와 통합RPC 간 벼 수매가격을 둘러싼 이견으로 대립이 이어졌으나 성탄절에 극적 합의에 이름.",
+   "points": [
+    "파주통합RPC와 농가 간 벼 수매가격 갈등 성탄절 극적 타결",
+    "양측 협상 난항 끝에 수매가 합의안 도출하며 갈등 봉합",
+    "성탄절 당일 극적 타결로 '크리스마스의 기적'으로 평가"
+   ],
+   "why": "수매가 갈등 종료로 벼 출하 농가의 대금 정산 불안 해소",
+   "sources": [
+    "www.ppss.kr",
+    "뉴스파이어"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jTWhZS0J6b1lqWkMzbDJGZi1TbzJPZnNLUWR3Q1MzeWh6MnJNcmNTX2hTQXgwdnRzOGR3WWp6SWF6TG9TZGk0VjhVTWtuUjNmMm9Xdkh2TTkwLVR4OVY0OHVnS2c?oc=5"
+   ],
+   "cand_titles": [
+    "파주 통합RPC 벼 수매가 갈등, 성탄절 극적 타결"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    17
+   ],
+   "headline": "고려대·연세대 졸업생, 조희대 대법원장 탄핵 규탄",
+   "id": "politics-4",
+   "background": "조희대 대법원장 탄핵 소추를 둘러싸고 대학가 졸업생과 재학생들 사이에서 찬반 입장이 나뉘어 표출됨.",
+   "points": [
+    "고려대에 이어 연세대 졸업생 879명 '조희대 탄핵 규탄' 성명 발표",
+    "원광대 총학생회는 30일 '대법원장 탄핵 규탄' 임시총회 소집 예정",
+    "서울대 학생들은 학생총회 및 국회 방문해 탄핵 찬성 입장 표명",
+    "고려대 등 일부 재학생들 사이에서도 계엄 사태 관련 탄핵 찬성 목소리 대두"
+   ],
+   "positions": "일부 대학 졸업생과 총학생회는 탄핵 추진을 규탄하는 반면, 일부 재학생들은 계엄 사태 등을 이유로 탄핵에 찬성함",
+   "outlook": "원광대 총학생회가 오는 30일 규탄 임시총회 개최 예정",
+   "why": "사법부 수장 탄핵안을 둘러싼 대학가 여론 대립 확산",
+   "sources": [
+    "MBC 뉴스",
+    "안동MBC",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
+   ],
+   "cand_titles": [
+    "고려대 이어 연세대 졸업생도 ‘조희대 탄핵 규탄’ 성명…879명 서명"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    22
+   ],
+   "headline": "진도 해상 화물선 충돌로 기름 유출…방제 3단계",
+   "id": "politics-5",
+   "background": "전남 진도 인근 해상에서 화물선 간 충돌로 선박 내 벙커C유가 유출돼 방제 당국이 긴급 대응에 나섬.",
+   "points": [
+    "진도 해상서 화물선 충돌 발생해 벙커C유 해상 유출 확인",
+    "해경 및 방제 당국, 유출 대응 위해 방제 3단계 경보 발령",
+    "사고 관련 화물선 목포항 입항 완료 후 해경 조사 착수",
+    "해경, 사고 원인과 정확한 벙커C유 유출량 파악에 집중",
+    "해수부 장관 및 행안부 장관, 가용자원 총동원과 피해 최소화 지시"
+   ],
+   "outlook": "해경이 입항 선박 대상으로 사고 원인과 기름 유출량 정밀 조사 예정",
+   "why": "기름 유출에 따른 해양 오염 확산 및 인근 해역 피해 우려",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "국제신문",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5"
+   ],
+   "cand_titles": [
+    "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    29
+   ],
+   "headline": "미국 증시 산타랠리 첫날 상승…반도체주는 약세",
+   "id": "economy-6",
+   "background": "미중 무역 갈등 휴전 연장 소식에 뉴욕 증시가 산타랠리 첫날 상승했으나, 수출 규제 우려로 반도체주는 약세를 보임.",
+   "points": [
+    "산타랠리 첫날 미중 휴전 연장 소식에 S&P500·다우 상승 마감",
+    "S&P500 지수는 7430선, 다우 지수는 5만539선 기록",
+    "엔비디아의 대형 수주 소식도 3대 지수 반등세 뒷받침",
+    "트럼프 '대중 반도체 수출통제법' 서명 예고 발언에 반도체주 약세",
+    "중국 당국은 미국의 반도체 수출통제 움직임에 맞서 반격 공언"
+   ],
+   "positions": "트럼프 측은 대중 수출통제법 서명을 예고했고, 중국 측은 이에 대해 반드시 반격하겠다고 맞섬",
+   "outlook": "트럼프의 대중 반도체 수출통제법 서명 여부와 중국의 대응 조치 주목",
+   "why": "미중 휴전 호재 속 대중 규제에 따른 반도체 업종 변동성 확대",
+   "sources": [
+    "Chosunbiz",
+    "MBC 뉴스",
+    "YTN",
+    "news.sbs.co.kr"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5"
+   ],
+   "cand_titles": [
+    "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37
+   ],
+   "headline": "기업 사이버보험 가입 급증…11개월 만에 작년 추월",
+   "id": "economy-7",
+   "background": "최근 기업 대상 해킹 사고가 잇따라 발생하면서 피해를 방어하기 위한 기업들의 사이버보험 가입과 보험료가 급증함.",
+   "points": [
+    "기업 사이버보험료 규모, 11개월 만에 지난해 연간 실적 추월",
+    "해킹 위협 증가로 기업 및 인도 은행권 등의 가입 확산",
+    "보험사들은 가입 심사 시 기업의 IT 보안 성적표 심사 강화",
+    "기업이 보험으로 자체 손실만 막고 고객 배상은 외면한다는 지적 제기"
+   ],
+   "positions": "기업은 사이버보험으로 손실을 방어하나, 유출 피해 고객 배상에는 소홀하다는 비판 존재",
+   "why": "기업 보안 리스크 대비는 늘었으나 이용자 피해 보상 공백 우려",
+   "sources": [
+    "KBS 뉴스",
+    "디지털데일리",
+    "마켓인",
+    "부산일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZUt2ZmNFM3F1NGxXNWNBWjkyaTQ5SDB5Y0IyMVZEQlhJTTJxT2V5eW1EWUM5aXluRW11UWQwdUpRZ256emJlUTluRmczUQ?oc=5"
+   ],
+   "cand_titles": [
+    "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    41
+   ],
+   "headline": "미국 성탄 연휴 강타한 겨울 폭풍…항공 결항·정전",
+   "id": "world-8",
+   "background": "크리스마스 연휴 기간 미국 동북부를 비롯한 전역에 폭설과 폭우를 동반한 겨울 폭풍이 닥쳐 대규모 피해가 발생함.",
+   "points": [
+    "미국 전역에 겨울 폭풍 강타하며 폭설·기록적 폭우·홍수 발생",
+    "연휴 기간 항공편 대규모 결항 및 지연으로 공항 교통 대란",
+    "동북부 뉴욕 등에서 기념행사 취소 및 약 20만 가구 단전 피해"
+   ],
+   "why": "연휴 이동 수요 집중 시기 대규모 결항과 정전으로 시민 불편 가중",
+   "sources": [
+    "KBS 뉴스",
+    "VOV5.VN",
+    "뉴스1",
+    "동아일보"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYXVEOHdMYlJfSmRKNmJvVDNxZUZ6UVh3cmZqbnQwTFQxZkxXSmZDYlJFMEtUN2xENTdibGktMzJaQXpyRHBfeXozNmJUVEZPajF4cHRuTXp1OUXSAWBBVV95cUxQV2o2c0JZS1kxbXdadXhuYlVzQjZxXzN6WUw0THFDSWotb3BfZUNlRnNqTWVmci02cUFvaFdrRTNZY003VWoxUjQ2RWtjV29Fd1I1VXIydVppRjFwLWdhU1c?oc=5"
+   ],
+   "cand_titles": [
+    "美 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    53
+   ],
+   "headline": "대한항공, OK저축은행 꺾고 5연승 달리며 선두 탈환",
+   "id": "sports-9",
+   "background": "프로배구 남자부 대한항공이 성탄절 경기에서 승리를 거두며 연승 행진을 이어가고 리그 단독 선두 자리에 오름.",
+   "points": [
+    "대한항공, OK저축은행에 세트스코어 3-1 승리 거두며 5연승",
+    "승점 추가한 대한항공, 남자배구 리그 순위 단독 1위 탈환 성공",
+    "정지석과 러셀이 경기 중 나란히 트리플크라운 달성하며 활약",
+    "포지션 조정한 케트진스키와 부상서 복귀한 정지석 활약이 연승 견인"
+   ],
+   "why": "주축 선수 복귀와 포지션 안정을 바탕으로 선두 경쟁 주도권 확보",
+   "sources": [
+    "YTN",
+    "뉴스핌",
+    "동아일보",
+    "미주중앙일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZlpxYWg2Snd3WHBmSnN0SGdkcG1kdEZUaUZhT0sxMXJFN211c250cDVhcmM5RDYwbGlXRGxQcEt1c1VZQ0lzSy14MU9WOGt5MXpOUjhEdUtBekZOQkxaS0FESldvcFJKR0E?oc=5"
+   ],
+   "cand_titles": [
+    "자리 바꾼 케트진스키, 돌아온 정지석…대한항공 5연승 비결"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
