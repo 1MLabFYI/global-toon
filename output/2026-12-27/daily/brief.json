@@ -1,0 +1,322 @@
+{
+ "date": "2026년 12월 27일 (일)",
+ "one_line": "공공기관 이전 대립과 혹한 속 재해·보안 현안 집중",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1,
+    2
+   ],
+   "headline": "충북서 구제역 추가 확진…전국 누적 32건",
+   "id": "agri-0",
+   "background": "충북 청주와 충주 일대 방역지역 내 농장에서 구제역 감염이 잇따라 발생했다.",
+   "points": [
+    "25일 청주·충주 소재 돼지·염소 농장 5곳서 추가 확진 발생",
+    "방역대 내 농장 5곳서 양성축 151두 확인",
+    "방역 당국, 구제역 감염축 151두 긴급 매몰 처분 조치",
+    "이번 추가 확진으로 올해 전국 구제역 발생 건수 총 32건 기록"
+   ],
+   "why": "가축 매몰 처분과 확산세로 축산 농가 피해 및 방역 부담 가중",
+   "sources": [
+    "BBS불교방송",
+    "내외뉴스통신",
+    "부산일보",
+    "식약일보"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sR0xBSDdDWXJUOUx1el9QazBOX0t5LVU0TXRhSTcxNUp4bm5qT294LVduRUtLU25SMmZLekZ3bHNreU9LOU5HcUtqLWFER1RoenFFMndhdGhoWU0xRGFwQjVreWFBcG5oRWxVdDZRaUxpTG9l?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc1lPRGlLejg2MkZrLWNFSG5FaWsteXNPRFh4NllPUG1MR0xUYU9kZWlGV3RIcGQzdkVvTzZmbjFfbl9rSHkxVmtSUmZ3QWVEM01HdDRuTVpDZjRKWTdUaGRSdzk0OTZ2Ui1jVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUnlxbWJDNHVlTFZnY2lnQlIwT0hxRXpISHZGbHlGVmFOVzE1SlNfZnNWVGJ1SkJuNjFOZUsxcWJLY0lfU2w5eFVRR014NmkxUHdzOGNRT1A0bW1DblFtMW9tLWpSOVAxZWxDcNIBcEFVX3lxTE56cXhYejU0TE5TOUJfcVY5QWdtdDExUDRnWDljWGhBRVdxbzZILTQ3a3V2UDBaYkZLSWNpSWtFaUFQSWVubkZIUFV2bW1Qbi1pOXRGb0h3bnlPNzBleVJWOUJRSzZENHNMd2IydWNOUnQ?oc=5"
+   ],
+   "cand_titles": [
+    "올해 구제역 총 32건 발생…25일에도 청주·충주서 확진",
+    "충북 청주·충주 돼지·염소 농장서 구제역 추가 발생…올해 전국 32건",
+    "충북 청주·충주 방역대 내 농장 5개소 구제역 추가 확진…감염축 151두 매몰 처분"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    3
+   ],
+   "headline": "경남도, 시금치·사과 농가에 지원금 37억 지급",
+   "id": "agri-1",
+   "background": "경남도가 이상기후 피해를 입은 관내 원예·과수 농가를 돕기 위해 재난지원금을 편성했다.",
+   "points": [
+    "경남도, 이상기후 피해 농가 대상 재난지원금 37억 원 편성",
+    "지원 대상 품목은 기후 피해를 입은 시금치 및 사과 재배 농가",
+    "농가 경영 안정을 위해 해당 재난지원금을 연내 신속 지급 방침"
+   ],
+   "why": "기상이변 피해 농가의 손실 보전과 영농 재개에 도움",
+   "sources": [
+    "경남뉴스투데이",
+    "부패방지뉴스",
+    "브릿지경제"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5teWJMYTdBWVQyOEY4YXdfRXRINktCdFloMUtGWnE2T3VhaUJjTzd5Q3dkOGh2Y3Ntd1gzdWNZU0ZaRV93dF8wVkdEMDFISnRxNzhPSW82NFBnRXVzZFZSd1UtenRwX00tNmNmbmkxODdiQQ?oc=5"
+   ],
+   "cand_titles": [
+    "경남도, 시금치·사과 피해 농가에 재난지원금 37억 원 지급"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    7
+   ],
+   "headline": "농협중앙회, 겨울철 재해복구 6435억 추가 투입",
+   "id": "nh-2",
+   "background": "농협중앙회가 겨울철 영농 재해 피해 복구와 농업인 지원을 위해 무이자 자금을 추가 공급한다.",
+   "points": [
+    "농협중앙회, 겨울철 재해복구에 무이자 자금 6435억 원 추가 지원",
+    "이번 추가 편성으로 올해 공급된 재해복구 자금 총 1조 원 도달",
+    "겨울철 재해 피해를 본 농업인들의 경영 부담 경감 조치"
+   ],
+   "why": "동절기 자연재해 피해 농가의 자금난 완화와 복구 지원 확대",
+   "sources": [
+    "더퍼블릭",
+    "라이센스뉴스",
+    "사회적경제뉴스"
+   ],
+   "n_sources": 3,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE02R0tpV3AzdnJCdUZ4VHY2Q1p6ejJmeGZTaTRodmM4STZiY0NvSW05SHNUaTBlams3MGptTy1UVmRPM1gyT09vRFA5MFpDTzdUdVBQdVJ6TGFxWmdlS3AtajFKVnViZFV5ZEM0?oc=5"
+   ],
+   "cand_titles": [
+    "농협중앙회, 겨울철 재해복구에 6435억원 지원…올해 1조원 투입"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    8,
+    9
+   ],
+   "headline": "농협동인회, 농협중앙회 전북 이전 법안 반대",
+   "id": "nh-3",
+   "background": "농협중앙회 본원 전북 이전을 추진하는 법안이 발의되자 전직 임직원 모임이 반발하고 나섰다.",
+   "points": [
+    "농협동인회, 농협중앙회 전북 이전 관련 법 개정안에 반대 성명 발표",
+    "농업인 동의를 거치지 않은 법안 추진의 즉각 중단 촉구",
+    "새만금 투자 및 지역 인프라 연계 논의 속에 이전 갈등 확산"
+   ],
+   "positions": "농협동인회는 농업인 동의 없는 강제 이전에 반대하며 법 개정 중단을 요구함",
+   "why": "기관 이전 법안을 둘러싼 조직 내부 반발로 입법 난항 예상",
+   "sources": [
+    "웹이코노미",
+    "한국AI부동산신문"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBfXzQ0TnZieGZyallxdzB6VWdCWFYyZnlSUVBpel9YRUFYbGtqYTFjQ1BfdXlDNjhiUG1mM2ZnYjZZVnlRUW5mRTJfSmVIem9OdFpnY0dfR2huM1hCbWY2Uk10Q1BfVlRnNVoyUGxPTjlmZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aVjJkZ2tndVR6NGRlYmc1MzZuSm1hTTlReGxkTHBDeFBvcnRGaml4aS14SHN2SGNaUnpEaDBvclhxeHExdWVaNk1FZjA?oc=5"
+   ],
+   "cand_titles": [
+    "농협동인회 \"농협중앙회 전북 이전 반대…농업인 동의 없는 법 개정 중단해야\"",
+    "농협중앙회 전북 이전, 새만금 현대차 투자…북전주 광신프로그레스에서 본 일자리와 철도"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "headline": "공공기관 2차 지방 이전 추진에 대립 격화",
+   "id": "politics-4",
+   "background": "정부의 2차 공공기관 지방 이전 추진에 여야 및 각 기관 노사의 갈등이 심화하고 있다.",
+   "points": [
+    "이 대통령, 비난과 반발이 따르더라도 약속한 이전을 완수하겠다고 강조",
+    "한국은행, 본점 지방 이전 대응 TF 가동하며 부총재 중심 국회 설득",
+    "국민의힘 '자해적 정책 전면 재검토' 주장, 민주당 '방치가 자해적' 맞서",
+    "예금보험공사 노조 이전 공개토론회 요구, 지역 상권 및 지자체 우려 혼재"
+   ],
+   "positions": "이 대통령과 민주당은 이전을 추진하나, 국민의힘·한국은행·노조 등은 부작용을 지적하며 반발함",
+   "outlook": "기관별 배치 조율 및 관련 후속 입법 과정서 여야 공방 격화 전망",
+   "why": "금융·공공 기능 재배치로 지역 균형발전과 조직 반발이 정면충돌",
+   "sources": [
+    "BBS불교방송",
+    "JTBC",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "n_sources": 18,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTE9mV21WQjZIdmZfYWx2SlZMLVFpcWdfd2RZeTR5YUp0VVVkTVBOUXpmaUVzVDRaa2RHV3FDM0NEUElIMUpRbGJPTlFVaHNZVWRlaWkwcmxpc2t1Sy1WM0ROY3RfUkU?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Va3c3QjhRcTBTRGF0bWduNXVJdFI3VVdjYVV3Zmk3RkpyMXlJeHlPb0pUblE4ZG5qaDJqMWxiY3hQX2YzYldtSzFjNnlfcTZTXy1YOTNmWHh6ZS1DNkNsMUd4RHRlMG44M0x1ZXRXRWlycjFYWXA0TGhR0gF6QVVfeXFMTmwtNFB2NndGWnozUTRvaFJtaW52TVB1SFJtQy1rMDVvSmxjMmdiZ0NmRndKSHdCQXZkMDFqXzUzWTg2ZmU4dzd6UWdjMEZYWGE5czg2eG1nZUF4RjcwbG4yU2N6OHpna25QZEEyblhsWUszUDlDdVp5Rnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRkN1SXJjZzYtZzBhZ0M4UVVxcVRTOXZJQ3NoUnNiWTE5bVJQUGNkMVR5NDRENmp4YmtmXzJVY0sxaUVaZmNDWDk1N0ZHOXB2STlQeUNhSjRTeWfSAWBBVV95cUxQVS1abWZlMUVhbGFoUUtXeHlZb0ZST2pUbzNFZUxmNDRlWFpreHNHX1RjcTNOSVJMMEVYeWFzczhZMWZwZEV4Z0o1NkFLREo3NldDaXc2X2FFUjdfUzg2SVQ?oc=5"
+   ],
+   "cand_titles": [
+    "예보 노조 \"공공기관 이전 관련 공개토론회 요청\"",
+    "2차 공공기관 이전 여야 대립‥\"전면 재검토\"·\"방치는 자해\"",
+    "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    13,
+    21,
+    22
+   ],
+   "headline": "여야, 29일 본회의 앞두고 필리버스터 대치 예고",
+   "id": "politics-5",
+   "background": "세밑 본회의를 앞두고 쟁점 법안에 대한 무제한 토론이 예고되며 민생법안 처리가 불투명해졌다.",
+   "points": [
+    "이 대통령, 국민의힘에 청년고용촉진법안 필리버스터 철회 공개 요청",
+    "나경원 의원 등 야당, 대통령 요구 비판하며 필리버스터 강행 의지",
+    "29일 본회의서 필리버스터 대치 예고…일몰법 8건 처리 무산 위기",
+    "여야 간 '안 되면 네 탓' 공방 속 세밑 입법 협상 교착"
+   ],
+   "positions": "대통령은 일몰법 처리를 위한 필리버스터 철회를 요구하고, 야당은 반대하며 강행 입장을 고수함",
+   "outlook": "29일 본회의 무제한 토론 돌입 시 연내 일몰 법안 처리 차질 불가피",
+   "why": "연말 일몰 법안 8건 처리가 멈춰 관련 정책 및 대상자 혼란 우려",
+   "sources": [
+    "동아일보",
+    "매일경제",
+    "매일일보",
+    "연합뉴스"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaenJVaW1uODgtM2pvbXAweTVJZzFydUtQamZ5clpxbXJhZE5OTjZJaU12enpHaDhMRFRxZVAwdGJMSXY5b3p6NGdWQ0NCN0d5OTdfSGxkMTRKU05lcEhibC0teGQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE41d0tOX05abDF0WkRGSDhMWHlkSmNUeHZLM2RKNmxfdmVZcGFFdnBIRm5yZkplTm5idkEzOHE4Q3MzR3NiMTNhM2pLRnctVklEa1p0YnQzVEgtX2dIUGhYTnByZ1gtVTA2b3c?oc=5"
+   ],
+   "cand_titles": [
+    "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+    "여야, 29일 본회의서 필리버스터 대치 예고…'안 되면 네탓' 공방 여전",
+    "본회의 앞둔 여야 필리버스터 대치… 일몰법 8건 등 처리 주목"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    27,
+    28
+   ],
+   "headline": "네이버클라우드 공공 서비스 해킹…관리자 정보 유출",
+   "id": "economy-6",
+   "background": "네이버클라우드의 공공기관 대상 클라우드 서비스가 해킹 공격을 받아 보안 대책이 시행됐다.",
+   "points": [
+    "네이버클라우드 공공기관용 서비스 해킹으로 일부 고객사 관리자 정보 유출",
+    "네이버클라우드, 공공·민간·금융 전 고객사 대상 긴급 보안 조치 단행",
+    "금융권 CSP 안전성평가 실효성 논란 및 보안 책임 소재 문제 재부각",
+    "국가안보실, 연휴 노린 사이버 공격 대비 태세 점검 및 선제 대응 주문"
+   ],
+   "why": "공공 클라우드 인프라 신뢰도 타격과 추가 보안 규제 논의 확대",
+   "sources": [
+    "ER 이코노믹리뷰",
+    "IT조선",
+    "MBC 뉴스",
+    "글로벌경제신문"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5"
+   ],
+   "cand_titles": [
+    "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
+    "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    38
+   ],
+   "headline": "나이지리아 성탄 구호식량 배급로서 압사 참사",
+   "id": "world-7",
+   "background": "나이지리아의 성탄절 식량 나눔 현장에 인파가 한꺼번에 몰리며 대규모 압사 사고가 발생했다.",
+   "points": [
+    "나이지리아 성탄 구호식량 배급 행사장에 대규모 인파 밀집",
+    "쌀 등 식량 나눔 소문에 군중이 몰리며 최소 19~20명 압사",
+    "사고로 인해 최소 12명 이상의 부상자 발생",
+    "성탄절 연휴 기간 구호식량을 받으려는 주민들의 참변 연이틀 발생"
+   ],
+   "why": "극심한 식량난 속 빈민층 구호 현장의 안전 관리 부재 재확인",
+   "sources": [
+    "MBC 뉴스",
+    "VOA 한국어 홈페이지",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVC1vaHBQQ29CRmJ6NGJ3Z1pUdE1RY2VteWJvU2NScXVlLU84ZlVIdDF4ZGZjU0paX2gwUVRSUmhtUWUyN0FfVVA5Q3RseUdqMFFnWWtCY3ZWSE3SAWBBVV95cUxQaVExYXJDc01GQ2oyQWxMcmx1NUo5UGx4UVlDc3pCTEN1Rk5KYzBITFV6OUNDRXZBQ2tTQ2p0QWNMRVdFRmZYcGVEZW5GT2o4TnJBdDEwOGhzanFGcHBtU0s?oc=5"
+   ],
+   "cand_titles": [
+    "성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    50
+   ],
+   "headline": "르브론 제임스, NBA 사상 첫 부자 맞대결 승리",
+   "id": "sports-8",
+   "background": "미국프로농구(NBA) 역사상 최초로 성사된 르브론 제임스와 아들 브로니 제임스의 맞대결이 열렸다.",
+   "points": [
+    "필라델피아 76ers, LA 레이커스를 126-104로 제압",
+    "르브론 제임스, 친정팀 레이커스를 상대로 24득점 기록",
+    "사상 첫 NBA 정규리그 부자 맞대결서 아들 브로니 제임스가 판정승 거둠",
+    "NBA 역사상 최초의 공식 부자 맞대결 경기 기록 수립"
+   ],
+   "why": "NBA 최초로 부자 현역 맞대결 기록을 세우며 리그 흥행 견인",
+   "sources": [
+    "Hypebeast.KR",
+    "KBS 뉴스",
+    "VOA 한국어 홈페이지",
+    "경북도민일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkhXaE9ncWVuQnd4UkhRaFZHaW14a2JBVExTb2NCOU9pXzNEQXkzUGVKeGtIN1A1WmZjd3FCMnRJQlRRMmc1dmxlSnY0RjlQcW1tTWU5N2NOMmRzaHhXeXd0aHdtYkc2QTk1QU1XN0V0M2h2Y0NvdXpVdlBwQ1l1VktfeWVVRUJBOU1LcTVBVTd5SjN5eVE0TlZlYUtQT01adkE?oc=5"
+   ],
+   "cand_titles": [
+    "“브로니가 1승”: 르브론 제임스, NBA 사상 첫 부자 맞대결에서 아들에게 판정승 안겨"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    47
+   ],
+   "headline": "정관장, DB 꺾고 선두 등극…이정현 767경기 마감",
+   "id": "sports-9",
+   "background": "프로농구 안양 정관장이 역전승으로 단독 1위에 오른 가운데, 베테랑 이정현의 연속 출전 기록이 끝났다.",
+   "points": [
+    "안양 정관장, 원주 DB 상대 15점 차 열세 뒤집고 역전승 거두며 단독 선두 등극",
+    "원주 DB, 정관장에 패배하며 3연패 수렁",
+    "이정현, 16년 2개월간 이어온 KBL 최다 연속 출전 대기록 767경기서 마감",
+    "수원 kt는 3연패 탈출 성공"
+   ],
+   "why": "프로농구 선두권 판도 변화와 역사적인 최다 연속 출전 대기록 종료",
+   "sources": [
+    "KBS 뉴스",
+    "경북도민일보",
+    "뉴스핌",
+    "연합뉴스"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFlNSVFjYVpmM1pPS3JEcnBDRkdkaktORFBlaGM2cUgyc2l0S0QwcVdXYkw3Mmt1YzhEUVpLZmVGejE0VWozY08tVW5VcERqYm5jSTg5S2NqRHFhMFFYTHlmSV93ejNpMkY3X2ZHWVNiX0RzdGZGSkZrOFRKbTVwZXcwcG5XZw?oc=5"
+   ],
+   "cand_titles": [
+    "'15점 열세 뒤집었다' 안양 정관장, 원주 DB 잡고 단독 1위 등극…'베테랑' 이정현 KBL 최다 출전 767경기에서 마감(종합)"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
