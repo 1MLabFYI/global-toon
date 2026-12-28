@@ -1,0 +1,326 @@
+{
+ "date": "2026년 12월 28일 (월)",
+ "one_line": "국내 구제역 확산과 농협경제지주 하나로유통 흡수합병 추진",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1,
+    3
+   ],
+   "headline": "청주·충주 구제역 추가 발생",
+   "id": "agri-0",
+   "background": "농림축산식품부의 방역지역 내 예찰 검사 과정에서 구제역이 추가로 확인됨.",
+   "points": [
+    "청주 및 충주 농장 5곳서 구제역 추가 발생",
+    "가축 151마리 처분 조치",
+    "염소에서 올해 첫 발생 확인",
+    "방역관리 강화 조치 시행 중"
+   ],
+   "outlook": "방역당국의 추가 예찰 및 방역관리 지속",
+   "why": "축산 농가의 감염 확산 방지와 방역 비상 대응에 영향",
+   "sources": [
+    "누리일보",
+    "뉴스코리아",
+    "데일리벳",
+    "청주일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSUppRS04U2ktcDN1NkI1VHVjdGdTWTg3SWgwanc1VU1yZk1nVEZ4NGpkazZ1OGJCbmYyNjBFc0tsU3JhNldPclBGUmRmVTUxN0FqMUtyVkJYX3ZnN2FmNjltZllTdm5P?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE95aXY5Rkk5QXhndHV4amhxWG1JUHIwQkJkWWVydVhnYW8tbkltUTNKRDFUcmFHWlZkN1pqRFFSS3dDZGQxVlJCS0dmMEJNMmlLTFhsekpBZTJGd1AtMzFhbkE3M3VRMnEyTVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdUJxWXUwUjh1Zkt5c1dQeW1FWmo2dWpabG9WWTVwZEJvTEE3VTZiZzhwQVVoZ2d6MHBQYXBGNXd1VVFuR0xsbWpHbGl6UjREMkY3OThZWlpKRVNjc3Uw?oc=5"
+   ],
+   "cand_titles": [
+    "청주·충주서 구제역 추가 발생…방역관리 강화",
+    "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+    "농림축산식품부, 청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    4,
+    6,
+    9
+   ],
+   "headline": "공익직불금 비료 사용기준 점검 강화",
+   "id": "agri-1",
+   "background": "기본형 공익직불제 준수 의무 강화를 위해 관련 토양검사 제도가 개편됨.",
+   "points": [
+    "2027년부터 기본형 공익직불제 비료 사용기준 준수 의무 강화",
+    "토양검사 판정 횟수를 3차에서 2차로 단축",
+    "2차 토양검사서 부적합 판정 시 공익직불금 10% 감액"
+   ],
+   "outlook": "2027년 제도 시행 예정",
+   "why": "농업인의 비료 사용 기준 준수 및 직불금 수령에 직접적 영향",
+   "sources": [
+    "농민신문",
+    "메트로신문",
+    "아시아투데이",
+    "아주경제"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83X3VVak9ZVDVSY3cxdFJLZ1laTFBzMGNBZmg1eHI0SURZdHVvOERfTjdHVXU2TXJGUUdtYlJKbWVDdFNYamRQMHk3THNrQWZZWmYxS2FocngtRG12VGpGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TbGFndTUybGRUSmIySDJwMU1VNzh0eExYVzA1bE5IUnpJTm1ZOXZwZnBrczkxUFlKZ1NTekpSbDFQeEo4ckM0ZWJrZV83ZTg3VVoxMkVwa2MyUy0wRUoyLXhmYjZUNS1wNUlZ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUVh2NWtJM2pUbUZtWGNDQVU4SzlnSzZmTXVzdkt5WHQtSkZ1emhMa3VjNTJCd012RmVyR0k1ZDF0MUZ5SDVHX3lUQUxqdDBEakpMU1BfSU95aHM2OFZCT3JQZ3NNNmhQNld0TzJB?oc=5"
+   ],
+   "cand_titles": [
+    "공익직불금 비료 사용기준 강화…토양검사 두 차례 부적합 땐 10% 감액",
+    "2027년부터 기본형 공익직불제 ‘비료 사용기준’ 준수 의무 강화",
+    "농진청, 공익직불제 비료 기준 강화… 토양검사 3차->2차로 판정 끝낸다"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    13
+   ],
+   "headline": "농협경제지주, 하나로유통 흡수합병",
+   "id": "nh-2",
+   "background": "소매사업 경쟁력 강화와 효율화를 위해 조직 개편이 추진됨.",
+   "points": [
+    "농협경제지주가 농협하나로유통을 흡수합병",
+    "별도 법인 출범 11~12년 만에 사업구조 재편 단행",
+    "소매사업 효율화 및 경쟁력 강화 도모"
+   ],
+   "why": "농협 소매 유통 사업의 구조 재편 및 운영 효율성에 영향",
+   "sources": [
+    "BBS불교방송",
+    "뉴시스",
+    "서울경제TV",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4ZEVzZ2xTWm5ZUmNOUXpFM090YmNoTExLNmVmcmtzS3N3WmRJR01VRGhaN0lxUWctZUt2VnBOQXNEZ2kwVDJjazc3b0dNMld5SVR0WnlVc0lDY2PSAWBBVV95cUxOdVY1bm91dElZR1hDQnlOVnUteTJJZmFVZjFGLW41UFFiTm0wcDluekFtdHFIeVVyV0J2eHhxSjhiWkhMWURFVC10QXZkT3lVU2xLUWxIX2duRHRHUE1hekY?oc=5"
+   ],
+   "cand_titles": [
+    "농협경제지주, 하나로유통 흡수합병…소매사업 효율화"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    14,
+    16
+   ],
+   "headline": "농협, 재해자금 및 도농상생기금 지원",
+   "id": "nh-3",
+   "background": "겨울철 피해 복구와 지역사회 공헌을 위해 자금이 투입됨.",
+   "points": [
+    "농협중앙회, 무이자 재해자금 6,435억 원 추가 지원",
+    "상생협력위, 도농상생기금 5,099억 원 지원",
+    "범농협 16개 기관 지역사회공헌 인정 획득",
+    "도내 농축협에 재해자금 1,415억 원 지원"
+   ],
+   "why": "겨울철 재해 농가 복구와 지역사회 상생 협력 증진에 기여",
+   "sources": [
+    "디스커버리뉴스(DISCOVERYNEWS)",
+    "메트로신문",
+    "삼다일보",
+    "여성소비자신문"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5aaTdzdjhiOWNRTXdfT1hjYkZ1T1Z1TnQzeWxaYWJZYUN5NngtU19BUlp1X1FuU3RJZ0FES2ctaE1UR3RrX0tZMEt1SHFSUVNQWUxxdml0QmlZQnUxWUJBdmZfdGJFYy02cWd3VjdlVUtrdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpOERILU15V2stLUtMUnlfcVRGLTJOMmg2S2NJQ2V5ak9aZkxuZEs5YjVJS1FKQ1A4Y1RTUHNwVzlpcUx2YWVyQmZFQ0thbG5fLXV2Sk9fbUpZTUdZYkN2b0V1QUJ2ZHc?oc=5"
+   ],
+   "cand_titles": [
+    "[농협] 농협중앙회, 무이자 재해자금 6천435억원 추가 지원…상생협력위, 도농상생기금 5천99억원 지원…범농협 16개 기관 지역사회공헌 인정",
+    "농협, 도농상생기금 5,099억원 지원...겨울철 재해복구에 6,435억원 투입...지방이전 반대 성명서 발표"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    24,
+    25
+   ],
+   "headline": "조희대 대법원장 탄핵 찬반 갈등",
+   "id": "politics-4",
+   "background": "헌정사 첫 대법원장 탄핵 소추 이후 국회와 장외에서 대치가 지속됨.",
+   "points": [
+    "장동혁 대표, 대법원장 탄핵 반대 도보투쟁 및 청년행진 전개",
+    "국민의힘, 탄핵 취소안 상정 촉구 및 필리버스터 철회 조건 제시",
+    "중고생 2,100여 명 등 국회 앞 탄핵 규탄 교복 행진 및 학생총회 개최",
+    "온라인상에서 학생총회 관련 열광과 신상털이 양상 동시 발생"
+   ],
+   "positions": "국민의힘·보수 성향 학생 등은 삼권분립 수호와 보복성 탄핵 반대를 주장하며 탄핵 취소를 요구함.",
+   "outlook": "여야 대치 상황 지속",
+   "why": "삼권분립과 사법부 독립을 둘러싼 정국 및 사회적 갈등 심화",
+   "sources": [
+    "BBC",
+    "Chosunbiz",
+    "JTBC",
+    "KBS 뉴스"
+   ],
+   "n_sources": 15,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Bd1ZfYWVmdldZUENjQU9MczUzaXI3ell2MURqd0NkRmt2WnpSYWxUblNaaV9vRTRYQ3ZoM2N6SlFfdUZiM0ptaGdXdWtCdWI2cjJ3ejBGRkN0dTDSAWBBVV95cUxPRDdZQVNQTzBBQk5pMVBHYllQdENRYkNWMUptX3h1c2dKR0xndTJmOEFoRDc4VFpJcC1mVWJxWGc3WV8xTE5tMnhIamZFSklTM2thZEVtWkNLeXJZdEE2SHc?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PdUMzZ3oxOVRjTnRUVDJUNmZsMHA4NW1xVWtHRjJPRDVCSzd6N2pkSVlFRVI0TXVpZWZLOFJKQk1vYUZkZG1TVFE2cVpxTU01RERrUEFEVmFmNm14LXB5X2FsVGstMGNReWp4dGFYY1I4S0doaDE5R9IBeEFVX3lxTE5La1NCNExlczFxOGpZYnFoOVpzR3hlZDdTdFdLNWFDdS16blE4T0YzVUFCZDNVdEhLZnlnUjBzeXh5dkFOZnRUQjNLTGRqbnhldVVJUEl6ckprdUtPQ0dTdWxteFBycVpvUGRCa1ZfbmtlSVRuN080LQ?oc=5"
+   ],
+   "cand_titles": [
+    "張, 닷새째 '조희대 탄핵반대' 도보투쟁…국회 복귀해 보고대회",
+    "조희대 탄핵 반대 중고생집회 국회 앞 집결‥\"보복성 탄핵\""
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    36,
+    37
+   ],
+   "headline": "트럼프, 반도체 수출통제법 서명 거부",
+   "id": "economy-5",
+   "background": "대중국 반도체 수출통제법에 대해 미국 대통령이 입장을 표명함.",
+   "points": [
+    "트럼프 대통령, 대중 반도체 수출통제법에 서명하지 않겠다고 밝힘",
+    "해당 법안의 발효는 허용할 방침",
+    "법안이 3차 세계대전을 촉발할 수도 있다는 우려 언급",
+    "거부권 행사는 하지 않을 것으로 예상됨"
+   ],
+   "outlook": "대통령 서명 없이 법안 발효 진행 예정",
+   "why": "글로벌 반도체 공급망 및 미·중 통상 정책에 중대한 변화 유발",
+   "sources": [
+    "Chosunbiz",
+    "MBC 뉴스",
+    "SPN 서울평양뉴스",
+    "경기일보"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YRGotSmwwY2pqRmlhTUZ4S05UV2FrTEVOR1kxRFhsUzM5YTkwbVdXTHhhcnBJZ1FzTFJaajkxNzkyYUJEejJvcDAtSXR4N1Z5YkRpenhac0ZlQUlMT2w0N052NjNkRVoxalB5ampybmI?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj0gFfQVVfeXFMTTZNY05iTFZsdlNOM2VLYjB0RXNfZWpDbTdpWFdvenlmOE5iTzJwMkdXZDZtM2V5UVFqdk5BUTU3a3JLUjNxS0R1QnBlM0pjTjBjRmxkX0w5aEpzM1A3c2M?oc=5"
+   ],
+   "cand_titles": [
+    "트럼프 \"대중 반도체 수출통제법 서명하지 않겠다…발효는 허용\"",
+    "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    40
+   ],
+   "headline": "연말 특수 종료로 1월 기업경기 위축",
+   "id": "economy-6",
+   "background": "연말 특수 실종과 함께 새해 첫달 국내 기업들의 체감 경기가 하락함.",
+   "points": [
+    "한경협 1월 BSI(기업경기실사지수) 95.9 기록",
+    "송년회식 축소 등 연말 특수 실종으로 체감경기 위축",
+    "기업 10곳 중 7곳이 수비 및 비상 경영 체제 돌입",
+    "1분기 반도체 제외한 제조업 전반에 먹구름"
+   ],
+   "outlook": "새해 연초 기업들의 수비 위주 경영 지속",
+   "why": "국내 기업의 경영 실적 악화 우려 및 내수 경기 부진 심화",
+   "sources": [
+    "KB Think",
+    "경향신문",
+    "국제신문",
+    "동아일보"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LY0JMT21WdEs2QkZ3VzdfdUMzYS1YdU5NRnR4TGcxT2I1UFFOelo1clpWX1VHUFZRVVhqZVpNNU1LczJBRW4xQ2NtR2ticUZNT2tteVN1VGw1Mkt1T3VBeDB3U1Y5TjJTcG1XbFY2Zl95c00?oc=5"
+   ],
+   "cand_titles": [
+    "연말 특수 끝나자 기업경기 다시 위축…한경협 1월 BSI 95.9"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "트럼프 쿠바 공격 움직임에 내부 반발",
+   "id": "world-7",
+   "background": "미국 병력이 쿠바 주변에 집결하고 트럼프 대통령이 공격을 위협하면서 논란이 빚어짐.",
+   "points": [
+    "미 병력, 쿠바 주변에 속속 집결",
+    "쿠바 대통령은 항복 없다는 입장 표명",
+    "마가(MAGA) 및 공화당 내부에서 쿠바 공격 움직임에 반발 확산",
+    "트럼프, 美 거주 소말리아 이민자 본국 송금 금지 동시 추진"
+   ],
+   "positions": "트럼프 측의 쿠바 공격 위협에 대해 공화당 내부에서 전쟁 반대 목소리가 커지고 있음.",
+   "outlook": "미국과 쿠바 간 긴장 고조",
+   "why": "중남미 지정학적 리스크 증대 및 미국 정치권 내 분열 심화",
+   "sources": [
+    "KBS 뉴스",
+    "동아일보",
+    "마켓인",
+    "연합뉴스TV"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nYV9POXdMTTY3Q29RelBJRWdhUnJQREZyS2hnS3J4Y1F6LU1QdDJuLWdaMkwwUDBsWE5JVGdEX01NV3lHd1NRWU5rdWdUaDl4eVZBZFhWLTIzalhCbG9Dd1A0dy15LUpIV3BnWFFrQQ?oc=5"
+   ],
+   "cand_titles": [
+    "“전쟁은 이제 충분하다”…트럼프 ‘쿠바 공격’ 움직임에 마가 내부서도 반발"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    51
+   ],
+   "headline": "핀란드, 영공 침범 러시아 추정 물체 격추",
+   "id": "world-8",
+   "background": "러시아와 우크라이나 간 공방이 격화되는 가운데 나토 회원국 영공에서 충돌이 발생함.",
+   "points": [
+    "핀란드, 영공을 침범한 러시아 미사일 추정 물체 격추",
+    "격추 사건 이틀 뒤 러시아 수송기가 다시 영공을 침범",
+    "러시아의 우크라이나 공격으로 12명 사망 등 성탄 휴전 이후 공방 격화",
+    "나토로의 전쟁 확산 우려 및 긴장감 고조"
+   ],
+   "outlook": "러시아와 나토 간 군사적 긴장 지속",
+   "why": "유럽 안보 불안 심화 및 나토와의 확전 가능성 대두",
+   "sources": [
+    "동아일보",
+    "미주중앙일보",
+    "서울경제",
+    "세계일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2dUJWVVBvNkM3SXpITFVUYVNhbktJY3Y1NFFXWktBX01aNjBtTGN5aS1WaWxjMXgwRE14QTZyUnJ1V3VkOFRhaUF2UlpoSzZiQjlaX1prN2ZSUlhwWE5lNV9pWE1zQVltTGpBOVhUWlFPZmfSAWZBVV95cUxNczlnLWpFcHpGZGM5ZTktMzF5QjdHRkx2cDBvR3ozVy0wRHB1aFppRnM4ZUZBWlZ6cW8xODdqN0JnbzN5RzBZaUVWdGN6d2ZFSHB5SzdTVndhQ3lFZzRKcHlpMVVraUE?oc=5"
+   ],
+   "cand_titles": [
+    "핀란드 “영공 침범 러 미사일 추정 물체 격추” 나토 긴장감 고조"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    60
+   ],
+   "headline": "현대모비스 베즐리 26.5m 버저비터 성공",
+   "id": "sports-9",
+   "background": "프로농구 경기에서 KBL 역대 최장거리 기록이 경신되는 이색적인 승부가 펼쳐짐.",
+   "points": [
+    "현대모비스 베즐리, 26.5m 3점 버저비터 성공",
+    "25년 묵은 KBL 대기록 경신",
+    "베즐리 18득점 17리바운드 맹활약",
+    "현대모비스, 서울 SK를 86-79로 제압하며 2연패 탈출"
+   ],
+   "why": "국내 프로농구 역사상 최장거리 기록 수립 및 팀의 연패 탈출",
+   "sources": [
+    "뉴스1",
+    "동아일보",
+    "머니투데이",
+    "연합뉴스"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nZU5GbHNza2hnVTM3NjJPMzRjYzBZN011Y1pha2U4Mk51ZzhDRzRkci1TTGZsTkNQXzF1SmZSVjd2cWd1d0dsU29xbzVDOGhINGd6VVFsczNzU1RrQzVRQjh0YnlPeXg1UWfSAW9BVV95cUxOdkZRc1ZqUTFwNFdoVVBWby1xOWhhN2VoWDB1Y0RLeGNjWlpmRUpOdW1UcGZkM3R1LWd1YmF4SjBvbFpGY2hvMGpUVlBkQ1lYY0ktX2lRZzlWUTAtWlZPQjFjeFptZWp2bjVXOXFwNDg?oc=5"
+   ],
+   "cand_titles": [
+    "'무려 26.5m 버저비터' 믿기 힘든 일 일어났다... 현대모비스 베즐리, 25년 묵은 KBL 대기록 경신에 18점 17R 맹활약, 팀도 승리"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
