@@ -1,0 +1,302 @@
+{
+ "date": "2026년 12월 29일 (화)",
+ "one_line": "구제역 확산과 농협하나로유통 흡수합병 등 농정 현안 대책 추진",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    4
+   ],
+   "headline": "충북도, 구제역 추가 발생에 가축 이동 중지 등 방역 총력",
+   "id": "agri-0",
+   "background": "충북도 내 구제역이 추가로 발생함에 따라 확산을 차단하기 위해 도지사 특별지시가 시달됨.",
+   "points": [
+    "농장 간 가축 이동 전면 중지 조치 시행",
+    "구제역 확산 방지를 위한 도지사 특별지시 1호 시달",
+    "2027년 삼년산성 해맞이 행사 취소 결정"
+   ],
+   "outlook": "방역 조치 이행 및 추가 확산 여부 모니터링 지속",
+   "why": "도내 축산 농가 및 지역 사회의 추가 피해 방지에 영향",
+   "sources": [
+    "굿처치뉴스",
+    "동양일보",
+    "돼지와사람",
+    "보은사람들"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ebm1VdEgtWDJPWUJpOFFLelZFbzlOWlBVNkJKekdEcnJ6T25kaGdPTVJWQXV1Z21TSHN3OFVWNnltNXZqcTRFOEZKWS1zS1Y4ODExZmVVLXBCTDhUZ05aSnpicllTajFOdVluMA?oc=5"
+   ],
+   "cand_titles": [
+    "충북도, 구제역 추가 발생에 특별지시… 확산 방지 총력전"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    5
+   ],
+   "headline": "대동 회생 신청에 농식품부 TF 가동…봄 영농철 수리 대책",
+   "id": "agri-1",
+   "background": "농기계업체 대동의 회생절차 신청으로 인해 봄 영농철 농기계 생산 및 수리 차질이 우려됨.",
+   "points": [
+    "농림축산식품부, 대동 경영위기 대응 전담조직(TF) 구성",
+    "농기계 생산 및 수리 자금 3,890억 원 조기 집행 예정",
+    "농협 및 민간수리업체를 활용하여 수리 차질 방지 대책 마련"
+   ],
+   "outlook": "봄 영농철 이전 농기계 수리망 구축 및 자금 집행 완료",
+   "why": "농민들의 영농 활동 및 농기계 수급 안정성에 영향",
+   "sources": [
+    "부산일보",
+    "싱글리스트",
+    "연합뉴스",
+    "이데일리"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2c1S3BzVldPeFRaLURVNGx0WXR4X2hTUzQ5bFRMV0E3ajBXb0hxY0MxM0lhbWNNRUtpcEdiVlRkOVpXOHlxNzN1RVJlXzl0QVVrdmhHU0V0QTd6TWNlZndZbVNneExYbGlpRzl3Y2JIR2UzdWM4WU9NTW5lRHhRVw?oc=5"
+   ],
+   "cand_titles": [
+    "대동 회생절차 신청에 농식품부 TF 가동…봄 영농철 농기계 수리 차질 막는다"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    15
+   ],
+   "headline": "농협경제지주, 적자 행진 농협하나로유통 흡수합병",
+   "id": "nh-2",
+   "background": "소매사업 경쟁력을 높이고 조직을 효율화하기 위해 구조 재편이 추진됨.",
+   "points": [
+    "농협경제지주가 농협하나로유통을 흡수합병함",
+    "합병 기일은 내년 1월 1일 자로 진행",
+    "12년 만에 두 조직이 하나로 통합되어 소매사업 재편"
+   ],
+   "outlook": "내년 1월 통합 조직 출범 및 소매사업 효율화 추진",
+   "why": "농협 유통 부문의 적자 해소 및 경영 효율성에 영향",
+   "sources": [
+    "OBS경인TV",
+    "굿데일리",
+    "논객닷컴",
+    "뉴시안"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hQVpia0JZVFpBWXVILVBGUnFib3dHeEMxSHJXQWs4S1pFWngyUjY0ek9wS1RkMkVKeUpkMVMxVjNCWTBOVFhKdjhLTUdFd2xpUlBtTlFDUk9jT19LRF9lUW5WSGVaQWFuekE?oc=5"
+   ],
+   "cand_titles": [
+    "농협경제지주, 하나로유통 흡수합병···소매사업 구조 재편"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "강호동 농협회장, 함안 겨울수박 피해농가 방문…재해자금 지원",
+   "id": "nh-3",
+   "background": "겨울 재해가 잇따라 발생한 가운데 바이러스 피해를 입은 농가 현장을 점검하기 위해 방문이 이루어짐.",
+   "points": [
+    "강호동 농협중앙회장이 경남 함안 겨울수박 피해 농가 현장 방문",
+    "피해 농가 복구를 위해 재해자금 1조 원 지원 약속",
+    "겨울철 잇단 재해 현장을 찾아 농가 지원 강화 조치"
+   ],
+   "outlook": "재해자금 집행 및 피해 농가 복구 작업 가속화",
+   "why": "피해 농가의 조속한 경영 회복과 농업 안정성에 영향",
+   "sources": [
+    "BBS불교방송",
+    "CNB뉴스",
+    "뉴스락",
+    "뉴스후플러스"
+   ],
+   "n_sources": 18,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Und4ckhuajc0N01qelNWNTJSTjBkNDdUOFFPT0VBTmhQVHFWOENNNWNwWldoZGNuZy1hREtVamNLYWM3X1NYWFJBODN3clJaTEVMVHhTbEg?oc=5"
+   ],
+   "cand_titles": [
+    "강호동 농협중앙회장, 함안 겨울수박 피해농가 방문…재해자금 1조원 지원"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    28
+   ],
+   "headline": "민주당 김민석, 조희대 대법원장 탄핵 주도 의원 총선 가점 시사",
+   "id": "politics-4",
+   "background": "조희대 대법원장 탄핵 정국 속에서 강경 대응 기조 및 징계 관련 발언이 나옴.",
+   "points": [
+    "김민석이 조희대 대법원장 탄핵을 주도한 의원들에게 총선 가점을 주겠다고 시사",
+    "탄핵 추진 및 징계 내홍 속에서 정면돌파 기조 전환 흐름",
+    "정치권 및 대학가에서 대법원장 탄핵 등을 둘러싼 규탄 결의 및 공방 확산"
+   ],
+   "positions": "박지원은 탄핵을 앞두고 당내 인사들에 대한 징계 조치의 필요성에 신중론을 제기함.",
+   "outlook": "국회 내 탄핵 추진 여부와 당내 평가 및 징계를 둘러싼 논란 지속",
+   "why": "정치권의 사법부 대응 방향 및 정당 내부 운영에 영향",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "시사IN",
+    "연합뉴스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE16eUZnOU4zaGdaRjIwWDNWcWFOUTNSTW9FRWI5X0hwWWtuand4Z3lyc3daRU1VVWJHY0Zad0hobk9ESzFHN1IwZy1vcWJIVThkb25rZ3dZQkdQdTFEeUZHMnk3VFZTWm1TQWc?oc=5"
+   ],
+   "cand_titles": [
+    "김민석, 조희대 탄핵 앞장선 의원에 “총선 가점” 시사"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37
+   ],
+   "headline": "60주년 맞은 CES 2027, AI 가전·로봇 기술 경쟁 본격화",
+   "id": "economy-5",
+   "background": "전 세계 첨단 기술 트렌드를 선보이는 CES 행사가 60주년을 맞아 개최를 앞두고 있음.",
+   "points": [
+    "중국 업체의 참전 확대 등으로 행사 규모 증가",
+    "두산로보틱스가 엔비디아와 협력해 AI 연마 로봇 최초 공개 예정",
+    "삼성SDS가 신규 RX 플랫폼 브랜드 첫 공개 예정",
+    "주요 키워드로 휴머노이드, AI 메모리, AI 안경 등이 부각됨"
+   ],
+   "outlook": "내년 1월 개최되는 CES 2027 본행사에서 각 기업 기술 각축전 전개",
+   "why": "글로벌 IT·가전 및 로봇 산업의 기술 발전 방향에 영향",
+   "sources": [
+    "Chosunbiz",
+    "MEDI:GATE NEWS",
+    "산업통상부",
+    "에너지경제신문"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVURZdmhXNTBvWDVOS18xRlJreGJ0emlRSHg5MWlyQ2hnNm9rZ0o1UlByU0JMWjRhQkpXREg1dVJpMG9kLUI3aVF4Y3lXZFZLYUZVQU1vUVU1VzZiSXRycTItM3Z5OGMxejJhNlIwLW8wdU1EVnFmcERvQ1FxYUhhelZ30gGWAUFVX3lxTE1tcmhseE9lWDF4ZnY2bHNSTGd4T2swMHNqR290MHRlbVB4elJaR1RsV3B2Zld6emVXUl9ZMW5fVi1mSEFiVjl2WHZadFBOdHNjTnNFUnV1bmFpTVBOdlNFOEJNZFh3ZnJKckRROXhCNFRJUTlVOGp2ZXFhN1N0NUNiTmhtdnJ5UGlreG5hV0ZvSDZNWloyZw?oc=5"
+   ],
+   "cand_titles": [
+    "60돌 맞은 CES 2027, 中 참전 확대에 판 커진다… AI 가전·로봇 기술 경쟁"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    40
+   ],
+   "headline": "키트루다 피하주사, 내년 1월부터 건강보험 급여 적용",
+   "id": "economy-6",
+   "background": "환자 편의성을 높인 면역항암제의 국내 도입과 접근성을 넓히기 위해 건강보험 적용이 추진됨.",
+   "points": [
+    "알테오젠 기술이 적용된 면역항암제 '키트루다SC'에 건강보험 급여 적용",
+    "투약 소요 시간이 기존 30분에서 1분으로 단축됨",
+    "약값은 기존과 동일하게 유지되며 한국MSD를 통해 공급"
+   ],
+   "outlook": "내년 1월부터 환자들의 실제 투약 및 건보 혜택 개시",
+   "why": "암 환자들의 치료 편의성 향상 및 의료비 부담 완화에 영향",
+   "sources": [
+    "Chosunbiz",
+    "MEDI:GATE NEWS",
+    "머니투데이",
+    "메디코파마"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbWRoUmJ1S2E3aTJaOTdhR3ZQOXhpR0oxZ1prSVJ2N2JzaTItRFJIRVAxNnFvTU50N0Ftanc4Z3JvcmROX29VSElxdGdUamFkMEZhZUVnZw?oc=5"
+   ],
+   "cand_titles": [
+    "투여 시간 30분서 1분으로…키트루다 피하주사, 내년 1월부터 급여 적용"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "트럼프 “대만은 중국의 일부” 발언…외교·지정학적 파장",
+   "id": "world-7",
+   "background": "트럼프 대통령의 대만 관련 발언이 외교적 파장을 일으키며 논란이 됨.",
+   "points": [
+    "트럼프 대통령이 “대만은 중국의 일부”라고 발언하여 외교적 논란 발생",
+    "공화당 의원들에게 칩 통제법으로 인해 중국의 대만 공격이 불가피하다는 문자 발송 보도",
+    "전 미 외교협회장으로부터 지정학적 실책이라는 비판 제기"
+   ],
+   "positions": "대만과의 기존 동맹 외교를 중시하는 측과 미국의 개입 축소를 주장하는 측 간의 시각 차이 존재",
+   "outlook": "미·중 관계 및 대만 해협을 둘러싼 지정학적 리스크 지속",
+   "why": "글로벌 증시 변동성 및 동아시아 안보 정세에 영향",
+   "sources": [
+    "KBS 뉴스",
+    "뉴스1",
+    "아시아투데이",
+    "연합인포맥스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcGxFeXlMZzc4NFpieGw5SkJEdEhRRFExbzAwNms4bUpSNndiQ1ZXQ3pfV2VRT3A3Sm5YXzhLdC1Pb0FTN2pNM3N4ZURPWm03N2x1bGJvTVo4YTNaTmRqWmZzU2MycTk0U1BZLUpNYTNJdk0yS0hWblpsTjhsWGZPM2JxQXg?oc=5"
+   ],
+   "cand_titles": [
+    "“대만은 중국의 일부”라는 트럼프… 동맹의 ‘레드라인’ 건드리다"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    51
+   ],
+   "headline": "젤렌스키 “우크라이나, 탄도미사일 자체 개발 역량 확보”",
+   "id": "world-8",
+   "background": "러시아와의 공방이 격화되는 가운데 우크라이나가 자체 방위력 증강 성과를 발표함.",
+   "points": [
+    "볼로디미르 젤렌스키 대통령이 탄도미사일 자체 개발 역량 확보를 공식화함",
+    "유럽 내 2번째, 세계에서 13번째 역량 보유국가라고 언급",
+    "자국산 미사일을 활용해 러시아 인프라 시설 등 타격 진행"
+   ],
+   "positions": "러시아 외무부는 우크라이나와의 영구 휴전은 없을 것이며 자국 이익 존중을 요구함.",
+   "outlook": "우크라이나의 자체 무기 체계를 이용한 공방 지속",
+   "why": "러시아·우크라이나 전쟁의 장기화 및 전면전 양상에 영향",
+   "sources": [
+    "KBS 뉴스",
+    "SBS 뉴스",
+    "뉴스1",
+    "조선일보"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcUk0SndPb2lubWhMTkJtQWoxOGt4SlpXazhQQkFwVF94Mm1ndTRiV0V0djR2TmRZTnBTcnctcTM5M21LTFpoZ0F3RTVNUlVENnpJ?oc=5"
+   ],
+   "cand_titles": [
+    "젤렌스키 \"탄도미사일 자체개발 역량 확보…유럽 2번째·세계 13번째\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    61
+   ],
+   "headline": "울산, ACL 우승 이끈 토니 포포비치 감독 선임 협상",
+   "id": "sports-9",
+   "background": "K리그 구단들의 외국인 사령탑 선임 흐름 속에서 울산이 새 감독 영입 절차를 밟고 있음.",
+   "points": [
+    "울산이 창단 첫 외국인 사령탑으로 토니 포포비치 감독 선임 협상 중",
+    "포포비치 감독은 호주 대표팀을 이끌고 월드컵 32강 진출을 달성한 경력 보유",
+    "호주 축구협회와 작별이 확정되었으며 K리그1 팀에서 감독직을 맡을 전망"
+   ],
+   "outlook": "계약 최종 합의 및 공식 발표 절차 진행",
+   "why": "K리그 구단들의 전력 강화 및 지도자 트렌드에 영향",
+   "sources": [
+    "뉴시스",
+    "매일경제",
+    "미주중앙일보",
+    "스포츠조선"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZMXh1ZWNfcnliRnpXWmRNb3BMUUhiMlpNLU1IRms0clR2NGliTE5xRWxmcUpFb2hyQXhMcjlKbUM4WGNESUhJM1BRb2I0dWRlZ2xNdkNBdVFobDlWU01ZbEZmYzNkTFFxXzVtZUVCeXNVcThMLVlDVEdnci1kdw?oc=5"
+   ],
+   "cand_titles": [
+    "[단독]'창단 첫 외국인 사령탑' 울산, 벤투 대항마로 'ACL 우승+월드컵 32강' 명장 토니 포포비치 선임 '협상'"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
