@@ -1,0 +1,187 @@
+{
+ "date": "2026년 12월 30일 (수)",
+ "one_line": "구제역 확산과 한파로 해맞이 행사 취소, 대내외 경제·정치적 현안 대립 지속",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    3
+   ],
+   "headline": "올해 수확기 쌀값 전년 수준 유지",
+   "id": "agri-0",
+   "background": "농식품부는 10월부터 12월까지 수확기 쌀값 동향을 집계하여 발표함.",
+   "points": [
+    "올해 수확기 쌀값은 20kg당 5만7614원을 기록함",
+    "지난해 수확기 수준과 비슷한 안정세를 유지함",
+    "농식품부가 쌀값 동향을 공식 발표함"
+   ],
+   "why": "쌀값 안정을 통해 농가 소득 및 식량 물가 예측력을 높임.",
+   "sources": [
+    "노컷뉴스",
+    "농수축산신문",
+    "뉴시스",
+    "데일리안"
+   ],
+   "n_sources": 10,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4ZDFSak9fYnFweWFVLWpESzMyRkI4dE9SbmxUNGtjeUxLa3kwVXhpOXlHcl8wcTVOMDdZVW9rUDFUS2IwNFpqU0pjUGlYNndGM1E?oc=5"
+   ],
+   "cand_titles": [
+    "올해 수확기 쌀값 20kg당 5만7614원…전년 수준 안정세 유지"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "강호동 농협회장, 겨울수박 피해 점검",
+   "id": "nh-1",
+   "background": "겨울수박 바이러스 피해가 발생한 농가를 대상으로 현장 점검과 지원 대책이 논의됨.",
+   "points": [
+    "강호동 농협중앙회장이 함안 겨울수박 피해 현장을 방문함",
+    "바이러스 피해 농가를 점검하고 지원을 약속함",
+    "재해 복구에 6435억 원을 지원할 계획임",
+    "모든 복구책을 동원해 총력 지원할 방침임"
+   ],
+   "outlook": "재해 복구 예산 집행 및 피해 농가 지원 추진",
+   "why": "농가 재해 피해 복구를 신속히 지원해 영농 안정을 도모함.",
+   "sources": [
+    "Korea IT Times",
+    "PRESS9",
+    "경남도민일보",
+    "경향신문"
+   ],
+   "n_sources": 19,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTZFFIRTBSS283SldwOXZvanhTWEV0ZHFhWm9WMGY1RUZXX2tiOVQ2ZjlNam9PaFgybktkVWIyVkhKTnhRUC1hSEtENU4zTHB4RE00UEg0UVhnLUtVTDVUaG5yc3ZQZlRaSEZv0gFvQVVfeXFMTW1fbGNKNkNRN01CZFRfZEdXTHlyNnRVckFGOTZNYjFOU3FCak1wU0dGNHRzZDFzTk4zNmZWUnZEV3kyMzBOT0w1WU9qSlBZLUs4YnN0NTBTSjZYWHNBNVdiWHpSYXBkWENsYzI3bUlj?oc=5"
+   ],
+   "cand_titles": [
+    "강호동 농협중앙회장, 겨울수박 피해 현장 점검…“재해 복구에 6435억 지원”"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    27
+   ],
+   "headline": "헌재, 조희대 대법원장 측 심문",
+   "id": "politics-2",
+   "background": "헌법재판소에서 조희대 대법원장 관련 탄핵소추 사유를 심리하는 과정에서 공방이 벌어짐.",
+   "points": [
+    "헌재가 이재명 사건 검토 지시 주체에 대해 추궁함",
+    "조희대 대법원장 측은 이에 대해 답변이 불가하다고 밝힘",
+    "헌재는 대법원장의 계엄 위헌 공표 의무 등에 대해 국회 소추단에 추가 설명을 요구하고 6개 탄핵소추 사유별 보완을 요구함",
+    "與는 조희대 대법원장이 본안심리를 피하며 진실이 밝혀지는 것을 두려워하는지 지적함"
+   ],
+   "positions": "헌재가 국회 소추단에 사유 보완을 요구하고 조희대 대법원장 측을 상대로 송곳 질의를 이어간 가운데, 與는 조희대 대법원장의 본안심리 회피를 비판함",
+   "outlook": "헌재의 추가 설명 요구에 따른 국회 소추단 및 대법원장 측의 후속 대응",
+   "why": "사법부 수장 관련 탄핵 심판의 쟁점을 명확히 파악하는 계기가 됨.",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "동아일보",
+    "매일경제"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MczJpWF9udjZ3OXZvZm1KWElLejZlYzlnSHlxelI2bHZlamZOZ21ySldrTS01NnFVRUotakplMVJaaWY0TzBMeTJDekRxX0tSWGgteGczaC1WUdIBX0FVX3lxTE12QktVTndlQ3dLajdCSC1kOWVYYklFX21FZ2xxZHJYWFhUdXRWcDV3UDNBLTd6WGlpWWZKaENfcDFvS05FX3h5RzZvaldQbFlja1kxSnY1R3ByX1Z6ajZF?oc=5"
+   ],
+   "cand_titles": [
+    "헌재 “이재명 사건 검토 누가 지시했나”…조희대 측 “답변 불가”"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    47
+   ],
+   "headline": "코스피, 개인 매수세로 5200선 회복",
+   "id": "economy-3",
+   "background": "올해 마지막 거래일 뉴욕증시 하락 및 대외 악재 속에서도 국내 증시가 반등함.",
+   "points": [
+    "개인의 '사자' 매수세에 힘입어 코스피가 5200선을 회복하며 마감함",
+    "미국의 쿠바 공습과 AI 반도체 규제 우려가 있었음",
+    "배당락을 딛고 신재생·2차전지 종목이 급등함",
+    "코스피는 5238로 마감하고 코스닥은 3%대 급등함"
+   ],
+   "outlook": "연말 폐장 이후 새해 증시 흐름 및 대외 변수 영향 주시",
+   "why": "개인 투자자 중심의 매수세가 증시 하방 압력을 방어함.",
+   "sources": [
+    "MBC 뉴스",
+    "네이버페이 머니스토리",
+    "매일경제 마켓",
+    "머니투데이"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nQUlwaWMxZWk3Q01jc2hEemZkS3Jhd21fdUZVaEhscXhSeml5VmdnRWh5WEdyS1doMUVxMGdvdUkycDZiV05MNEhLWWZlNnhieTg4Znh5WWM2ODlQOU9JYW1tQ2JrLVZv0gFuQVVfeXFMTVVBR2cwcmRnbkwtaVNnR0tiU0wyVnVFU0RzSy1TanZCeU1oeXFpSzFFVzBVa09GRDk5Z0J0MExXcUhZOTZyTmFsbEsyQ3hZdDZTMUhYSnE2R1BWRmkwUXRURHU1YkFfVXlXTmpMOUE?oc=5"
+   ],
+   "cand_titles": [
+    "개미 '사자' 힘입어 코스피 5200선 회복… 美 쿠바 공습에도 1%대 ↑"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "러시아, 휴전 앞두고 우크라 공세 강화",
+   "id": "world-4",
+   "background": "새해 휴전 및 포로 교환 논의가 오가는 가운데 양측의 공방이 지속됨.",
+   "points": [
+    "러시아가 새해 휴전을 앞두고 우크라이나 공세를 강화해 최소 9명이 사망함",
+    "에너지시설 집중 공습과 독자 반격이 이어짐",
+    "러시아 외무부는 우크라이나와 영구 휴전은 없을 것이며 러시아 이익 존중을 요구함",
+    "트럼프는 러시아와 우크라이나의 새해 휴전 및 연내 포로 1400명 교환을 언급함"
+   ],
+   "positions": "러시아는 이익 존중과 영구 휴전 불가 입장을 고수하는 반면, 휴전 및 포로 교환 협상도 병행됨",
+   "outlook": "새해 휴전 이행 여부 및 포로 교환 진행 상황 주목",
+   "why": "국제 사회의 평화 노력과 실제 교전 상황 간의 간극을 보여줌.",
+   "sources": [
+    "Chosunbiz",
+    "JTBC",
+    "KBS 뉴스",
+    "Vatican News"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5"
+   ],
+   "cand_titles": [
+    "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    60
+   ],
+   "headline": "골든스테이트, 그린 내보내고 데이비스 영입",
+   "id": "sports-5",
+   "background": "NBA 구단 간 대형 트레이드를 통해 오랜 주축 선수가 이동함.",
+   "points": [
+    "골든스테이트가 드레이먼드 그린을 워싱턴으로 보냄",
+    "워싱턴으로부터 앤서니 데이비스를 영입하는 블록버스터 트레이드가 단행됨",
+    "그린, 포르징기스, 무디, 2032 픽이 워싱턴으로 이동함"
+   ],
+   "outlook": "새 팀에 합류한 선수들의 경기력 및 구단 전력 변화",
+   "why": "주요 선수들의 이적으로 리그 구단들의 전력 재편이 이루어짐.",
+   "sources": [
+    "매일경제",
+    "문화일보",
+    "스포츠조선",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKeG40LVVlRWMzWEd6RkoyVEpTOHZtbDUxZ25JZ19NNXJkM29Nb3FMV0ZHSnJ0Q1E4UFQ4aXAwWHpNem5id3M4RUdHUTFuQ3J1bHdqNEN0cG5sRWVNU0tFOVIxVUhGOG5HbWx6aDdOVDU?oc=5"
+   ],
+   "cand_titles": [
+    "“난 이곳에서 15년을 보냈다” ‘커탐그’ 완전 해체…벌써 거론되는 그린의 영구결번과 동상"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

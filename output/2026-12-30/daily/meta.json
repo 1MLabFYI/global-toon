@@ -1,0 +1,16 @@
+{
+ "slot": "daily",
+ "created": "2026-12-30T10:40:31.179870+09:00",
+ "files": [
+  "output/2026-12-30/daily/01.jpg",
+  "output/2026-12-30/daily/02.jpg",
+  "output/2026-12-30/daily/03.jpg",
+  "output/2026-12-30/daily/04.jpg",
+  "output/2026-12-30/daily/05.jpg",
+  "output/2026-12-30/daily/06.jpg"
+ ],
+ "format": "carousel",
+ "title": "구제역 확산과 한파로 해맞이 행사 취소, 대내외 경제·정치적 현안 대립 지속",
+ "publishable": true,
+ "grounded": false
+}

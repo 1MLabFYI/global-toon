@@ -1516,5 +1516,37 @@
   "status": "published",
   "media_id": "18114551729566173",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "daily",
+  "title": "구제역 확산과 한파로 해맞이 행사 취소, 대내외 경제·정치적 현안 대립 지속",
+  "link": "brief-2026-12-30-daily",
+  "headlines": [
+   "[농업] 올해 수확기 쌀값 전년 수준 유지",
+   "[농협] 강호동 농협회장, 겨울수박 피해 점검",
+   "[정치] 헌재, 조희대 대법원장 측 심문",
+   "[경제] 코스피, 개인 매수세로 5200선 회복",
+   "[국제사회] 러시아, 휴전 앞두고 우크라 공세 강화",
+   "[스포츠] 골든스테이트, 그린 내보내고 데이비스 영입"
+  ],
+  "cand_titles_dedupe": [
+   "헌재 “이재명 사건 검토 누가 지시했나”…조희대 측 “답변 불가”",
+   "개미 '사자' 힘입어 코스피 5200선 회복… 美 쿠바 공습에도 1%대 ↑",
+   "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+   "“난 이곳에서 15년을 보냈다” ‘커탐그’ 완전 해체…벌써 거론되는 그린의 영구결번과 동상"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4ZDFSak9fYnFweWFVLWpESzMyRkI4dE9SbmxUNGtjeUxLa3kwVXhpOXlHcl8wcTVOMDdZVW9rUDFUS2IwNFpqU0pjUGlYNndGM1E?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTZFFIRTBSS283SldwOXZvanhTWEV0ZHFhWm9WMGY1RUZXX2tiOVQ2ZjlNam9PaFgybktkVWIyVkhKTnhRUC1hSEtENU4zTHB4RE00UEg0UVhnLUtVTDVUaG5yc3ZQZlRaSEZv0gFvQVVfeXFMTW1fbGNKNkNRN01CZFRfZEdXTHlyNnRVckFGOTZNYjFOU3FCak1wU0dGNHRzZDFzTk4zNmZWUnZEV3kyMzBOT0w1WU9qSlBZLUs4YnN0NTBTSjZYWHNBNVdiWHpSYXBkWENsYzI3bUlj?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MczJpWF9udjZ3OXZvZm1KWElLejZlYzlnSHlxelI2bHZlamZOZ21ySldrTS01NnFVRUotakplMVJaaWY0TzBMeTJDekRxX0tSWGgteGczaC1WUdIBX0FVX3lxTE12QktVTndlQ3dLajdCSC1kOWVYYklFX21FZ2xxZHJYWFhUdXRWcDV3UDNBLTd6WGlpWWZKaENfcDFvS05FX3h5RzZvaldQbFlja1kxSnY1R3ByX1Z6ajZF?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nQUlwaWMxZWk3Q01jc2hEemZkS3Jhd21fdUZVaEhscXhSeml5VmdnRWh5WEdyS1doMUVxMGdvdUkycDZiV05MNEhLWWZlNnhieTg4Znh5WWM2ODlQOU9JYW1tQ2JrLVZv0gFuQVVfeXFMTVVBR2cwcmRnbkwtaVNnR0tiU0wyVnVFU0RzSy1TanZCeU1oeXFpSzFFVzBVa09GRDk5Z0J0MExXcUhZOTZyTmFsbEsyQ3hZdDZTMUhYSnE2R1BWRmkwUXRURHU1YkFfVXlXTmpMOUE?oc=5",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKeG40LVVlRWMzWEd6RkoyVEpTOHZtbDUxZ25JZ19NNXJkM29Nb3FMV0ZHSnJ0Q1E4UFQ4aXAwWHpNem5id3M4RUdHUTFuQ3J1bHdqNEN0cG5sRWVNU0tFOVIxVUhGOG5HbWx6aDdOVDU?oc=5"
+  ],
+  "dir": "output/2026-12-30/daily",
+  "status": "published",
+  "media_id": "18513447814097026",
+  "published_as": "carousel"
  }
 ]
