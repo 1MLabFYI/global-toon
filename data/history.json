@@ -1548,5 +1548,47 @@
   "status": "published",
   "media_id": "18513447814097026",
   "published_as": "carousel"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "daily",
+  "title": "구제역 확산과 고창 신림농장 악취 해결 등 농축산 현안 대책 추진됨",
+  "link": "brief-2026-12-31-daily",
+  "headlines": [
+   "[농업] 충주시 축산농가 모임 전면 금지…구제역 방역 총력",
+   "[농업] 농식품부, 농어촌 기본소득 내년 36개군으로 확대",
+   "[농협] 고창군, 신림 종돈장 125억에 매입 계약 체결",
+   "[농협] NH선물 신임 대표이사에 황종연 지주 부사장 선임",
+   "[정치] 공소청 수사 유예기간 종료…검사 직접수사권 폐지",
+   "[경제] 올해 소비자물가 2.7% 상승…고유가 여파 3년만 최고",
+   "[경제] 공정위, 네이버와 두나무 기업결합 최종 불허 결정",
+   "[국제사회] 美 국방부 \"中 서해 핵잠 기지 구축…미 표적지 증가\"",
+   "[국제사회] 김정은 \"트럼프에 호감, 한국은 무조건 배척\" 표명",
+   "[스포츠] 수원 삼성, '이을용 아들' 이태석·심상민 동시 영입"
+  ],
+  "cand_titles_dedupe": [
+   "검사들 사건 ‘직접 수사’에서 완전히 손 뗀다…공소청 분리 후 ‘90일 유예기간’ 종료",
+   "고유가에 올해 소비자물가 2.7% 상승…3년 만에 최고",
+   "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”",
+   "美국방부 \"中, 서해에 핵잠 기지 구축…미국 표적지 늘어\"",
+   "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\"",
+   "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9YU3pKejFySTJZTjNkSmVFeGt1RXlOTG83T0ZMNW5RR2ZaMjZiZjlVZXJOeDVEM1RuUk8zRzBxa0I4X2xNWmdadGVWVnJSWVZ2THgyd0xMVUdVUTFMbVNXOEoxMXJwbXhTWmdXYmt1bjNLdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FemtvS3JyYWY5U2FRaVp0M21OTThlSGFrVWJVZzlXV1dQMzJBX012YWNhS0lMOUJsX1lrVER0azc4eHV4bVllZHJCMWZpYjQ4aFB2aFBiYUpfcV9iN2RLddIBYEFVX3lxTE1FemtvS3JyYWY5U2FRaVp0M21OTThlSGFrVWJVZzlXV1dQMzJBX012YWNhS0lMOUJsX1lrVER0azc4eHV4bVllZHJCMWZpYjQ4aFB2aFBiYUpfcV9iN2RLdQ?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NHFfZm9sUjdqWXE1RDhNWXBoRmhmNFhjdzl6cnZDMXVzSzduWkZCREx1M2lrbnE2dWZEZm4tTnQwSFA0UlJMRElWbmd6WUtuU3RLczdWeC1GMS13MVhTaTdNNHNOTkp4Yjdj?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WeHlxZGVqMW4xWjUwRERtQ1dabF9OVk9WSUtyNXVnT0tMeTZkZDl5clp1N3BwVXFJcml6ZW1ZLUVyRDBoQmFjeWltS3c4aEZkNkJYSEhDcEwzZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MEpHZDdXZDRia0RSODJnbVo1b3dmVXAxQzdWUERyZm5uZ1hxNEtaekI0Y185eHRDLWp4UDJoWVRCSTJPRDlPZ2FmcHNoZ092Mjczc0Y0ZHNDZ9IBX0FVX3lxTE5yQU5lWDRIb01HaXB2bFhKMkx2dG1EU1dLZW1LaldhRU9WUTVFNG4zN25lcHlBVXhYdTB1RUdjYmNhdVhoVFlIVnhkMktSRzRuM0dMQTV6bU9jYUlHbmlR?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZmpTaHZCOVpSeUxLZWQxUF94ZXJmY0YybDNQMGpVUVg2ZGhCSlNlRmd3Rm8zODFlX2drUHhiWGxSdmowYzFUMEU4N2xyM0x0cGNPalBLQjh3OW5aVktLeQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yRWhvYkVBbENMZ2luaEIxWkgxR3ZvY3BBOS1vdzhydFlUb3RadXRBUDJrMENKTS1OMFZPUDgtSEdLMUVBZVpqb3doVWx6NU50SkpQSUtxam05UWxfdld5U01YLTMwUDQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXhMZ3lHWE02a3hlVnBvUmNQWEtiMmRJSEpNZ2hJMTNQelRMVG9JZUZjc1RWOUNUNDhGdEJ6eHlVNnFNVmJVNEFzWWpia2ZfNUQ1U2RGUUhfZDVQNW9HQmxR?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qRGxFcTBkOENfQWRxZktXQXFKU0RfWVI2SXFXalVTRTdXRGhmTlY1M2tReDlJaDFCUURha1hvY1dvcVhwZWxxdnhGb2R5RFh6WDVLc1BhUWhTdTA?oc=5"
+  ],
+  "dir": "output/2026-12-31/daily",
+  "status": "published",
+  "media_id": "18096258023263366",
+  "published_as": "carousel"
  }
 ]

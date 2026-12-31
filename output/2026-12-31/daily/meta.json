@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2026-12-31T10:21:57.852190+09:00",
+ "files": [
+  "output/2026-12-31/daily/01.jpg",
+  "output/2026-12-31/daily/02.jpg",
+  "output/2026-12-31/daily/03.jpg",
+  "output/2026-12-31/daily/04.jpg",
+  "output/2026-12-31/daily/05.jpg",
+  "output/2026-12-31/daily/06.jpg",
+  "output/2026-12-31/daily/07.jpg",
+  "output/2026-12-31/daily/08.jpg",
+  "output/2026-12-31/daily/09.jpg",
+  "output/2026-12-31/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "구제역 확산과 고창 신림농장 악취 해결 등 농축산 현안 대책 추진됨",
+ "publishable": true,
+ "grounded": false
+}

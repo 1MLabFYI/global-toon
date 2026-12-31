@@ -1,0 +1,308 @@
+{
+ "date": "2026년 12월 31일 (목)",
+ "one_line": "구제역 확산과 고창 신림농장 악취 해결 등 농축산 현안 대책 추진됨",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0
+   ],
+   "headline": "충주시 축산농가 모임 전면 금지…구제역 방역 총력",
+   "id": "agri-0",
+   "background": "구제역 확산 우려가 커지자 충주시와 영암군 등 주요 지자체가 유입 차단 방역 조치에 돌입함.",
+   "points": [
+    "충주시, 구제역 확산 막기 위해 관내 축산농가 모임 및 방문 전면 금지 조치 시행",
+    "축산농가 간 전파 연결고리 차단을 목표로 현장 방역 관리 강화",
+    "전남 영암군은 구제역 유입을 막기 위해 30일 축산농가 대상 일제소독 진행",
+    "지자체별 소독 및 차단 방역 집중으로 바이러스 확산 방지에 총력"
+   ],
+   "outlook": "방역 조치 이행 여부 점검과 함께 지자체별 추가 유입 차단 대책이 이어질 전망",
+   "why": "농가 간 접촉을 차단해 지역 내 축산업 피해 확산을 최소화하려는 조치임",
+   "sources": [
+    "국제뉴스",
+    "굿모닝충청",
+    "뉴스1",
+    "뉴스워커"
+   ],
+   "n_sources": 15,
+   "links": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9YU3pKejFySTJZTjNkSmVFeGt1RXlOTG83T0ZMNW5RR2ZaMjZiZjlVZXJOeDVEM1RuUk8zRzBxa0I4X2xNWmdadGVWVnJSWVZ2THgyd0xMVUdVUTFMbVNXOEoxMXJwbXhTWmdXYmt1bjNLdw?oc=5"
+   ],
+   "cand_titles": [
+    "\"구제역 확산 차단\" 충주시, 축산농가 모임 전면 금지"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    5
+   ],
+   "headline": "농식품부, 농어촌 기본소득 내년 36개군으로 확대",
+   "id": "agri-1",
+   "background": "무주군 등 선도 지역에서 인구 유입 효과가 확인되자 정부가 사업 규모를 확대하기로 결정함.",
+   "points": [
+    "송미령 농림축산식품부 장관, 무주군 농어촌 기본소득 현장 방문해 운영 점검",
+    "무주군은 농어촌 기본소득 지급 이후 인구가 729명 증가하며 선도 지역으로 주목받음",
+    "송 장관, 현장 점검에서 농어촌 기본소득을 내년 36개군으로 확대 추진하겠다고 발표",
+    "지방 소멸 위기 대응과 농촌 정주 여건 개선 효과 지속 점검 방침"
+   ],
+   "outlook": "내년 중 36개 대상 지자체 선정 및 기본소득 지급 실행 절차가 본격화될 예정",
+   "why": "농촌 소멸 지역 주민의 소득을 보장해 인구 감소를 막는 복지 모델로 평가됨",
+   "sources": [
+    "SK브로드밴드 회사소개",
+    "글로벌뉴스통신GNA",
+    "연합뉴스",
+    "전북투데이"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FemtvS3JyYWY5U2FRaVp0M21OTThlSGFrVWJVZzlXV1dQMzJBX012YWNhS0lMOUJsX1lrVER0azc4eHV4bVllZHJCMWZpYjQ4aFB2aFBiYUpfcV9iN2RLddIBYEFVX3lxTE1FemtvS3JyYWY5U2FRaVp0M21OTThlSGFrVWJVZzlXV1dQMzJBX012YWNhS0lMOUJsX1lrVER0azc4eHV4bVllZHJCMWZpYjQ4aFB2aFBiYUpfcV9iN2RLdQ?oc=5"
+   ],
+   "cand_titles": [
+    "송미령 장관, 무주서 기본소득 점검…\"내년 36개군으로 확대\""
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12
+   ],
+   "headline": "고창군, 신림 종돈장 125억에 매입 계약 체결",
+   "id": "nh-2",
+   "background": "고창군 주민들의 30년 숙원이었던 신림 종돈농장의 악취 민원을 해소하기 위해 매입 계약이 성사됨.",
+   "points": [
+    "고창군, 종돈개량사업소 신림농장과 125억 원 규모 매매계약 공식 체결",
+    "30년간 지속돼 온 축산 악취 관련 집단 민원 해결의 첫걸음 마련",
+    "농협 측과의 매매 협상을 매듭짓고 농장 부지 인수 절차 돌입",
+    "부지 정리와 후속 활용 방안 마련을 통해 정주 환경 개선 추진"
+   ],
+   "outlook": "부지 잔금 지급 및 시설 철거 등 세부 정비 작업이 순차적으로 진행될 예정",
+   "why": "오랜 주민 숙원인 축산 악취를 해소하고 군민 생활 여건을 획기적으로 개선함",
+   "sources": [
+    "로컬투데이",
+    "브레이크뉴스 전북",
+    "시사의창",
+    "이로운넷"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NHFfZm9sUjdqWXE1RDhNWXBoRmhmNFhjdzl6cnZDMXVzSzduWkZCREx1M2lrbnE2dWZEZm4tTnQwSFA0UlJMRElWbmd6WUtuU3RLczdWeC1GMS13MVhTaTdNNHNOTkp4Yjdj?oc=5"
+   ],
+   "cand_titles": [
+    "고창군, 신림 종돈농장 매매계약 체결…30년 악취 민원 해결 눈앞"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    15
+   ],
+   "headline": "NH선물 신임 대표이사에 황종연 지주 부사장 선임",
+   "id": "nh-3",
+   "background": "NH선물이 파생상품 중개 역량 강화와 금융 경쟁력 제고를 위해 신임 사령탑을 공식 선임함.",
+   "points": [
+    "NH선물, 신임 대표이사로 황종연 농협금융지주 부사장 선임 의결",
+    "황종연 신임 대표는 전 농협 충북본부장을 역임한 금융 전문가",
+    "황 대표는 2027년 1월 4일 공식 취임해 본격 임기를 시작할 예정",
+    "신임 대표 체제 하에서 파생상품 중개 경쟁력 강화에 박차를 가할 방침"
+   ],
+   "outlook": "2027년 1월 4일 취임식을 갖고 조직 쇄신과 신규 영업 전략 실행에 착수함",
+   "why": "농협 계열 금융사의 리더십 교체로 파생상품 시장 내 중개 경쟁력을 높이려는 목적",
+   "sources": [
+    "농민신문",
+    "뉴스포스트",
+    "뉴스핌",
+    "데일리팝"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WeHlxZGVqMW4xWjUwRERtQ1dabF9OVk9WSUtyNXVnT0tMeTZkZDl5clp1N3BwVXFJcml6ZW1ZLUVyRDBoQmFjeWltS3c4aEZkNkJYSEhDcEwzZw?oc=5"
+   ],
+   "cand_titles": [
+    "NH선물, 황종연 신임 대표 선임"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    28
+   ],
+   "headline": "공소청 수사 유예기간 종료…검사 직접수사권 폐지",
+   "id": "politics-4",
+   "background": "공소청 분리 이후 90일간 부여됐던 직접 수사 유예기간이 만료되며 형사사법체계가 개편됨.",
+   "points": [
+    "공소청 분리에 따른 '90일 직접 수사 유예기간' 만료로 검사 직접수사권 최종 소멸",
+    "검찰청은 설립 78년 만에 공식 폐지되며 기소 중심 체제로 재편",
+    "'노태우 비자금' 등 검찰이 진행하던 직접수사 사건은 중대범죄수사청(중수청)으로 이송",
+    "이정현 검찰총장 후보자는 과거 대북송금 수사에 대해 사과하며 막중한 책임감 표명"
+   ],
+   "outlook": "중수청과 경찰의 직접수사 역량 검증 및 새로운 사법체계 안착이 핵심 과제로 부상",
+   "why": "기소와 수사가 완전히 분리되며 수사 주체가 검찰에서 중수청과 경찰로 전면 이동함",
+   "sources": [
+    "KBS 뉴스",
+    "경기일보",
+    "경향신문",
+    "동아일보"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MEpHZDdXZDRia0RSODJnbVo1b3dmVXAxQzdWUERyZm5uZ1hxNEtaekI0Y185eHRDLWp4UDJoWVRCSTJPRDlPZ2FmcHNoZ092Mjczc0Y0ZHNDZ9IBX0FVX3lxTE5yQU5lWDRIb01HaXB2bFhKMkx2dG1EU1dLZW1LaldhRU9WUTVFNG4zN25lcHlBVXhYdTB1RUdjYmNhdVhoVFlIVnhkMktSRzRuM0dMQTV6bU9jYUlHbmlR?oc=5"
+   ],
+   "cand_titles": [
+    "검사들 사건 ‘직접 수사’에서 완전히 손 뗀다…공소청 분리 후 ‘90일 유예기간’ 종료"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    37
+   ],
+   "headline": "올해 소비자물가 2.7% 상승…고유가 여파 3년만 최고",
+   "id": "economy-5",
+   "background": "국제 유가 급등과 석유류 가격 상승세 영향으로 연간 소비자물가 상승 폭이 3년 만에 최대를 기록함.",
+   "points": [
+    "올해 연간 소비자물가지수 2.7% 상승해 3년 만에 최고치 기록",
+    "12월 소비자물가는 전년 동월 대비 2.9% 올라 물가 상방 압력 지속",
+    "충북 지역 연간 물가상승률은 3.0%를 기록하며 3년 만에 3%대로 재진입",
+    "석유최고가격제 시행이 없었다면 연간 상승률이 3.2%에 달했을 것으로 분석"
+   ],
+   "outlook": "고유가와 물가 불안 요인이 이어지며 새해 초에도 서민 가계 부담이 이어질 우려",
+   "why": "석유류 급등으로 생산·물류 비용이 동반 상승해 전반적인 가계 장바구니 부담이 가중됨",
+   "sources": [
+    "KBC광주방송",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "www.hidomin.com"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZmpTaHZCOVpSeUxLZWQxUF94ZXJmY0YybDNQMGpVUVg2ZGhCSlNlRmd3Rm8zODFlX2drUHhiWGxSdmowYzFUMEU4N2xyM0x0cGNPalBLQjh3OW5aVktLeQ?oc=5"
+   ],
+   "cand_titles": [
+    "고유가에 올해 소비자물가 2.7% 상승…3년 만에 최고"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    44
+   ],
+   "headline": "공정위, 네이버와 두나무 기업결합 최종 불허 결정",
+   "id": "economy-6",
+   "background": "플랫폼 시장과 가상자산 업계 선두 기업 간 결합에 따른 독과점 부작용을 이유로 당국이 제동을 걺.",
+   "points": [
+    "공정거래위원회, 네이버와 가상자산 거래소 두나무 간 합병 불허 결정",
+    "포털과 가상자산 1위 플랫폼 간 결합 시 발생할 시장 독과점 우려를 이유로 제시",
+    "빅테크 규제로 인해 양 사의 통합 시너지 추진 전략 수정 불가피",
+    "해외 플랫폼과 코인 업계의 합종연횡 흐름 대비 국내 규제 강화 현실 확인"
+   ],
+   "outlook": "네이버와 두나무는 대체 협력 모델 및 각자도생 중심의 신사업 전략 재정비 예상",
+   "why": "거대 플랫폼의 지배력 확장이 차단되며 가상자산 및 IT 결합 생태계 확장에 제동이 걸림",
+   "sources": [
+    "Chosunbiz",
+    "KBS 뉴스",
+    "서울경제",
+    "아시아경제"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5"
+   ],
+   "cand_titles": [
+    "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "美 국방부 \"中 서해 핵잠 기지 구축…미 표적지 증가\"",
+   "id": "world-7",
+   "background": "미국 국방당국이 중국의 서해 일대 해군력 확충과 대만 침공 역량 강화 움직임을 공개 경고함.",
+   "points": [
+    "미 국방부(전쟁부), 중국이 서해 일대에 핵잠수함 기지를 구축 중이라고 발표",
+    "중국의 핵잠 기지 구축으로 미국 본토를 겨냥한 군사적 타깃 표적지가 증가했다고 설명",
+    "중국의 군사력 강화와 작전 확대가 대만 침공 역량을 높이고 역내 위기를 키운다고 지적",
+    "전문가들은 중국의 대만 침공 시 애플·엔비디아 등 글로벌 증시에 직격탄이 될 것으로 경고"
+   ],
+   "outlook": "서해 및 대만 해협을 둘러싼 미·중 간 해상 전력 대치와 감시 태세가 한층 고조될 전망",
+   "why": "한반도 인근 서해가 미·중 전략 자산 대치의 최전선으로 떠오르며 안보 긴장이 심화됨",
+   "sources": [
+    "VOA 한국어 홈페이지",
+    "경향신문",
+    "서울신문",
+    "연합뉴스TV"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yRWhvYkVBbENMZ2luaEIxWkgxR3ZvY3BBOS1vdzhydFlUb3RadXRBUDJrMENKTS1OMFZPUDgtSEdLMUVBZVpqb3doVWx6NU50SkpQSUtxam05UWxfdld5U01YLTMwUDQ?oc=5"
+   ],
+   "cand_titles": [
+    "美국방부 \"中, 서해에 핵잠 기지 구축…미국 표적지 늘어\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    55
+   ],
+   "headline": "김정은 \"트럼프에 호감, 한국은 무조건 배척\" 표명",
+   "id": "world-8",
+   "background": "북한 지도부가 미국 차기 대통령과의 친분을 언급하면서도 한국에 대한 대화 전면 거부 입장을 천명함.",
+   "points": [
+    "김정은 북한 국무위원장, 트럼프에 여전히 좋은 감정을 갖고 있다고 발언",
+    "한국 정부를 향해서는 '무조건적 배척' 입장을 밝히며 통미봉남 기조 노골화",
+    "미국을 향해 '불량배'라 비판하며 미국의 쿠바 공격 등을 계기로 핵보유 의지를 다짐",
+    "미국 측은 북한의 완전한 비핵화 원칙을 재확인하며 대화 용의가 있음을 표명"
+   ],
+   "outlook": "트럼프 행정부 출범 후 북·미 직거래 탐색과 남북 대화 장기 단절 구도가 심화될 전망",
+   "why": "한국 정부를 대화 상대에서 배제하고 미·북 정상 간 담판을 우선하겠다는 전략임",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "VOA 한국어 홈페이지"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXhMZ3lHWE02a3hlVnBvUmNQWEtiMmRJSEpNZ2hJMTNQelRMVG9JZUZjc1RWOUNUNDhGdEJ6eHlVNnFNVmJVNEFzWWpia2ZfNUQ1U2RGUUhfZDVQNW9HQmxR?oc=5"
+   ],
+   "cand_titles": [
+    "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\""
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    66
+   ],
+   "headline": "수원 삼성, '이을용 아들' 이태석·심상민 동시 영입",
+   "id": "sports-9",
+   "background": "이정효 감독 체제의 수원 삼성이 측면 수비 강화를 위해 국가대표급 자원들을 대거 수혈함.",
+   "points": [
+    "수원 삼성, 이을용의 아들이자 유럽 진출 1년 만에 복귀한 이태석 공식 영입",
+    "이태석은 이정효 감독의 적극적인 러브콜을 받고 수원 이적을 결정",
+    "울산 HD를 떠난 풀백 심상민도 이정효 감독과의 인연으로 수원에 합류",
+    "강준혁 영입에 이어 이태석·심상민을 더하며 수원 측면 수비 라인업 대대적 재편"
+   ],
+   "outlook": "새로 합류한 풀백진을 바탕으로 이정효 감독의 동계 전지훈련 전술 구상이 본격화됨",
+   "why": "공격적인 풀백 자원을 보강해 이정효 감독 특유의 전술 완성도를 끌어올리려는 행보",
+   "sources": [
+    "KBS 뉴스",
+    "OhmyNews",
+    "경기일보",
+    "미주중앙일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qRGxFcTBkOENfQWRxZktXQXFKU0RfWVI2SXFXalVTRTdXRGhmTlY1M2tReDlJaDFCUURha1hvY1dvcVhwZWxxdnhGb2R5RFh6WDVLc1BhUWhTdTA?oc=5"
+   ],
+   "cand_titles": [
+    "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}
