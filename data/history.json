@@ -1590,5 +1590,61 @@
   "status": "published",
   "media_id": "18096258023263366",
   "published_as": "carousel"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "daily",
+  "title": "새해 첫날 역대 최대 수출 달성과 일몰법 극적 통과 속 각계 쇄신 다짐",
+  "link": "brief-2027-01-01-daily",
+  "headlines": [
+   "[농업] 송미령 \"농정 대전환 체감·농협 개혁 속도\"",
+   "[농업] 구제역 확산에 전국 새해 해맞이 행사 줄취소",
+   "[농협] 강호동 \"지역농협 연체 감축·경영 안정 총력\"",
+   "[농협] 제주농협, 우박 피해 농가에 무이자 긴급자금 지원",
+   "[정치] 일몰 4시간 앞두고 지방세법 등 5건 국회 통과",
+   "[경제] 작년 수출 1조1931억 달러 사상 최대…세계 4위 전망",
+   "[경제] 서울 아파트 매매 5주째 하락·전셋값 상승 멈춰",
+   "[국제사회] 러·우 48시간 새해 휴전 돌입…역대 최대 포로 교환",
+   "[국제사회] 트럼프 이란 공습 검토설에 국제유가 WTI 6% 급등",
+   "[스포츠] 프로야구 FA 총액 1천억 돌파…김민혁 20억 kt 잔류"
+  ],
+  "cand_titles_dedupe": [
+   "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
+   "여야, 일몰법 처리 합의...필리버스터 52시간여만에 해제키로",
+   "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+   "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+   "한국 수출 1조2천억 달러 육박…역대 최대 기록 썼다",
+   "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다",
+   "젤렌스키 \"우크라는 상처입은 암사자…러는 독수리인 척하는 닭\"",
+   "국제유가, 트럼프 이란공습 재개 검토설에 급등…WTI 6%↑",
+   "프로야구 ‘FA 1000억 시대’ 열렸다"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YaWpvQmd1bjJHZWhEZkx0bGxlT1l5ZFltaG9UNzhUbTJJM0JWYUM0RzE5ZXA1S2lMUlNZenV5dUdkQktXRlFaVXFibGpPa2VHM1djYUZnWFJnUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93cjZqZEpORlRIQVg4YkRpcmRfZWM2VmpDRkF4bmlNYTFGS3JrU1Q2YU1SeERqb21xT1NNaUhMZUV6RzFCNkdVb3djaUcyaldhbUNBeg?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZzVZWFctdnU5R09mVGhYMFluYVRZM2tOY1FyMWRQWVJGVzJhRy0tTkZ0VFJoTTRHS3daQlJpU2E1QzVVLUxnbXIzUGhfMUdfR0tDbEJaczBtRzZVbC1HZdIBeEFVX3lxTE9hdFFCcG5SaEpKWWxyRG80NUNIZ1pYamZ3aXlkUnBHd3JJQkJkeHJJNXRjRm1qMk9fNTJVNnFjTm9fOVhCcDBrRmk4VExqb3pRc3RJdFJDVGpZUVJyMy10TWxWN2hWQWFER3I0V2FVcFRfNlVYUVFZUg?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DaXdMNW0zUFFjY1FFTHFPWGJvUGQyZTcxM3RMNGFiT3ZtUjlCSjdiM1VHNFZEajlZSWxKUEptQmF4MlBGdWFQVGx6ejI5Um5ZQU14TFZfQnNNU2V0QWlNaEZUZkJQakFybkR3?oc=5",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQWdHRWhsX0plNVBkbFBqWG1zU250VG9Dc0hMWkdqdjJGc1BzbWFWYWtoYlhFanlIbE42Q1I0XzBSNVdzMXhYT094MDVYVUxlS3kyQnNySWFodEh4SzZJYl9fRzJSMWp5ZGc?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10MlVaemdjYVBZNUhVVUVMQ2hXU0x3aVhvVGZKLWN3N0puT0NoRU5lMTViTmdXOWNFbWxFQTNfSUNZanpVdnR3X0FSNWtNTXljOUhJaUppTGE2Zw?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zRGVtcHdPcGRfcGxyQjhSQzVsNU0zM3VZTVFTSmdFa0lOMWswXzhLVHUwVC1fUUdyUmEtd1dzTkdHVkRvVFRGVmJYd2pKZlBpQmJ0Q2Y4UU5NVFRXWWhwNUY1YS1adGRMWUdIREtGYjRsTHPSAXdBVV95cUxOaUxIcmljRldMX1Rvc280V2VQTG9iVUhBNnozaFdxejRjOElqSENRSllvOXM0VDRCOE9TYWtoaEVTTFVDSEo0SVMxWGp6eW9jZUV1TTVoeWg4c3pyLVY5OGk2RWVqakxoeml1djk3V3ZXRkg2UWhtSQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LSkt4WmRlak5EYXJpTEQ1dkpUaHVraVlpNlkzT3pUXzNVcHlVWkZWdFpyWHJoTnN1dzdfWTF2SVUwWks5SlVvTF9GV09vc1hQdk1pVA?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuYUdhVHd3M3cwZXBJMVBzLV9MX0FqR0F4TEUwVHQtbXFKX0lMb2IyUXZYU2lSem12d2ptNHcwbkZBMlpwbjB4SHNXamtjSHFEQkdJU2ZiYmlDcnZzdW40V3VDQU1nTVlJcHotR1I0SQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hV2JpeEJXa1M4T1czOVlXSXEwcXhSMmYzcnlyTkI2TEFweEJyaXBsakx2ZklFTkQxOGVYS0FtVmhmd3NWbExoTnRkVDJNOTRxTndlcTQ2eEZ2UkU?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSWxYbVBkT2JoNVhJT1FMUzdJLWJ4X2pZSjZQLWQzUkNnNU1YRHBhRk4xLWhQUnVpcjZMVUpUVnpkd3hLUGc5Q0RvX0dRUU1UMHhkdW0wWnliQTZGZExPamQtTFFDRlgzWEVB0gFvQVVfeXFMT3lSNjBRZl9ZR3ZGbS1zSkp1NjZDSTd3MnFFN0hxMEVCQkRYek5aR3BraEpDdE1iajhtV19Rc0VaQ1REMm11U1o0TnNhd0JlLVJ3MDREc19nbHliOTZIelFUaXBoQ0JxUXpTb2l5SjFN?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LR09BMlFpSjlwRWRnUWhZRXJFcGJKTmFPN0I4ZmVMMlhrZEFmQjhRN0VTY2ZScWNkRk9GVG9xR3daX3R6dS1NOUF3eWxMNjh4T2M0X0xDcjBMeGozcFFGa1hIVUlGTE1qeEx4UkZn?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTGVaZVJvYUF0SUxCdEREVTZHSEc2eTN6UGlWbGhhbng3VFRzd1hQSWZHaXRQYTZ2Uzg3dnduQmMwSFpBQXR1MW5vRVVSeklmUWdWYmEtUW5nS0HSAWBBVV95cUxQeVczOXUyc19NbHE2WjZGbXdiSk52c3Y5cjE2V3hhVWFrUXppQVpSaEx6ZzhZWnMtSU5MMVdQc0dHQWZ0c0MwMV9jWkRBVXhfOXhuLVVQNWhZMEZGbHk5QWI?oc=5",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2JyRk9IaUlKbmExZzh4UFZFTjRKMDlVNFN3MGhTOU9xVlZNbFM5eHE4a29QNlFiMkJPTnhmYk5zM3dKUzdkdW50b0FWWi1aNl9OeDFPd1FxeE9DZ3Y2R3hzdW1fR3ZQczFwYW82eFFzdXNsMC1GNlNsVWpBelVEeVlmNXFuUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KRGhVOW5PTUt2NHpiN2xMOUZSTWE5TGRtUlNHbl9qMjFnOUxBUmR0SHFMXzB5QnNhLWpPVi10Ri1CWUNTN2FnTWkxZTlzendTRXFTSzlrSjBDeEXSAWBBVV95cUxNRkJBUjZMUWFXelBJUEhzQUpCREhpaFNzc0IzRUJkX05lR2FEWm1IeTZJNlljbjBKM205d0pEd2xIN3BkcnVlRERKVVZIQW94WTlEUEpMY2xMU2prSmd4dzI?oc=5",
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDR0pUVGJMV2lrOV9VeFJUQ3RhbGowQm9FaEltTlB3YkI5dFFMS21DQlA1bXVuSjVydDlRZ3hudGdodlBtTEdINkloTXJYZEx1LWc?oc=5",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUaklERFVXSUUwTDdmUEhpTDVuejJiZGlpWVp4aGtVSkp5UjlrUXpWelFQZ0xVZW5GSkhLQUNVVXR0dUJCQ0NPRFVoYndVeHJQVDE1Rg?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcV9GU0xCZ3hlRHZDNDdHakpuSnhPNl9TUXRLY2M0bEJVbFdXcmplWjZ1c25BYkhDWkFXYl9wNFJGZThHWVVRVk4wQWxfUzVCdkp5NDV1MThaaVNDUmsteWJB?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95UVZZd1QwVmhJdHJvT3dWQVNQalIxSVNfc2lwMWJrN2FvaFhBZHdIaEhkbHpfNUxqdWFBZmdWc2JkUm9maUhZbzhza1l1Rm02azlmcFQ5MEhQVUnSAWBBVV95cUxPa3FSSmJqc0FtUEZuazN1NmdrLUIzUjQweVROT3FVcHJ6dFU3VXczUUpkU2lVSGRaSC1MUWZVYWtRMnI3N3ppRmdRX3AtS205ZU5iemtJc3JlTXJWNE9ZaEY?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUndEZ3BISnZWMnkyb2RBbVVubjJlQjYtV0VhT0pSTTkzeWRmSzM0ZXRuMDBuY0E2Y2JWRHlRcnM0U3Q1d0xyYVREQVdZYWViSGpVR1VmTktlUHBTcm5yODJkS09YZ0E?oc=5",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dmlBTFRMSF9QTVh3RnhsNXY4RGw2V1FOSEpwYndTdTA0ajF5Q3A2VmRDR3V5bjdaMllFXzZpekQ0VWFCNHFVQ2VrcVc0aGxSMHR0SVo3Q2JkQVFZcFVBOF9xYmhicHRPY2hmc3Z4bXh2ZmtH0gFmQVVfeXFMTU9nSkd6a1BsZ2EwLXBSVEs2VURGT0o5SFBfSGJZbzlDVUhLVTVuTUlvS1kzbDNDYlF1LU40cElEc1FkVjFHaS1Kb0lvR2VHa1VtU3VPVS13ak9nRlpIZzBJV0RKWUdR?oc=5"
+  ],
+  "dir": "output/2027-01-01/daily",
+  "status": "published",
+  "media_id": "18147071389713749",
+  "published_as": "carousel"
  }
 ]

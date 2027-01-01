@@ -1,0 +1,352 @@
+{
+ "date": "2027년 1월 1일 (금)",
+ "one_line": "새해 첫날 역대 최대 수출 달성과 일몰법 극적 통과 속 각계 쇄신 다짐",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "headline": "송미령 \"농정 대전환 체감·농협 개혁 속도\"",
+   "id": "agri-0",
+   "background": "송미령 농식품부 장관이 신년사를 통해 농정 대전환의 결실을 농업 현장에서 체감하도록 하겠다고 밝힘.",
+   "points": [
+    "농어촌 기본소득 지급 대상 지역을 36개 군으로 대폭 확대 추진함.",
+    "농협 2차 개혁에 속도를 내고 농가 소득·경영 안전망을 강화함.",
+    "기후위기 대응과 식량안보 강화 방안을 중점 추진 과제로 제시함.",
+    "농지 조사 후속 조치가 현장 영농 활동에 지장을 주지 않도록 관리함.",
+    "동물복지 수준을 높이기 위한 동물복지기본법 제정을 추진하기로 함."
+   ],
+   "outlook": "농어촌 기본소득 확대와 농협 개혁 과제를 새해부터 본격적으로 추진할 예정임.",
+   "why": "농가 소득 기반을 넓히고 농협 혁신으로 농업인의 실질적 혜택이 강화됨.",
+   "sources": [
+    "BBS불교방송",
+    "Chosunbiz",
+    "https://www.entv.kr/",
+    "국악타임즈"
+   ],
+   "n_sources": 26,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YaWpvQmd1bjJHZWhEZkx0bGxlT1l5ZFltaG9UNzhUbTJJM0JWYUM0RzE5ZXA1S2lMUlNZenV5dUdkQktXRlFaVXFibGpPa2VHM1djYUZnWFJnUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93cjZqZEpORlRIQVg4YkRpcmRfZWM2VmpDRkF4bmlNYTFGS3JrU1Q2YU1SeERqb21xT1NNaUhMZUV6RzFCNkdVb3djaUcyaldhbUNBeg?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZzVZWFctdnU5R09mVGhYMFluYVRZM2tOY1FyMWRQWVJGVzJhRy0tTkZ0VFJoTTRHS3daQlJpU2E1QzVVLUxnbXIzUGhfMUdfR0tDbEJaczBtRzZVbC1HZdIBeEFVX3lxTE9hdFFCcG5SaEpKWWxyRG80NUNIZ1pYamZ3aXlkUnBHd3JJQkJkeHJJNXRjRm1qMk9fNTJVNnFjTm9fOVhCcDBrRmk4VExqb3pRc3RJdFJDVGpZUVJyMy10TWxWN2hWQWFER3I0V2FVcFRfNlVYUVFZUg?oc=5"
+   ],
+   "cand_titles": [
+    "“농정 대전환 성과 구체화로 현장서 결실 누리도록 할 것”…송미령 농식품부 장관 신년사",
+    "송미령 농식품부 장관 “농어촌 기본소득 36개군으로 확대⋯농협 2차 개혁 속도” [신년사]",
+    "[신년사]송미령 농식품부 장관 \"농업인 소득·경영 안전망 더욱 촘촘하게\""
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    7,
+    9,
+    10
+   ],
+   "headline": "구제역 확산에 전국 새해 해맞이 행사 줄취소",
+   "id": "agri-1",
+   "background": "전국적인 구제역 확산과 한파 등 기상 악화가 겹치며 지자체들이 새해맞이 행사를 잇따라 취소함.",
+   "points": [
+    "구제역과 AI 확산 차단을 위해 전국 해맞이와 제야의 타종 행사가 취소됨.",
+    "충북 보은군은 가축전염병 확산을 막고자 삼년산성 해맞이 행사를 취소함.",
+    "옥천군은 전염병 예방과 눈비 예보에 따라 9개 읍·면 해맞이 일정을 전면 취소함.",
+    "영동군은 강추위와 구제역 확산 우려로 타종식과 해맞이 행사를 모두 열지 않기로 함."
+   ],
+   "outlook": "가축전염병 전파 차단을 위해 당분간 지자체 방역과 이동 통제가 강화될 예정임.",
+   "why": "지역 축산 농가의 전염 피해를 막기 위해 대규모 신년 행사가 멈춰섬.",
+   "sources": [
+    "KBS 뉴스",
+    "미디어파인",
+    "보은신문",
+    "아주경제"
+   ],
+   "n_sources": 9,
+   "links": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DaXdMNW0zUFFjY1FFTHFPWGJvUGQyZTcxM3RMNGFiT3ZtUjlCSjdiM1VHNFZEajlZSWxKUEptQmF4MlBGdWFQVGx6ejI5Um5ZQU14TFZfQnNNU2V0QWlNaEZUZkJQakFybkR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQWdHRWhsX0plNVBkbFBqWG1zU250VG9Dc0hMWkdqdjJGc1BzbWFWYWtoYlhFanlIbE42Q1I0XzBSNVdzMXhYT094MDVYVUxlS3kyQnNySWFodEh4SzZJYl9fRzJSMWp5ZGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10MlVaemdjYVBZNUhVVUVMQ2hXU0x3aVhvVGZKLWN3N0puT0NoRU5lMTViTmdXOWNFbWxFQTNfSUNZanpVdnR3X0FSNWtNTXljOUhJaUppTGE2Zw?oc=5"
+   ],
+   "cand_titles": [
+    "구제역 확산 여파…해맞이 행사 잇따라 취소",
+    "충북 옥천군, 구제역 확산 예방·기상악화로 인한 눈비 예보로 9개 읍면 및 용암사 새해 해맞이 행사 모두 취소",
+    "새해 첫날 한파·강풍에 구제역까지…전국 해맞이 행사 잇단 취소"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    12,
+    13,
+    14,
+    15,
+    17,
+    19
+   ],
+   "headline": "강호동 \"지역농협 연체 감축·경영 안정 총력\"",
+   "id": "nh-2",
+   "background": "강호동 농협중앙회장이 신년사에서 지역농협 건전성 확보와 농업소득 증대를 핵심 과제로 제시함.",
+   "points": [
+    "새해 화두로 한 알의 낟알이 만 배가 된다는 '일립만배'를 제시함.",
+    "역대 최대치인 지역농협 연체채권을 '사즉생' 각오로 감축해야 한다고 주문함.",
+    "지역농협의 부실채권 매입을 확대하고 건전성 개선을 전폭 지원하기로 함.",
+    "'돈 버는 농업'으로 체질을 전환해 농업인 소득 증대에 역량을 집중함.",
+    "농업인과 국민이 현장에서 체감할 수 있는 실질적 혁신 결실을 강조함."
+   ],
+   "outlook": "지역농협 부실채권 인수와 연체율 감축 작업을 중심으로 건전성 개선에 집중할 전망임.",
+   "why": "지역농협 부실을 선제 차단해 농업인 소득 증대 지원 기반을 지키려는 조치임.",
+   "sources": [
+    "Naver Blog",
+    "글로벌경제신문",
+    "농민신문",
+    "뉴스1"
+   ],
+   "n_sources": 40,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zRGVtcHdPcGRfcGxyQjhSQzVsNU0zM3VZTVFTSmdFa0lOMWswXzhLVHUwVC1fUUdyUmEtd1dzTkdHVkRvVFRGVmJYd2pKZlBpQmJ0Q2Y4UU5NVFRXWWhwNUY1YS1adGRMWUdIREtGYjRsTHPSAXdBVV95cUxOaUxIcmljRldMX1Rvc280V2VQTG9iVUhBNnozaFdxejRjOElqSENRSllvOXM0VDRCOE9TYWtoaEVTTFVDSEo0SVMxWGp6eW9jZUV1TTVoeWg4c3pyLVY5OGk2RWVqakxoeml1djk3V3ZXRkg2UWhtSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LSkt4WmRlak5EYXJpTEQ1dkpUaHVraVlpNlkzT3pUXzNVcHlVWkZWdFpyWHJoTnN1dzdfWTF2SVUwWks5SlVvTF9GV09vc1hQdk1pVA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuYUdhVHd3M3cwZXBJMVBzLV9MX0FqR0F4TEUwVHQtbXFKX0lMb2IyUXZYU2lSem12d2ptNHcwbkZBMlpwbjB4SHNXamtjSHFEQkdJU2ZiYmlDcnZzdW40V3VDQU1nTVlJcHotR1I0SQ?oc=5"
+   ],
+   "cand_titles": [
+    "[신년사] 강호동 농협중앙회장 “돈 버는 농업 전환…지역농협 경영 정상화 총력”",
+    "강호동 농협중앙회장 “지역농협 연체채권 역대 최대⋯사즉생 각오로 줄여야” [신년사]",
+    "[2027 신년사] 강호동 농협중앙회장 \"농업인과 국민이 체감할 수 있는 결실 맺어야\""
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    18,
+    20,
+    23
+   ],
+   "headline": "제주농협, 우박 피해 농가에 무이자 긴급자금 지원",
+   "id": "nh-3",
+   "background": "제주에 쏟아진 우박으로 농작물 피해가 발생하자 지자체와 농협이 긴급 수급·금융 대책에 나섬.",
+   "points": [
+    "제주농협본부는 우박 피해를 본 도내 농가에 무이자 긴급생활안정자금을 지원함.",
+    "서귀포시는 과수 피해 농가의 경영 안정을 위해 만감류 수급·처리 대책을 가동함.",
+    "서귀포시는 우박 피해 감귤에 대한 시장격리 사업비를 조기 지급하기로 추진함.",
+    "지자체와 농협이 합동으로 농업 현안을 점검하고 선제적 재해 대응에 착수함."
+   ],
+   "outlook": "피해 농가를 대상으로 시장격리 사업비와 긴급자금 지급 절차가 조속히 진행될 예정임.",
+   "why": "이상기후 피해 농가의 자금 회전을 돕고 과수 출하 충격을 완화함.",
+   "sources": [
+    "BBS불교방송",
+    "라이브제주 LIVEJEJU",
+    "제주교통복지신문",
+    "제주뉴스"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hV2JpeEJXa1M4T1czOVlXSXEwcXhSMmYzcnlyTkI2TEFweEJyaXBsakx2ZklFTkQxOGVYS0FtVmhmd3NWbExoTnRkVDJNOTRxTndlcTQ2eEZ2UkU?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSWxYbVBkT2JoNVhJT1FMUzdJLWJ4X2pZSjZQLWQzUkNnNU1YRHBhRk4xLWhQUnVpcjZMVUpUVnpkd3hLUGc5Q0RvX0dRUU1UMHhkdW0wWnliQTZGZExPamQtTFFDRlgzWEVB0gFvQVVfeXFMT3lSNjBRZl9ZR3ZGbS1zSkp1NjZDSTd3MnFFN0hxMEVCQkRYek5aR3BraEpDdE1iajhtV19Rc0VaQ1REMm11U1o0TnNhd0JlLVJ3MDREc19nbHliOTZIelFUaXBoQ0JxUXpTb2l5SjFN?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LR09BMlFpSjlwRWRnUWhZRXJFcGJKTmFPN0I4ZmVMMlhrZEFmQjhRN0VTY2ZScWNkRk9GVG9xR3daX3R6dS1NOUF3eWxMNjh4T2M0X0xDcjBMeGozcFFGa1hIVUlGTE1qeEx4UkZn?oc=5"
+   ],
+   "cand_titles": [
+    "서귀포시, 우박 피해 농가 경영 안정 지원 및 만감류 수급·처리 방안 선제적 대응",
+    "서귀포시, 우박 피해 농가 경영안정 총력…시장격리 사업비 조기 지급 추진",
+    "제주농협본부, 제주지역 우박 피해 농가에 무이자 긴급생활안정자금 지원"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    29,
+    30
+   ],
+   "headline": "일몰 4시간 앞두고 지방세법 등 5건 국회 통과",
+   "id": "politics-4",
+   "background": "여야 대치로 연말 일몰 위기에 놓였던 주요 세법 등 법안 5건이 시한 직전 극적으로 가결됨.",
+   "points": [
+    "연말 일몰을 4시간 남겨두고 지방세기본법과 지방세법 등 5건이 본회의를 통과함.",
+    "국민의힘이 필리버스터를 52시간여 만에 일부 해제하며 법안 처리에 합의함.",
+    "극적 합의로 5개 법안은 일몰을 면했으나 나머지 법안 3건은 기한 내 처리되지 못함.",
+    "여야 대치로 입법 공백 우려가 극에 달했던 민생 세법이 막판에 극적 통과됨."
+   ],
+   "positions": "여야가 5개 일몰법 처리에 합의했으나, 3건 무산 책임과 의사일정 차질을 둔 신경전은 지속됨.",
+   "outlook": "연내 통과가 무산된 나머지 3건의 일몰 법안은 새해 국회로 넘어가 논의될 예정임.",
+   "why": "지방세 관련 제도의 효력 정지에 따른 행정 혼란과 납세자 불이익을 방지함.",
+   "sources": [
+    "MBC 뉴스",
+    "경북매일",
+    "동아일보",
+    "에너지경제신문"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTGVaZVJvYUF0SUxCdEREVTZHSEc2eTN6UGlWbGhhbng3VFRzd1hQSWZHaXRQYTZ2Uzg3dnduQmMwSFpBQXR1MW5vRVVSeklmUWdWYmEtUW5nS0HSAWBBVV95cUxQeVczOXUyc19NbHE2WjZGbXdiSk52c3Y5cjE2V3hhVWFrUXppQVpSaEx6ZzhZWnMtSU5MMVdQc0dHQWZ0c0MwMV9jWkRBVXhfOXhuLVVQNWhZMEZGbHk5QWI?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2JyRk9IaUlKbmExZzh4UFZFTjRKMDlVNFN3MGhTOU9xVlZNbFM5eHE4a29QNlFiMkJPTnhmYk5zM3dKUzdkdW50b0FWWi1aNl9OeDFPd1FxeE9DZ3Y2R3hzdW1fR3ZQczFwYW82eFFzdXNsMC1GNlNsVWpBelVEeVlmNXFuUQ?oc=5"
+   ],
+   "cand_titles": [
+    "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
+    "여야, 일몰법 처리 합의...필리버스터 52시간여만에 해제키로"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    36,
+    37,
+    38
+   ],
+   "headline": "작년 수출 1조1931억 달러 사상 최대…세계 4위 전망",
+   "id": "economy-5",
+   "background": "지난해 한국 연간 수출이 반도체 호조에 힘입어 역대 최대 기록을 경신함.",
+   "points": [
+    "작년 연간 수출액이 1조 1931억 달러를 기록하며 전년 대비 68~69% 증가함.",
+    "지난해 반도체 수출액은 5342억 달러로 전년 대비 208% 급증하며 성장을 견인함.",
+    "12월 한 달 반도체 수출액은 745억 달러로 월간 기준 최초로 700억 달러를 넘어섬.",
+    "수출 실적 호조에 따라 한국의 글로벌 수출 순위는 세계 4위에 오를 것으로 전망됨."
+   ],
+   "outlook": "글로벌 반도체 경기 흐름과 주요국 무역 환경에 따라 새해 수출 성장세가 좌우될 전망임.",
+   "why": "반도체 주도로 무역 신기록을 세우며 국가 수출 경쟁력과 대외 위상을 높임.",
+   "sources": [
+    "BBS불교방송",
+    "Chosunbiz",
+    "JTBC",
+    "KBC광주방송"
+   ],
+   "n_sources": 16,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KRGhVOW5PTUt2NHpiN2xMOUZSTWE5TGRtUlNHbl9qMjFnOUxBUmR0SHFMXzB5QnNhLWpPVi10Ri1CWUNTN2FnTWkxZTlzendTRXFTSzlrSjBDeEXSAWBBVV95cUxNRkJBUjZMUWFXelBJUEhzQUpCREhpaFNzc0IzRUJkX05lR2FEWm1IeTZJNlljbjBKM205d0pEd2xIN3BkcnVlRERKVVZIQW94WTlEUEpMY2xMU2prSmd4dzI?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDR0pUVGJMV2lrOV9VeFJUQ3RhbGowQm9FaEltTlB3YkI5dFFMS21DQlA1bXVuSjVydDlRZ3hudGdodlBtTEdINkloTXJYZEx1LWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUaklERFVXSUUwTDdmUEhpTDVuejJiZGlpWVp4aGtVSkp5UjlrUXpWelFQZ0xVZW5GSkhLQUNVVXR0dUJCQ0NPRFVoYndVeHJQVDE1Rg?oc=5"
+   ],
+   "cand_titles": [
+    "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+    "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+    "한국 수출 1조2천억 달러 육박…역대 최대 기록 썼다"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    40
+   ],
+   "headline": "서울 아파트 매매 5주째 하락·전셋값 상승 멈춰",
+   "id": "economy-6",
+   "background": "수도권 주요 아파트 시장의 매수세가 위축되며 집값 하락과 전셋값 보합 전환이 나타남.",
+   "points": [
+    "서울 아파트 매매가격이 5주 연속 하락세를 이어가며 시장 냉각이 가시화됨.",
+    "서울 아파트 전세가격은 98~99주 만에 긴 오름세를 멈추고 보합으로 돌아섬.",
+    "분당, 광명, 하남 등 경기 핵심 지역 역시 매수세가 식으며 가격 흐름이 꺾임.",
+    "연초 연간 8% 넘게 상승했던 서울 집값은 하락세로 전환하며 한 해를 마침.",
+    "매수 심리는 위축됐으나 향후 중장기 주택 공급 확대는 숙제로 지목됨."
+   ],
+   "outlook": "수도권 주요 입지 매수 관망세가 짙어져 당분간 거래 둔화 국면이 지속될 전망임.",
+   "why": "수도권 아파트값 과열이 진정되며 내 집 마련 수요자의 관망 심리가 커짐.",
+   "sources": [
+    "KBC광주방송",
+    "YTN",
+    "동아일보",
+    "매일경제"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcV9GU0xCZ3hlRHZDNDdHakpuSnhPNl9TUXRLY2M0bEJVbFdXcmplWjZ1c25BYkhDWkFXYl9wNFJGZThHWVVRVk4wQWxfUzVCdkp5NDV1MThaaVNDUmsteWJB?oc=5"
+   ],
+   "cand_titles": [
+    "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    48
+   ],
+   "headline": "러·우 48시간 새해 휴전 돌입…역대 최대 포로 교환",
+   "id": "world-7",
+   "background": "러시아와 우크라이나가 새해를 맞아 48시간 임시 휴전과 함께 대규모 포로 교환을 완료함.",
+   "points": [
+    "러시아와 우크라이나가 새해를 기해 '48시간 휴전' 체제에 돌입함.",
+    "양측은 개전 이후 최대 규모인 총 3,404명의 포로를 상호 교환함.",
+    "젤렌스키 우크라이나 대통령은 가장 반가운 새해 인사는 무사 귀환이라며 입장을 밝힘.",
+    "트럼프와 푸틴의 평화협상 재개 합의 흐름 속에서 대규모 포로 교환이 성사됨."
+   ],
+   "outlook": "48시간 휴전이 끝난 뒤 전선 상황과 평화협상 재개 움직임이 시험대에 오를 전망임.",
+   "why": "수천 명의 전쟁 포로가 가족 품으로 돌아가며 인도주의적 숨통이 트임.",
+   "sources": [
+    "KBS 뉴스",
+    "SBS 뉴스",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95UVZZd1QwVmhJdHJvT3dWQVNQalIxSVNfc2lwMWJrN2FvaFhBZHdIaEhkbHpfNUxqdWFBZmdWc2JkUm9maUhZbzhza1l1Rm02azlmcFQ5MEhQVUnSAWBBVV95cUxPa3FSSmJqc0FtUEZuazN1NmdrLUIzUjQweVROT3FVcHJ6dFU3VXczUUpkU2lVSGRaSC1MUWZVYWtRMnI3N3ppRmdRX3AtS205ZU5iemtJc3JlTXJWNE9ZaEY?oc=5"
+   ],
+   "cand_titles": [
+    "젤렌스키 \"우크라는 상처입은 암사자…러는 독수리인 척하는 닭\""
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    50
+   ],
+   "headline": "트럼프 이란 공습 검토설에 국제유가 WTI 6% 급등",
+   "id": "world-8",
+   "background": "트럼프가 새해 대이란 대규모 군사작전 재개를 검토한다는 소식이 전해지며 유가가 급등함.",
+   "points": [
+    "트럼프가 며칠 내 이란을 상대로 대규모 군사작전을 재개하는 방안을 검토 중임.",
+    "서부텍사스산원유(WTI) 가격이 공습 검토설 여파로 6% 급등하며 배럴당 80달러선에 근접함.",
+    "이란 안보소식통은 미국의 재공격 시 중동 전역이 고통스러운 확전에 직면할 것이라 경고함.",
+    "중동발 군사 충돌 위기감으로 환율이 1,330원으로 오르는 등 금융시장이 민감하게 반응함."
+   ],
+   "positions": "트럼프 측의 대이란 군사작전 검토 움직임에 이란은 전면적인 확전과 고통스러운 대가를 경고함.",
+   "outlook": "미국의 군사적 행동 감행 여부에 따라 국제 유가와 환율의 변동성이 확대될 전망임.",
+   "why": "중동 원유 공급 차질 우려가 커지며 글로벌 에너지 물가와 시장 불안을 자극함.",
+   "sources": [
+    "JTBC",
+    "KBS 뉴스",
+    "네이버 프리미엄콘텐츠",
+    "문화일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUndEZ3BISnZWMnkyb2RBbVVubjJlQjYtV0VhT0pSTTkzeWRmSzM0ZXRuMDBuY0E2Y2JWRHlRcnM0U3Q1d0xyYVREQVdZYWViSGpVR1VmTktlUHBTcm5yODJkS09YZ0E?oc=5"
+   ],
+   "cand_titles": [
+    "국제유가, 트럼프 이란공습 재개 검토설에 급등…WTI 6%↑"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    69
+   ],
+   "headline": "프로야구 FA 총액 1천억 돌파…김민혁 20억 kt 잔류",
+   "id": "sports-9",
+   "background": "외야수 김민혁이 kt 위즈 잔류 계약을 맺으면서 KBO 리그 FA 시장 총액이 1,000억 원을 넘어섬.",
+   "points": [
+    "프로야구 FA 시장 누적 계약 총액이 사상 처음으로 1,000억 원을 돌파함.",
+    "kt 위즈 창단 멤버인 외야수 김민혁이 4년 최대 20억 원에 재계약을 체결함.",
+    "대형 계약이 잇따르며 역대급 과열 시장이 형성됐으나 미계약 선수도 해를 넘김.",
+    "일부 베테랑 선수는 전력 외 평가와 부상 여파로 새해까지 둥지를 찾지 못함."
+   ],
+   "outlook": "계약을 마치지 못한 미계약 FA 선수들의 잔여 협상이 새해 초 이어질 예정임.",
+   "why": "구단들의 대규모 자금 투입으로 선수 몸값 양극화와 시장 팽창이 가속화됨.",
+   "sources": [
+    "MBC 뉴스",
+    "경기일보",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dmlBTFRMSF9QTVh3RnhsNXY4RGw2V1FOSEpwYndTdTA0ajF5Q3A2VmRDR3V5bjdaMllFXzZpekQ0VWFCNHFVQ2VrcVc0aGxSMHR0SVo3Q2JkQVFZcFVBOF9xYmhicHRPY2hmc3Z4bXh2ZmtH0gFmQVVfeXFMTU9nSkd6a1BsZ2EwLXBSVEs2VURGT0o5SFBfSGJZbzlDVUhLVTVuTUlvS1kzbDNDYlF1LU40cElEc1FkVjFHaS1Kb0lvR2VHa1VtU3VPVS13ak9nRlpIZzBJV0RKWUdR?oc=5"
+   ],
+   "cand_titles": [
+    "프로야구 ‘FA 1000억 시대’ 열렸다"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

@@ -1,0 +1,20 @@
+{
+ "slot": "daily",
+ "created": "2027-01-01T10:42:02.368853+09:00",
+ "files": [
+  "output/2027-01-01/daily/01.jpg",
+  "output/2027-01-01/daily/02.jpg",
+  "output/2027-01-01/daily/03.jpg",
+  "output/2027-01-01/daily/04.jpg",
+  "output/2027-01-01/daily/05.jpg",
+  "output/2027-01-01/daily/06.jpg",
+  "output/2027-01-01/daily/07.jpg",
+  "output/2027-01-01/daily/08.jpg",
+  "output/2027-01-01/daily/09.jpg",
+  "output/2027-01-01/daily/10.jpg"
+ ],
+ "format": "carousel",
+ "title": "새해 첫날 역대 최대 수출 달성과 일몰법 극적 통과 속 각계 쇄신 다짐",
+ "publishable": true,
+ "grounded": false
+}
