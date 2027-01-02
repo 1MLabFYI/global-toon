@@ -1,0 +1,326 @@
+{
+ "date": "2027년 1월 2일 (토)",
+ "one_line": "미·이스라엘 이란 공습 재개와 새해 각 분야 정책 발표",
+ "issues": [
+  {
+   "key": "agri",
+   "cand": [
+    2,
+    4,
+    5
+   ],
+   "headline": "송미령, 농정 대전환 및 농협 개혁 완수 강조",
+   "id": "agri-0",
+   "background": "농림축산식품부 송미령 장관이 2027년 신년사를 통해 농정 대전환 가속과 주요 과제 추진 의지를 밝힘.",
+   "points": [
+    "농정 대전환 성과가 구체적으로 체감되는 한 해로 만들겠다고 발표함",
+    "농정 대전환 가속을 위해 5대 과제를 추진하겠다고 밝힘",
+    "농지조사 후속조치와 농협 개혁 추진에 속도를 내겠다고 강조함",
+    "19세기 농정철학을 언급하며 농업환경 변화 속 본질 유지를 당부함"
+   ],
+   "outlook": "농지조사 후속조치 및 농협 개혁 작업이 본격화될 전망임.",
+   "why": "농업 정책의 성과 구체화와 조직 개혁 속도가 빨라질 전망임.",
+   "sources": [
+    "노컷뉴스",
+    "데일리안",
+    "메트로신문",
+    "팜인사이트"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xaUFVM0ZFWnRTWEVDM1kyR2hOc3ZubmFzVUVrcmhSUEd4ODBEM1RLVFRGUDRBT2hsLThDMndZR29iVTM0TnJpXzhjVmowS1NSZ19BTmgwYllnVUNwX2sxUTVqQTJacDhwSThPaG5NcDczMVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIYW9IRERfa3hWX1daMjN3OG56Z3R3T1dhQ01ManNkNkdGWVY4S1prTlZrYmNRQXh5MTlxZUNSRjB5R0VhNmRBRmV4eUZoYXNEdlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQVDBLSmRCa1BFSDhzQmc0a2ZFZzdTWE4yclJFOTRrNzlMbElJT2ZxUnZmdzRRSU0wVHJrSXlKcWhyeWZadEwySXNGbDA0TEEzNVQwbWZCSjJrd1dJODFtRg?oc=5"
+   ],
+   "cand_titles": [
+    "[신년사] 송미령 농식품부 장관 \"농정 대전환 가속…5대 과제 추진\"",
+    "송미령 장관 \"농정 대전환 성과 구체화…농지조사 후속조치·농협 개혁에 속도\"",
+    "[신년사] 19세기 농정철학 꺼내 든 송미령 장관…“농업환경 변해도 본질 그대로”"
+   ]
+  },
+  {
+   "key": "agri",
+   "cand": [
+    7
+   ],
+   "headline": "제주도, 새해 농업 지원 및 농가 소득망 강화",
+   "id": "agri-1",
+   "background": "제주도가 2027년 새해를 맞아 지역 농가를 위한 지원 정책 확대 방안을 발표함.",
+   "points": [
+    "2027년 새해 농업 지원 범위를 넓히기로 결정함",
+    "농가 소득 안전망 강화를 핵심 정책 방향으로 설정함"
+   ],
+   "why": "제주 지역 농가의 경영 안정과 소득 보전에 기여할 것으로 보임.",
+   "sources": [
+    "경북매일",
+    "일간제주"
+   ],
+   "n_sources": 2,
+   "links": [
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tRFNZTTRQSzNvdUtxN3FpLUVzdFlMcnBkYzU0bHB2U3h4djlBamdNSFROOXRpaDVQQ1k4cXNycDNaUmxad0U5RzVXckJtMGVUTUFlVVdqNjhDdmpwZXRXeWNXanNJaFk1WFlFbw?oc=5"
+   ],
+   "cand_titles": [
+    "제주도, 2027년 새해 농업 지원 넓히고 농가 소득 안전망 강화"
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+   ],
+   "headline": "강호동 농협회장, 새해 화두 '일립만배' 제시",
+   "id": "nh-2",
+   "background": "농협중앙회 강호동 회장이 새해를 맞아 농업인 소득 증대와 경영 방침을 담은 신년 화두를 내놓음.",
+   "points": [
+    "새해 화두로 한 알의 씨앗으로 만 배의 결실을 맺는다는 '일립만배' 제시함",
+    "새해 첫날 남산에서 임직원들과 '일립만배' 실천을 다짐함",
+    "농업소득 증대와 함께 '돈 버는 농업'으로의 전환 속도를 높이겠다고 밝힘",
+    "모든 사업의 중심을 농업인의 삶의 질 향상에 두겠다고 강조함"
+   ],
+   "outlook": "돈 버는 농업 전환과 농가 소득 증대를 위한 사업 추진이 예상됨.",
+   "why": "농협 사업 전반이 농가 소득 증대와 영농 수익 개선에 집중될 전망임.",
+   "sources": [
+    "AP신문",
+    "ER 이코노믹리뷰",
+    "https://www.ppss.kr/",
+    "공뉴스"
+   ],
+   "n_sources": 11,
+   "links": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNTVUZXBiSHhqTHF4MEJYOWw4VjlpMHZvUU95Wm1OLXNFa25rYXNGUWFIWVpqaDlfUmhZTGFoU1dsSDVJd21wSmcwRGs0VmpZV0E2Wm5EbTBjaWZhTDZSZmItWmI5YVlSTUgzQnFOTHRjZTdzdXc?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMUNRbUlOSWdQMnRIODktbXIyeldzOGJXWW5STWp6Q2JLUU14NVMyMFVneFJ4by1RdE41RkdqbENQNWNIVWRDM25QQ0puTWYxZThvTWdKSnY3bUU3eUJuTGptVDdEVXphRjl4clJ2OUg?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHJ2UkxqWjJWaFJHLTgzNllzTk9hYnJwV0s3aUhrazZMUmZYVjlRRUVrRlU5ZUpta21OYW1YOXhqcVdVd2lWdU9iYkhranl4c3BBcFBxZ1NLdjdpNGpGM3NYRlJnYlZBYWow?oc=5"
+   ],
+   "cand_titles": [
+    "[신년사] 강호동 농협중앙회장, '일립만배'로 농업소득 증대·지역농협 경영안정 총력",
+    "강호동 농협중앙회장, 새해 첫날 남산서 다짐한 ‘일립만배’…농업인 소득 증대 앞장",
+    "강호동 농협중앙회장 신년사 \"모든 사업의 중심에 농업인 삶의 질 향상\""
+   ]
+  },
+  {
+   "key": "nh",
+   "cand": [
+    11
+   ],
+   "headline": "강호동 농협회장, 연체채권 급증에 '사즉생' 당부",
+   "id": "nh-3",
+   "background": "지역농협의 연체채권이 역대 최대 수준으로 증가하자 중앙회 차원의 위기 대응을 주문함.",
+   "points": [
+    "역대 최대 수준의 연체채권 발생에 대해 강한 위기감을 표명함",
+    "전국 조합장 및 임직원들에게 '사즉생'의 각오로 위기에 대응할 것을 당부함",
+    "지역농협의 경영 위기 극복과 경영 안정 총력을 주문함"
+   ],
+   "outlook": "전국 지역농협을 중심으로 부실채권 관리와 경영 안정화 작업이 진행될 예정임.",
+   "why": "지역농협의 건전성 관리 실패 시 농협 전반의 경영 불안으로 이어질 수 있음.",
+   "sources": [
+    "https://www.ppss.kr/",
+    "공뉴스",
+    "브레이크뉴스",
+    "소비자경제"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXRTcwaVpOTmhtSC1lenhUMWhjaEc5bFR2bER6TXZFbVIxVVBCMHllTUhpcUJDWjZ2U3UzVGlERThKaHppeFQ2T3VGbkEyYXYzYUZ1cmdRRzZ3dFFrU1doMk5QUVM?oc=5"
+   ],
+   "cand_titles": [
+    "[신년사] 강호동 농협중앙회장, 전국 조합장에 '사즉생' 당부…역대 최대 연체채권에 위기감"
+   ]
+  },
+  {
+   "key": "politics",
+   "cand": [
+    27
+   ],
+   "headline": "이 대통령 지지율 35%…조희대 탄핵 반대 59%",
+   "id": "politics-4",
+   "background": "신년 여론조사에서 대통령 국정 지지율과 조희대 대법원장 탄핵안 등에 대한 여론 결과가 집계됨.",
+   "points": [
+    "이 대통령 국정 지지율은 35%(취임 후 최저치 33.9% 보도 병존)를 기록함",
+    "이 대통령에 대해 '잘못한다'는 부정 평가는 61%로 집계됨",
+    "조희대 대법원장 탄핵에 대해 반대 59%, 찬성 33%로 반대가 과반을 차지함",
+    "한준호 임명에 대해 '부적절하다'는 응답이 70%로 나타남",
+    "국회는 조희대 탄핵심판과 관련해 공수처 수사기록 확보를 요청함"
+   ],
+   "positions": "대법원장 탄핵에 대해 반대 59%, 찬성 33%로 반대 여론이 찬성을 크게 앞섬.",
+   "outlook": "공수처 수사기록 송부 여부 등에 따라 탄핵심판 심리가 이어질 예정임.",
+   "why": "대통령 지지율 정체와 사법 수장 탄핵 논란으로 정국 혼란이 지속될 전망임.",
+   "sources": [
+    "KBS 뉴스",
+    "경향신문",
+    "뉴스1",
+    "동아일보"
+   ],
+   "n_sources": 6,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcmFwX1lkTlZNWkhMbUVxLThQRDM5eklTMTNQeFlBdkNiR19DQTV1ZWJLZ0hEWktRUllOdWUyQ2dndFROeWJobFRxYjhBeDMybzBJZng5bW0tdw?oc=5"
+   ],
+   "cand_titles": [
+    "이 대통령 국정지지율 35%…조희대 탄핵 반대 59% 과반"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    32
+   ],
+   "headline": "전기차 세제 혜택 축소…하이브리드 감면 일몰",
+   "id": "economy-5",
+   "background": "2027년 새해부터 친환경 자동차에 대한 세제 감면 제도가 변경·축소됨.",
+   "points": [
+    "전기차 세제 혜택이 올해부터 3분의 1 수준으로 줄어듦",
+    "전기차 구매 시 세 부담이 최대 193만 원 증가할 것으로 나타남",
+    "하이브리드차에 대한 기존 세제 감면 제도는 일몰되어 종료됨",
+    "신차 구매 시 차량 반출일에 따라 달라진 세 부담이 적용됨"
+   ],
+   "outlook": "친환경차 구매자들의 초기 구매 비용 증가가 나타날 예정임.",
+   "why": "세제 감면 축소로 전기차와 하이브리드차를 구매하는 소비자의 부담이 늘어남.",
+   "sources": [
+    "Chosunbiz",
+    "경향신문",
+    "녹색경제신문",
+    "매일경제"
+   ],
+   "n_sources": 8,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbXVCUlVWYjNPcUxDLTBpdHZoR1k0eFdBdk1sdVB1bTQyTmttRUZIRjFldjZrQ3F4bkNCVEF6dXhIYVRtOEpJbldaVjRHUWxONmlzNEMzZUJXOXV5TkpjUURYZmg?oc=5"
+   ],
+   "cand_titles": [
+    "전기차 세제 혜택 올해 1/3 줄어든다…하이브리드차 감면 종료"
+   ]
+  },
+  {
+   "key": "economy",
+   "cand": [
+    39
+   ],
+   "headline": "中 법원, 헝다부동산 파산 선고…채권 240조원",
+   "id": "economy-6",
+   "background": "중국 부동산 위기의 핵심 기업인 헝다그룹의 중국 본토 핵심 계열사에 법원이 파산을 선고함.",
+   "points": [
+    "중국 법원이 헝다 본토 핵심 계열사인 헝다부동산에 파산을 선고함",
+    "헝다부동산의 신고 채권액은 약 240조 원 규모에 달함",
+    "중국 부동산 위기의 상징이던 헝다의 몰락이 최종 공식화됨",
+    "주요 건설사인 비구이위안 역시 외채 상환을 중단한 상태임"
+   ],
+   "outlook": "채권 정리 절차와 함께 중국 본토 부동산 시장 구조조정이 이어질 전망임.",
+   "why": "막대한 채권 부실화로 중국 부동산 개발업계와 연계 금융권의 부담이 심화됨.",
+   "sources": [
+    "강원도민일보",
+    "연합뉴스",
+    "연합뉴스TV",
+    "조선일보"
+   ],
+   "n_sources": 5,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saktfZ2dNSnVOZ25Kc3FNM25DbUZtWVdWb0hjQkd2VHVGSzdGVVoyekFYNGw4Vkcyc1JjVkJHUXZpd1NHeUdVVTZkbGVrWGhTMlpnT18xYWVXbDDSAWBBVV95cUxNWEV6TjJZakRJN1hjMUtWQzBiZ2Rhd08wRlBXWGF6M1IzX1hsRHhPZVJYdUJERXQ1OXViNWtqcnhqdHozbzR6bFRmcnFHRGR2RFpBVEFIVmpYSmhWSmthSWE?oc=5"
+   ],
+   "cand_titles": [
+    "中법원, 헝다부동산 파산 선고…채권액 240조원 규모"
+   ]
+  },
+  {
+   "key": "world",
+   "cand": [
+    40,
+    41,
+    43
+   ],
+   "headline": "미·이스라엘, 이란 공습 재개…이란 미사일 반격",
+   "id": "world-7",
+   "background": "미국과 이스라엘이 이란 핵프로그램 저지 등을 목표로 공습을 재개하며 중동 긴장이 재점화됨.",
+   "points": [
+    "미군과 이스라엘군이 테헤란 등 이란 전역에 대규모 공격을 재개함",
+    "트럼프 지시로 공습이 시작됐으며 모즈타바 암살 시도 보도가 나옴",
+    "이란은 압도적 대응을 선언하고 이스라엘 등에 탄도미사일 약 30발을 발사함",
+    "UAE와 요르단이 영공 침범 미사일에 대응해 방공망을 가동함",
+    "미 국무부는 사우디·UAE 등 걸프 7개국 여행경보를 최고 단계로 상향함"
+   ],
+   "outlook": "이란의 추가 보복과 중동 주요국의 군사적 대응으로 분쟁이 확대될 전망임.",
+   "why": "당사국뿐 아니라 걸프 인근국까지 군사 위협에 노출되어 지역 안보 위기가 고조됨.",
+   "sources": [
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "경향신문",
+    "뉴스1"
+   ],
+   "n_sources": 13,
+   "links": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rOEI0eVdUVUNmeWNjdUV3UnFmOFViQzluMnozaFZoZk4wWDdsSTJtLVc3eWpXUXdGQjJRYkxkVTlVSmtnQ3QtUmdDQUUyM0dFX2N5MXpOY0NlX1h2eDFndFd5b0lJRHptd3dsNlVkMHo?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktDQ1FlQlNHakFxcHB4anp2dmZ5U0xRREU5cTNLUlZpSG1kRmV1UE00S20zUnBQOGpWbmhkNGx5ZU5CU19UMjNJSDhhcVExMGFaLWxhQ09hcTk1SFFSb3Z5ZVcxcnJTbGo0cE1SMG9Ha2x5Y2RRZ01wd283STZrZWp3?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14cWg3VmxXZ0U3dlhTSENlLUY2UllVUGFhT2huQlR4WXJSak9QV0xNNjY0cmxMbk9ia2ZlWjlXWEFEMm9LTlFUWUF3MS1Xdw?oc=5"
+   ],
+   "cand_titles": [
+    "UAE \"자국 겨냥 미사일 위협 탐지\"…중동 충돌 격화 속 비상 경보(상보)",
+    "[속보] 미국·이스라엘, 이란 대규모 공격 재개…테헤란 등 폭발음",
+    "이스라엘군, 핵 프로그램 겨냥 공습 재개"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    52
+   ],
+   "headline": "스완지 엄지성, 새해 첫 경기 8호 골 기록",
+   "id": "sports-8",
+   "background": "잉글랜드 스완지 시티의 엄지성이 새해 첫 공식 경기에서 득점을 올리며 활약을 이어감.",
+   "points": [
+    "새해 첫 경기에서 감아차기 슛으로 리그 8호 골을 기록함",
+    "최근 5경기 연속 공격포인트를 달성하며 상승세를 지속함",
+    "엄지성의 활약 속에 스완지 시티는 3-1 승리를 거둠",
+    "스완지 시티 알렉산데르손 감독은 첫 홈 경기 승리를 거둠"
+   ],
+   "outlook": "현지 매체에서 엄지성의 재계약 필요성이 거론되며 팀 내 입지가 확대될 전망임.",
+   "why": "연속 공격포인트 달성으로 소속팀 내 핵심 공격수로서의 입지를 확고히 굳힘.",
+   "sources": [
+    "MBC 뉴스",
+    "노컷뉴스",
+    "머니투데이",
+    "연합뉴스"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80bnZwSTNiZk9rNnpLdFFYVzJhTGtMd0ZvZFdSSW1PWEdaTGY4V1NxT1JuOE8zTkdaenRQa3pxTjltRkhlSmU0ckNIRlY4S194dnVYS29EQmt3REkxYkZCRzNRMkNyd00?oc=5"
+   ],
+   "cand_titles": [
+    "스완지 엄지성, 새해 첫 경기서 리그 8호 골…5경기 연속 공격포인트"
+   ]
+  },
+  {
+   "key": "sports",
+   "cand": [
+    56
+   ],
+   "headline": "울산, 창단 첫 외인 감독에 포포비치 선임",
+   "id": "sports-9",
+   "background": "프로축구 K리그1 울산이 구단 역사상 처음으로 외국인 사령탑을 공식 선임함.",
+   "points": [
+    "호주 출신의 포포비치 감독을 신임 사령탑으로 선임함",
+    "포포비치 감독은 울산 구단 창단 이래 첫 외국인 사령탑임",
+    "호주 국가대표팀 사령탑을 역임하고 월드컵 32강을 이끈 경력이 있음",
+    "10년 만에 리그 우승을 놓친 현대가 구단으로서 명예 회복에 도전함"
+   ],
+   "outlook": "포포비치 감독 체제에서 새 시즌 선수단 구성 및 훈련이 본격화될 예정임.",
+   "why": "구단 첫 외국인 감독 영입을 통해 전력을 쇄신하고 정상 탈환을 추진함.",
+   "sources": [
+    "MBC 뉴스",
+    "노컷뉴스",
+    "뉴스1",
+    "뉴스핌"
+   ],
+   "n_sources": 7,
+   "links": [
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kUnJZdDVyQU1mdFVNWldBVjh2TFVEblN3UHQ5OWw3OU9rNmRBODVvd1FPbVV4Nkdkb0tRMGtTNC14aHcxQmxTcF9YNWhoWG8?oc=5"
+   ],
+   "cand_titles": [
+    "울산, 호주 출신 포포비치 감독 선임…창단 첫 외인 감독"
+   ]
+  }
+ ],
+ "grounded": false,
+ "web_sources": []
+}

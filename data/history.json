@@ -1646,5 +1646,55 @@
   "status": "published",
   "media_id": "18147071389713749",
   "published_as": "carousel"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "daily",
+  "title": "미·이스라엘 이란 공습 재개와 새해 각 분야 정책 발표",
+  "link": "brief-2027-01-02-daily",
+  "headlines": [
+   "[농업] 송미령, 농정 대전환 및 농협 개혁 완수 강조",
+   "[농업] 제주도, 새해 농업 지원 및 농가 소득망 강화",
+   "[농협] 강호동 농협회장, 새해 화두 '일립만배' 제시",
+   "[농협] 강호동 농협회장, 연체채권 급증에 '사즉생' 당부",
+   "[정치] 이 대통령 지지율 35%…조희대 탄핵 반대 59%",
+   "[경제] 전기차 세제 혜택 축소…하이브리드 감면 일몰",
+   "[경제] 中 법원, 헝다부동산 파산 선고…채권 240조원",
+   "[국제사회] 미·이스라엘, 이란 공습 재개…이란 미사일 반격",
+   "[스포츠] 스완지 엄지성, 새해 첫 경기 8호 골 기록",
+   "[스포츠] 울산, 창단 첫 외인 감독에 포포비치 선임"
+  ],
+  "cand_titles_dedupe": [
+   "이 대통령 국정지지율 35%…조희대 탄핵 반대 59% 과반",
+   "전기차 세제 혜택 올해 1/3 줄어든다…하이브리드차 감면 종료",
+   "中법원, 헝다부동산 파산 선고…채권액 240조원 규모",
+   "UAE \"자국 겨냥 미사일 위협 탐지\"…중동 충돌 격화 속 비상 경보(상보)",
+   "[속보] 미국·이스라엘, 이란 대규모 공격 재개…테헤란 등 폭발음",
+   "이스라엘군, 핵 프로그램 겨냥 공습 재개",
+   "스완지 엄지성, 새해 첫 경기서 리그 8호 골…5경기 연속 공격포인트",
+   "울산, 호주 출신 포포비치 감독 선임…창단 첫 외인 감독"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xaUFVM0ZFWnRTWEVDM1kyR2hOc3ZubmFzVUVrcmhSUEd4ODBEM1RLVFRGUDRBT2hsLThDMndZR29iVTM0TnJpXzhjVmowS1NSZ19BTmgwYllnVUNwX2sxUTVqQTJacDhwSThPaG5NcDczMVk?oc=5",
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIYW9IRERfa3hWX1daMjN3OG56Z3R3T1dhQ01ManNkNkdGWVY4S1prTlZrYmNRQXh5MTlxZUNSRjB5R0VhNmRBRmV4eUZoYXNEdlE?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQVDBLSmRCa1BFSDhzQmc0a2ZFZzdTWE4yclJFOTRrNzlMbElJT2ZxUnZmdzRRSU0wVHJrSXlKcWhyeWZadEwySXNGbDA0TEEzNVQwbWZCSjJrd1dJODFtRg?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tRFNZTTRQSzNvdUtxN3FpLUVzdFlMcnBkYzU0bHB2U3h4djlBamdNSFROOXRpaDVQQ1k4cXNycDNaUmxad0U5RzVXckJtMGVUTUFlVVdqNjhDdmpwZXRXeWNXanNJaFk1WFlFbw?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNTVUZXBiSHhqTHF4MEJYOWw4VjlpMHZvUU95Wm1OLXNFa25rYXNGUWFIWVpqaDlfUmhZTGFoU1dsSDVJd21wSmcwRGs0VmpZV0E2Wm5EbTBjaWZhTDZSZmItWmI5YVlSTUgzQnFOTHRjZTdzdXc?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMUNRbUlOSWdQMnRIODktbXIyeldzOGJXWW5STWp6Q2JLUU14NVMyMFVneFJ4by1RdE41RkdqbENQNWNIVWRDM25QQ0puTWYxZThvTWdKSnY3bUU3eUJuTGptVDdEVXphRjl4clJ2OUg?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHJ2UkxqWjJWaFJHLTgzNllzTk9hYnJwV0s3aUhrazZMUmZYVjlRRUVrRlU5ZUpta21OYW1YOXhqcVdVd2lWdU9iYkhranl4c3BBcFBxZ1NLdjdpNGpGM3NYRlJnYlZBYWow?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXRTcwaVpOTmhtSC1lenhUMWhjaEc5bFR2bER6TXZFbVIxVVBCMHllTUhpcUJDWjZ2U3UzVGlERThKaHppeFQ2T3VGbkEyYXYzYUZ1cmdRRzZ3dFFrU1doMk5QUVM?oc=5",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcmFwX1lkTlZNWkhMbUVxLThQRDM5eklTMTNQeFlBdkNiR19DQTV1ZWJLZ0hEWktRUllOdWUyQ2dndFROeWJobFRxYjhBeDMybzBJZng5bW0tdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbXVCUlVWYjNPcUxDLTBpdHZoR1k0eFdBdk1sdVB1bTQyTmttRUZIRjFldjZrQ3F4bkNCVEF6dXhIYVRtOEpJbldaVjRHUWxONmlzNEMzZUJXOXV5TkpjUURYZmg?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saktfZ2dNSnVOZ25Kc3FNM25DbUZtWVdWb0hjQkd2VHVGSzdGVVoyekFYNGw4Vkcyc1JjVkJHUXZpd1NHeUdVVTZkbGVrWGhTMlpnT18xYWVXbDDSAWBBVV95cUxNWEV6TjJZakRJN1hjMUtWQzBiZ2Rhd08wRlBXWGF6M1IzX1hsRHhPZVJYdUJERXQ1OXViNWtqcnhqdHozbzR6bFRmcnFHRGR2RFpBVEFIVmpYSmhWSmthSWE?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rOEI0eVdUVUNmeWNjdUV3UnFmOFViQzluMnozaFZoZk4wWDdsSTJtLVc3eWpXUXdGQjJRYkxkVTlVSmtnQ3QtUmdDQUUyM0dFX2N5MXpOY0NlX1h2eDFndFd5b0lJRHptd3dsNlVkMHo?oc=5",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktDQ1FlQlNHakFxcHB4anp2dmZ5U0xRREU5cTNLUlZpSG1kRmV1UE00S20zUnBQOGpWbmhkNGx5ZU5CU19UMjNJSDhhcVExMGFaLWxhQ09hcTk1SFFSb3Z5ZVcxcnJTbGo0cE1SMG9Ha2x5Y2RRZ01wd283STZrZWp3?oc=5",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14cWg3VmxXZ0U3dlhTSENlLUY2UllVUGFhT2huQlR4WXJSak9QV0xNNjY0cmxMbk9ia2ZlWjlXWEFEMm9LTlFUWUF3MS1Xdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80bnZwSTNiZk9rNnpLdFFYVzJhTGtMd0ZvZFdSSW1PWEdaTGY4V1NxT1JuOE8zTkdaenRQa3pxTjltRkhlSmU0ckNIRlY4S194dnVYS29EQmt3REkxYkZCRzNRMkNyd00?oc=5",
+   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kUnJZdDVyQU1mdFVNWldBVjh2TFVEblN3UHQ5OWw3OU9rNmRBODVvd1FPbVV4Nkdkb0tRMGtTNC14aHcxQmxTcF9YNWhoWG8?oc=5"
+  ],
+  "dir": "output/2027-01-02/daily",
+  "status": "published",
+  "media_id": "18134994643891841",
+  "published_as": "carousel"
  }
 ]
